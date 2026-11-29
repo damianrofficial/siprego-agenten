@@ -60,10 +60,20 @@ Angelegt 29.11.2026 vom Manager auf Damians Auftrag. Der Menü-Agent ergänzt, d
 | Nov 2026 | Inferno (Tomatensoße, Fior di Latte, 'Nduja, Stracciatella di Burrata, Parmesan) | Pizza | im Shop seit 18.11.2026, Label "new", 16,90 / 18,90 / 31,90 € | Am So 22.11. ausverkauft. Startwoche KW47 10.907 € |
 | Nov bis Dez 2026 | Wild West (Fior di Latte Basis, Rinderhack, Mais, Kidneybohnen, Jalapeños, BBQ-Sauce nach dem Backen) | Pizza, Special | im Shop seit 25.11.2026, bis 23.12.2026, 15,90 / 17,90 / 28,90 € | Rückkehrer. Mi 25.11. 2.100 €, Do 26.11. 2.080 € (beste Mi und Do in den Daten, zusammen mit Code BLACK15) |
 | laufend | Mortabella | Pizza | im Shop, Label "limited" | "LIMITIERT!" in der Beschreibung, Enddatum fehlt |
+| Dez 2026 | Bosco (weiß: Fior di Latte, Champignons, Salsiccia, Zwiebeln; nach dem Backen Trüffel-Mayo, Parmesan, schwarzer Pfeffer) | Pizza, Special | vorgeschlagen 29.11. (A, Empfehlung) | Keine neue Zutat. Preisvorschlag 16,90 / 18,90 / 31,90 € (wie Inferno). Start frühestens Mi 09.12. |
+| Dez 2026 | Pera Noce (weiß: Fior di Latte, Gorgonzola, Birne NEU; nach dem Backen Walnüsse, Honig NEU, schwarzer Pfeffer) | Pizza, Special, vegetarisch | vorgeschlagen 29.11. (B) | Preisvorschlag 14,90 / 16,90 / 27,90 € (wie Bufala Verde). Zweite Wahl, sonst Kandidat Januar |
+| Dez 2026 | Barbabietola (Rote-Bete-Creme NEU, Fior di Latte; nach dem Backen Fetakäse, Walnüsse, Dill NEU, Zitronenzeste) | Pizza, Special, vegetarisch | vorgeschlagen 29.11. (C) | Baut auf Damians offener Idee auf (playbooks/newsletter.md: "Rote-Bete-Creme, Dill", Zutaten nie bestätigt). Preisvorschlag 15,90 / 17,90 / 28,90 € (wie Capri) |
+| Dez 2026 | Arancini Inferno (Füllung 'Nduja und Fior di Latte) | Arancini, Sorte des Monats | vorgeschlagen 29.11. | Keine neue Zutat. Preis wie alle Arancini. Offen: schafft die Küche eine fünfte Sorte (22.11. Arancini knapp) |
+| Dez 2026 | Montanarine (kleine frittierte Teigfladen mit Tomatensoße, Parmesan, Basilikum, 3 Stück) | Streetfood | vorgeschlagen 29.11. | Keine neue Zutat, Teig und Fritteuse vorhanden (Annahme aus der Karte). Preisvorschlag 7,90 € (wie Mozzarella Sticks) |
+| Dez 2026 | Panna Cotta Arancia (Orange, Pistazien) | Dessert | vorgeschlagen 29.11. | Keine neue Zutat. Preisvorschlag 6,90 € (wie die anderen Panna Cotta) |
 
 ## Ideenspeicher (noch nicht vorgeschlagen)
 
-(leer)
+- Januar 2027, Stichwort 1: vegane Pizza (auf der Karte ist nur die Marinara vegan gekennzeichnet; Januar ist Veganuary). Angelegt 29.11.
+- Januar, Stichwort 2: Radicchio, Gorgonzola, Walnuss (bitter und cremig, Wintergemüse; Radicchio wäre NEU). Angelegt 29.11.
+- Januar, Stichwort 3: Zitrus im Winter, z. B. Salsiccia mit Orange und Fenchel (Fenchel wäre NEU) oder Lachs mit Zitronenzeste auf weißer Basis. Angelegt 29.11.
+- Arancini Tartufo (Champignons, Trüffel-Mayo als Dip statt in der Füllung), falls Bosco gut läuft. Angelegt 29.11.
+- Pera Noce und Barbabietola: falls im Dezember nicht gewählt, für Januar oder Februar wieder vorlegen (nicht abgelehnt, nur nicht gewählt).
 
 ## Abgelehnt oder gestoppt (nicht wieder vorschlagen)
 
@@ -72,3 +82,4 @@ Angelegt 29.11.2026 vom Manager auf Damians Auftrag. Der Menü-Agent ergänzt, d
 ## Technik
 
 - Karte lesen: `python3 scripts/shop_karte.py` (Markdown) oder `--json`. Am So 29.11.2026 21:40 fehlten 7 gelistete Produkte in den Produktdaten (darunter Wild West), vermutlich ausverkauft oder nicht bestellbar kurz vor Ladenschluss. Fehlen in der Ausgabe heißt nicht, dass ein Produkt von der Karte genommen wurde.
+- Abruf Menü-Agent So 29.11.2026 21:38: gleicher Stand, 58 Produkte mit Daten, 7 gelistete ohne Daten (4 in Pizza, davon 1 auch in "Neu & Beliebt!"; 3 in Arancini & Streetfood, davon 1 auch in "Neu & Beliebt!"). Bekannt davon: Wild West, Arancini Ragù. Die Antipasti-Platte für 2 (24,90 €, playbooks/newsletter.md) taucht in der Ausgabe ebenfalls nicht auf. Die übrigen 3 Pizzen und 2 Streetfood-Produkte sind unbekannt; Zutatenbestand und Preisleiter können deshalb Lücken haben. Nächster Abruf an einem Öffnungstag mittags.
