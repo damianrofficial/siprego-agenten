@@ -495,3 +495,7 @@ Umgesetzt 25.11. 17:05 (Ads-Agent, Auftrag Manager auf Wunsch von Damian 25.11.:
 - Zurückgelesen 15:09: v5 status ACTIVE, effective_status IN_PROCESS (Prüfung bei Meta); v4 status PAUSED; Anzeigengruppe ACTIVE, 20 €/Tag unverändert, Zielgruppen nicht angefasst. Retargeting aktiv 4: 80 Gäste v5, Steinofen v3, Brautpaar, Pavillon. Pizzeria-Entwurf 120251623392930078 weiter Entwurf, nicht live.
 - Vorschau Instagram-Feed angesehen: neues Bild, Ausschnitt wie gebaut. Die Story-Vorschau des Connectors liefert nur das Bild selbst, nicht den Story-Rahmen; wie Meta das 4:5 in der Story einpasst, ist hier nicht prüfbar. Weiterhin nur 4:5, kein eigenes 9:16.
 - Folgen: Zahlen der Anzeige zählen ab 26.11. 15:09 neu (v4: 7 Tage bis 25.11. 123,75 €, 47 Link-Klicks, 1 Lead, 88 % des Retargeting-Budgets). Zählt als Änderung vom 26.11. am Retargeting. Kurzprüfung Fr 27.11.: effective_status ACTIVE (Freigabe durch Meta)? Bewertung mit dem Lauf Do 03.12.
+
+### 2026-11-29 21:35 | Manager | Öffnungstage-Schaltung aus | Status: OK
+Montag 30.11. keine Sonderöffnung (playbooks/newsletter.md geprüft). "Pizzeria - Sales - Kauf - 2026-10" (120251130156120078) ACTIVE auf PAUSED, zurückgelesen status PAUSED, effective_status PAUSED, Budget 160 €/Tag unverändert. Heute So bis 21:35: 190,28 € ausgegeben, 4 Käufe, 231,20 € Kaufwert laut Meta. Wiedereinschalten Mi 02.12. 08:00 (geplante Aufgabe). Awareness und Catering laufen weiter.
+Bearbeitet vom Manager: ja (29.11.)

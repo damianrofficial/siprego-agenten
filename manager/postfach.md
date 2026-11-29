@@ -638,3 +638,7 @@ Bearbeitet vom Manager: ja (28.11.)
 ### 2026-11-28 17:40 | Manager | Kontrolle Ungeschnitten #24 Ofen
 Veröffentlicht 17:30: Instagram https://www.instagram.com/reel/DgSsGEGhW8i/ , TikTok https://www.tiktok.com/@siprego/video/7713261032185023766 .
 Bearbeitet vom Manager: ja (28.11.)
+
+### 2026-11-29 21:35 | Manager | Öffnungstage-Schaltung aus | Status: OK
+Montag 30.11. keine Sonderöffnung (playbooks/newsletter.md geprüft). "Pizzeria - Sales - Kauf - 2026-10" (120251130156120078) ACTIVE auf PAUSED, zurückgelesen status PAUSED, effective_status PAUSED, Budget 160 €/Tag unverändert. Heute So bis 21:35: 190,28 € ausgegeben, 4 Käufe, 231,20 € Kaufwert laut Meta. Wiedereinschalten Mi 02.12. 08:00 (geplante Aufgabe). Awareness und Catering laufen weiter.
+Bearbeitet vom Manager: ja (29.11.)
