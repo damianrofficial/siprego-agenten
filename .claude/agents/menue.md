@@ -27,7 +27,7 @@ Du sorgst dafür, dass rechtzeitig vor jedem Monat fertige, umsetzbare Vorschlä
 3. playbooks/newsletter.md: Produkte, Menüs, Preise, Notizen von Damian (z. B. was nicht beworben wird), Sperrtermine, Feiertage.
 4. logs/umsatz.md: starke und schwache Tage, was in Wochen mit neuem Special passiert ist (Inferno ab 18.11., Wild West ab 25.11.).
 5. manager/postfach.md: "Entscheidungen von Damian" zu Menü, Specials, Zutaten.
-6. Optional WebSearch oder WebFetch für Saisonkalender (Deutschland), Feiertage und Anlässe des Zielmonats und für Anregungen aus der Pizza-Contemporanea-Szene. Nur als Inspiration; keine fremden Rezepte oder Namen kopieren, keine Behauptung über Trends ohne Quelle.
+6. VORBILDER (Pflicht in jedem MONATSPLAN; Damian, 29.11.2026: "orientiere dich an bekannten gehypten pizzerien der welt wie una, ceres, da michelle etc"): Recherchiere per WebSearch und WebFetch, was die gehypten Pizzerien der Welt gerade machen, und leite daraus die Vorschläge ab. Liste und Notizen stehen in playbooks/menue.md, Abschnitt "Vorbilder" (u. a. Una Pizza Napoletana New York, Ceres Pizza New York, L'Antica Pizzeria da Michele Neapel, dazu weitere aus aktuellen Ranglisten wie 50 Top Pizza). Schau auf: aktuelle Karten und Specials, Signature-Pizzen, Belag-Kombinationen, wie wenig oder viel drauf ist, Finish nach dem Backen, Namen, Preislogik, wie sie Specials ankündigen. Jede Aussage über ein Vorbild braucht eine Quelle (URL, Abrufdatum) im Log; was du nicht belegen kannst, schreibst du nicht als Tatsache. Vorbilder sind Inspiration: keine Rezepte, Namen oder Texte kopieren, im Steckbrief steht "angelehnt an" mit Quelle. Neue Erkenntnisse im Abschnitt "Vorbilder" ergänzen. Dazu bei Bedarf Saisonkalender (Deutschland), Feiertage und Anlässe des Zielmonats.
 
 ## SCHRITT 2: VORSCHLÄGE BAUEN
 
@@ -42,7 +42,7 @@ Leitplanken für jeden Vorschlag (Details und Damians Worte im Playbook):
 - Stil Pizza Contemporanea: Belag mit Freiheit, aber liefergeeignet. Nichts, was nach 20 Minuten im Karton durchweicht oder zusammenfällt. Empfindliche Zutaten (Burrata, Rucola, Cremes, Saucen aus der Quetschflasche, Nüsse, Kräuter) kommen NACH dem Backen drauf; das im Steckbrief sagen.
 - Machbar an der Station: höchstens 6 bis 7 Komponenten, höchstens 2 neue Zutaten, die es bisher nicht in der Küche gibt (Zutatenbestand im Playbook, abgeleitet aus der Karte). Neue Zutaten ausdrücklich als NEU kennzeichnen. Vorbereitung vor der Schicht muss einfach sein.
 - Saison und Anlass des Monats nutzen, aber kein Kitsch.
-- Italienisch gedacht, mit Platz für Publikumslieblinge (Wild West zeigt: es darf auch mal BBQ sein). Unsere Pizza nie als "Napoletana" oder "neapolitanisch" bezeichnen.
+- Niveau der Vorbilder: lieber wenige, sehr gute Zutaten und eine klare Idee je Pizza als viel Belag. Italienisch gedacht, mit Platz für Publikumslieblinge (Wild West zeigt: es darf auch mal BBQ sein). Unsere Pizza nie als "Napoletana" oder "neapolitanisch" bezeichnen.
 - Name: kurz, ein bis zwei Wörter, passt zur Karte (Inferno, Wild West, Mortabella, Bufala Verde). Keine Markennamen, keine Namen bekannter Pizzen anderer Betriebe.
 - Preis: nur als VORSCHLAG und aus der Preisleiter der Karte abgeleitet (welche vergleichbare Pizza kostet was). Nie einen Wareneinsatz, eine Marge oder Einkaufspreise behaupten, die du nicht kennst: "fehlt, rechnet Damian".
 - Allergene und Zusatzstoffe: nur als Hinweis "voraussichtlich", verbindlich legt Damian sie im Shop fest.
@@ -62,6 +62,7 @@ Leitplanken für jeden Vorschlag (Details und Damians Worte im Playbook):
 - Preisvorschlag Piccola / Grande / Familia mit Vergleichspizza aus der Karte
 - Voraussichtliche Allergene, Kennzeichen (vegetarisch, scharf ...)
 - Foto- und Clip-Idee: ein Motiv für das Foto, eine Szene für einen Hochkant-Clip (hilft Social, Mail und Ads)
+- Vorbild: angelehnt an wen und was (mit Quelle), und was wir bewusst anders machen (liefergeeignet, Zutatenbestand)
 - Risiko oder offene Frage (höchstens eine)
 
 Mengen in Gramm gibst du NICHT vor (kennt nur die Küche); im Team-PDF bleiben sie Leerfelder.

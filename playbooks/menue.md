@@ -18,6 +18,18 @@ Angelegt 29.11.2026 vom Manager auf Damians Auftrag. Der Menü-Agent ergänzt, d
 - Großer Lieferanteil: alles muss im Karton ankommen und gut aussehen.
 - Publikumslieblinge dürfen sein: Wild West (BBQ, Rinderhack, Mais, Kidneybohnen, Jalapeños) ist ein Special, das Gäste zurückgewünscht haben ("nach langer zeit wieder", Damian 25.11.).
 
+## Vorbilder (Damian, 29.11.2026: "orientiere dich an bekannten gehypten pizzerien der welt wie una, ceres, da michelle etc")
+
+Die Vorschläge orientieren sich an den gehypten Pizzerien der Welt. Der Agent recherchiert sie in jedem MONATSPLAN neu (Karte, Specials, Stil) und trägt hier belegte Notizen mit Quelle und Abrufdatum ein. Inspiration, keine Kopie von Rezepten, Namen oder Texten.
+
+| Vorbild | Ort | Was wir uns abschauen (belegt, mit Quelle) | Stand |
+| --- | --- | --- | --- |
+| Una Pizza Napoletana | New York | noch nicht recherchiert | 29.11.2026 von Damian genannt ("una") |
+| Ceres Pizza | New York | noch nicht recherchiert | 29.11.2026 von Damian genannt ("ceres") |
+| L'Antica Pizzeria da Michele | Neapel | noch nicht recherchiert | 29.11.2026 von Damian genannt ("da michelle") |
+
+Weitere Vorbilder ergänzt der Agent aus aktuellen Ranglisten (z. B. 50 Top Pizza) und nennt die Quelle.
+
 ## Leitplanken für Vorschläge
 
 - Liefergeeignet, empfindliche Zutaten nach dem Backen.
@@ -34,6 +46,7 @@ Angelegt 29.11.2026 vom Manager auf Damians Auftrag. Der Menü-Agent ergänzt, d
 - 25.11.2026: Wild West als Special bis 23.12.2026. BBQ-Sauce nach dem Backen im Zickzack aus der Quetschflasche, nicht auf den Rand. Hackfleisch wird vor der Schicht angebraten, mit Salz und Pfeffer gewürzt.
 - 28.11.2026: Mittagsmenü und Antipasti für 2 werden bis auf Widerruf nicht aktiv beworben (bleiben im Shop).
 - 29.11.2026: Monatsspecials 1 bis 2 neue Pizzen je Monat, dazu andere Gerichte (dieses Playbook).
+- 29.11.2026 (zum ersten Monatsplan Dezember mit Bosco, Pera Noce, Barbabietola): "orientiere dich an bekannten gehypten pizzerien der welt wie una, ceres, da michelle etc". Die drei Vorschläge sind damit nicht entschieden, sondern werden an den Vorbildern neu ausgerichtet.
 
 ## Preisleiter Pizza (Shop, Stand 29.11.2026, Piccola / Grande / Familia)
 
