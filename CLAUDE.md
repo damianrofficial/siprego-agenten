@@ -11,6 +11,7 @@ Repo der automatisierten Marketing-Agenten der Siprego GbR (Pizza Contemporanea 
   - `newsletter`: Brevo (Modi HAUPTMAIL, ZWEITMAIL)
   - `ads`: Meta Ads, Google Ads und TikTok Ads, Zahlen über Metricool, Änderungen an Meta Ads über den Meta-Connector (Modi PIZZERIA, CATERING, UMSETZEN)
   - `check`: Kontrolllauf gegen Shop und Playbooks, ändert nichts
+  - `menue`: Menü und Monatsspecials (Modi MONATSPLAN, IDEE), angelegt 29.11.2026: schlägt jeden Monat 1 bis 2 neue Pizzen als Special und weitere Gerichte vor, ändert nichts im Shop
 - Ablauf, Wochenplan der Aufrufe, Fragen-Regeln und Umsetzung von Damians Antworten: `manager/ablauf.md`.
 - Unteragenten sprechen nie direkt mit Damian. Sie liefern ihren Eintrag an den Manager zurück, der Manager trägt ihn in `manager/postfach.md` ein.
 
@@ -23,11 +24,13 @@ Repo der automatisierten Marketing-Agenten der Siprego GbR (Pizza Contemporanea 
 | `playbooks/social-catering.md` | Catering: Kanäle, CI der Landingpage, Fakten, Themenliste, Bildbestand, Freigabe | Social-Catering-Agent ergänzt, Manager trägt Entscheidungen ein |
 | `playbooks/social-design.md` | Design für Statics und Static-Ads | selten |
 | `playbooks/social-hook-stil.md` | Text-Hook für Reels (nur noch Ausnahme) | selten |
+| `playbooks/menue.md` | Food-Konzept, Leitplanken, Preisleiter, Zutatenbestand, Special-Historie, Ideenspeicher | Menü-Agent ergänzt, Manager trägt Entscheidungen ein |
 | `playbooks/ads.md` | Werbekonten, Metricool-Feld-IDs, Ziele, Regeln, Fluent-Forms-Sheet | Ads-Agent ergänzt, Manager trägt Entscheidungen ein |
-| `logs/social-log.md`, `logs/social-catering-log.md`, `logs/ads-log.md` | Protokoll je Lauf | die Agenten |
+| `logs/social-log.md`, `logs/social-catering-log.md`, `logs/ads-log.md`, `logs/menue-log.md` | Protokoll je Lauf | die Agenten |
 | `logs/umsatz.md` | Z-Berichte, Tages- und Wochenumsätze, Prognosen | Manager |
 | `manager/postfach.md` | Warteschlange "Offene Fragen an Damian", "Entscheidungen von Damian", Eingänge der Agenten | nur der Manager |
-| `scripts/` | hookstyle.py (Reel-Hook), brand_static.py (Statics) | |
+| `scripts/` | hookstyle.py (Reel-Hook), brand_static.py (Statics), shop_karte.py (Karte aus dem Shop lesen) | |
+| `anleitungen/` | Team-Anleitungen als PDF je Special, vorlage-anleitung.html (drei Abschnitte: Vorbereitung, Vor dem Backen, Nach dem Backen) | Manager |
 | `alt/geplante-aufgaben/` | Originale der 8 bisherigen geplanten Aufgaben (Prompt, Zeitplan, Modell). Nur Referenz, nicht ausführen | niemand |
 
 ## Regeln für alle (Damian, Sept bis Nov 2026)

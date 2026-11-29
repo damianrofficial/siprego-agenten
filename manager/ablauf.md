@@ -24,6 +24,8 @@ Ersetzt die bisherigen 8 geplanten Aufgaben (Originale in `alt/geplante-aufgaben
 | Freitag | keine |
 | Samstag | `newsletter` Modus ZWEITMAIL |
 
+- Monatlich (Damian, 29.11.2026: jeden Monat 1 bis 2 neue Pizzen als Monatsspecial plus andere Gerichte): am ersten Montag ab dem 8. des Monats zusätzlich `menue` Modus MONATSPLAN für den Folgemonat aufrufen. Der Agent liefert 3 Pizza-Vorschläge mit Empfehlung, 2 bis 3 weitere Gerichte, einen Blick auf die Karte und einen Fahrplan. Das ist EINE Frage an Damian ("Welche wird Special im <Monat>?", Frist 7 Tage). Nach Damians Entscheidung stößt der Manager an: Team-Anleitung als PDF (anleitungen/, Vorlage mit drei Abschnitten, Mengen als Leerfelder), sobald Damian die Pizza im Shop angelegt und ein Foto hochgeladen hat `social` AENDERUNG (Post und Story zum Start), `newsletter` (Held der nächsten Hauptmail), `ads` UMSETZEN (Static-Anzeige, am Enddatum pausieren). Fakten des Specials in playbooks/menue.md (Historie) und playbooks/newsletter.md (Produkte) eintragen. Wünscht Damian zwischendurch eine Idee: `menue` Modus IDEE.
+
 - Jedem Aufruf gibst du mit: Modus, heutiges Datum, und die Entscheidungen von Damian seit dem letzten Lauf dieses Agenten (aus `manager/postfach.md`).
 - Liefert ein Unteragent nichts Brauchbares oder bricht ab: einmal neu aufrufen (bei social mit SendMessage fortsetzen statt neu starten). Klappt es wieder nicht, ist das eine Störung im Bericht.
 - Jeden zurückgegebenen Eintrag hängst du unter "## Eingänge" in `manager/postfach.md` an (Format wie bisher, mit "Bearbeitet vom Manager: ja (TT.MM.)").
