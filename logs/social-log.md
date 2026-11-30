@@ -1033,3 +1033,71 @@ Planer Sa 28.11. bis So 06.12. (Marke 7383922): 439946823 Sa 17:15 Story fest; 4
 - Mi 02.12. ist ohne Reel, nichts angelegt (Wochenplan Mo 30.11., frei: 6406).
 - Im Planer steht außerdem ein Entwurf, der nicht aus diesem Lauf stammt: 445343959, Fr 04.12. 18:00, Instagram Karussell "Was ist eigentlich eine Pizza Contemporanea?" (8 Bilder, draft true, angelegt 28.11. 12:12). Nicht angefasst.
 - Gesperrt bis 13.01.2027: 6413 und 6414. Teig falten (6322) nach Damians Urteil nicht wieder vorschlagen. Nächste freie Nummer: #26. Im Playbook eingetragen.
+
+## Lauf Mo 30.11.2026 (Wochenplan KW49, Mi 02.12. bis So 06.12., Modus WOCHENPLAN über den Siprego Manager, alles Entwurf)
+
+### Geprüft
+
+- Playbooks social, social-design, newsletter, Postfach (Entscheidungen bis 29.11.), Social-Log. Planer 23.11. bis 14.12. gelesen (08:33).
+- Mediathek 08:33: neueste Datei ist ID 6422 (Karussell-Slide 8, 28.11.). Seit 6422 KEIN neuer Upload von Damian. Frei waren nur Clip 6406 und Foto 6324.
+- Shop Mo 30.11. 08:35 (scripts/shop_karte.py, 58 Produkte): Inferno aktiv, Piccola 16,90 €, Grande 18,90 €, Familia 31,90 €, Zutaten wie im Playbook. WILD WEST steht in den Shop-Daten NICHT als Produkt (kein Treffer für Wild West, BBQ oder Jalapeños; das Skript meldet mehrere gelistete Produkt-IDs ohne Produktdaten, "vermutlich ausverkauft oder gerade nicht bestellbar"). Montag ist Ruhetag, Ursache nicht geklärt. Vor jedem Wild-West-Post Shop erneut prüfen. Dem Manager gemeldet.
+- Nummern-Prüfung Ungeschnitten (Metricool Analytics IGRE03, 16.11. bis 30.11.): letztes Reel #25 (So 29.11.), kein manuelles Reel von Damian. #22 fehlt in Analytics (von Damian archiviert). Nächste Nummer #26.
+
+### Auswertung KW48 (Metricool Analytics, Abruf Mo 30.11. 08:34, organisch)
+
+| Post | Instagram Reichweite | Aufrufe | Interaktionen (Likes / Speichern / Teilen) | mittlere Wiedergabe | TikTok Aufrufe / Likes |
+| --- | --- | --- | --- | --- | --- |
+| Di 24.11. 17:30 Stellenpost Fahrer (Feed) | 276 | 485 | 0 | | nur IG |
+| Mi 25.11. 18:30 Wild West (Feed) | 230 | 368 | 1 (1 / 0 / 0) | | nur IG |
+| Do 26.11. 17:30 Ungeschnitten #20 Belegen | 1.830 | 2.305 | 26 (19 / 3 / 4) | 14,0 s | 1.091 / 24, 1 Kommentar |
+| Do 26.11. 19:30 Ungeschnitten #21 Ofen | 1.623 | 2.026 | 29 (27 / 1 / 1) | 12,0 s | 1.059 / 15 |
+| Fr 27.11. 18:30 Ungeschnitten #23 Teig portionieren | 1.920 | 2.388 | 28 (27 / 0 / 1) | 10,4 s | 776 / 5 |
+| Sa 28.11. 14:00 Ungeschnitten #22 Teig falten | fehlt (auf Instagram archiviert) | fehlt | fehlt | | 766 / 11 |
+| Sa 28.11. 17:30 Ungeschnitten #24 Ofen | 1.522 | 1.788 | 17 (15 / 0 / 1, 1 Kommentar) | 8,6 s | 911 / 8, 1 Teilen |
+| So 29.11. 12:00 Ungeschnitten #25 Pizza schneiden (rund 20 Stunden alt) | 1.560 | 1.828 | 10 (10 / 0 / 0) | 8,2 s | 844 / 7 |
+
+- Storys (BLACK15 Mi und Sa, Wild West Mi, Stellenpost Di): Metricool liefert für die Woche keine Story-Reichweite (Feld leer), Zahlen fehlen.
+- Konto Instagram: Follower 3.846 (So 22.11.) auf 3.868 (So 29.11.), plus 22. Kontoreichweite Summe der Tage Mo bis So 75.647 (Vorwoche 80.800). Interaktionen Feed plus Reels 111 (Vorwoche 87).
+- TikTok: Follower 3.292 auf 3.324, plus 32. Sechs Videos mit zusammen 5.447 Aufrufen.
+- Mittags gegen abends: #25 (So 12:00) hat nach rund 20 Stunden 1.560 Reichweite und liegt damit auf Höhe der Abend-Reels (1.522 bis 1.920), aber mit den wenigsten Interaktionen der Woche (10 gegen 17 bis 29). Das Mittags-Reel am Do 19.11. hatte nur 730. Lesart: Sonntag 12:00 funktioniert für Reichweite, der Abend bringt mehr Reaktionen; ein Post reicht nicht für eine Regel. Reels bleiben abends, Sonntag 12:00 ist als zweiter Slot brauchbar.
+- Feed-Bilder bleiben schwach: 230 und 276 Reichweite, zusammen 1 Interaktion. Ein Reel bringt rund das Siebenfache.
+
+### Medien (WordPress-Mediathek)
+
+- ID 6406 IMG_0435.mov erneut geprüft: 3840x2160 mit rotation -90 (hochkant), 8,2 s, Ton sehr leise (mean -43,6 dB). Kontaktbogen angesehen: Teig im Kunststoffbehälter, Hand zieht den Teig vom Rand, lange Glutenfäden. Keine Person, keine Schrift, keine Spiegelung feststellbar. Schwächen: Hand kommt erst nach rund 2 Sekunden ins Bild, fast kein Ton, nur 8 Sekunden. Posting-Version ganzer Clip, 1080x1920, H.264, 30 fps, crf 19, Originalton unverändert, kein Text, keine Musik: ID 6425 https://siprego.de/wp-content/uploads/2026/11/siprego-ungeschnitten-26-teig-2026-12-03-reel.mp4 (7,9 MB).
+- ID 6324 IMG_0260.jpeg (1440x1920): Inferno auf dem Holzbrett vor der Fassade. In voller Größe geprüft: Kennzeichen des geparkten Autos nicht lesbar (unscharf). Das Schild des Nachbarlokals links ist klein lesbar. Feed-Zuschnitt 4:5 (ganze Breite, Zeilen 70 bis 1870, sonst unverändert): ID 6423 https://siprego.de/wp-content/uploads/2026/11/siprego-inferno-fassade-2026-12-02-feed.jpg. Story 1080x1920 im Website-Design (Label "MITTWOCH OFFEN · 11 BIS 22 UHR", Headline "Inferno. Wieder da.", Foto als Karte mit engem Ausschnitt nur auf die Pizza, ohne Auto und ohne Nachbarschild, "ab 16,90 €", "Bestellen im Siprego Shop"): ID 6424 https://siprego.de/wp-content/uploads/2026/11/siprego-inferno-wieder-da-2026-12-02-story.jpg. Bauskript im Scratchpad code/story_inferno.py.
+
+### Geplante Posts (Metricool 7383922, alle draft true, autoPublish true, PENDING, per getScheduledPosts um 08:38 bestätigt)
+
+| Nr. | Tag | Zeit | Kanal | Format | Metricool-ID | Datei |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Mi 02.12. | 12:00 | Instagram | Story Inferno wieder da | 447291308 (uuid -5412041043118306490) | 6424 |
+| 2 | Mi 02.12. | 18:00 | Instagram | Feed-Foto Inferno vor der Fassade | 447291395 (uuid -1092881210779090486) | 6423 |
+| 3 | Do 03.12. | 18:00 | Instagram | Reel Ungeschnitten #26 Teig | 447291440 (uuid -6726795282044664660) | 6425 |
+| 3 | Do 03.12. | 18:00 | TikTok | Ungeschnitten #26 Teig | 447291469 (uuid 5969373649791174158) | 6425 |
+| 4 | Fr 04.12. | 18:00 | Instagram | Karussell Pizza Contemporanea (vom 28.11., nicht angefasst) | 445343959 | 6415 bis 6422 |
+
+- Mittwoch folgt der Mittwoch-Regel (Zeile "Mittwoch offen, 11 bis 22 Uhr", Story plus Feed, Bestell-Posts ab 12:00) und dem Vorschlag im Newsletter-Playbook für die Hauptmail Mi 02.12. ("Inferno ist wieder da", gilt nur, wenn kein Nikolaus-Gutschein kommt). Kommt der Gutschein, bleibt der Inferno-Post trotzdem richtig, weil er kein Angebot nennt.
+- Preise in Post 2 (Piccola 16,90 €, Grande 18,90 €) und Story (ab 16,90 €) aus dem Shop vom 30.11. 08:35. "Zwischendurch war sie ausverkauft" stützt sich auf So 22.11. (Story "Heute ausverkauft") und Shop 23.11.
+- Keine Erwähnung von Mittagsmenü, Antipasti für 2, Codes, Nikolaus, Feiertagszeiten, Wild West, zweitem Special. Kein "Napoletana" außer im Karussell-Text vom 28.11. (dort als Vergleich, nicht als eigene Pizza).
+- Musik: keine (Raw-Reel mit Originalton). Text-Hook: keiner.
+
+### Ausgefallen
+
+- Sa 05.12. 18:30 (Reel) und So 06.12. (Reel): kein Clip. Kein Lückenfüller mit Foto, weil Feed-Bilder zuletzt 230 bis 276 Reichweite hatten. Lädt Damian bis Fr 04.12. neue Hochkant-Clips hoch, werden beide Tage per AENDERUNG belegt (#27, #28).
+- Nikolaus (So 06.12.): kein Post, weil kein Angebot bestätigt ist.
+- Wild West: kein Post. Bild 6373 ist verbraucht (230 Reichweite), ein Hochkant-Clip fehlt, und das Produkt war am 30.11. 08:35 in den Shop-Daten nicht sichtbar.
+
+### TikTok-Nachzug, Stand Mo 30.11.2026 08:34 (Zeitraum 16.11. bis 30.11.)
+
+- 10 Instagram-Reels in Analytics (#16 Di 17.11., Inferno Mi 18.11., #17 Do 19.11., #18 Sa 21.11., #19 So 22.11., #20 und #21 Do 26.11., #23 Fr 27.11., #24 Sa 28.11., #25 So 29.11.), dazu #22 (archiviert). Alle stammen vom Agenten und stehen mit gleicher Nummer auf TikTok (11 TikTok-Videos im Zeitraum). Kein manuelles Reel von Damian. Nichts nachzuziehen.
+- TikTok #22 (7713207534810696982, Teig falten) ist weiter online, 766 Aufrufe, 11 Likes. Entfernen kann nur Damian in der App.
+
+### Offene Punkte (an den Manager)
+
+- Freigabe Wochenplan KW49 (Posts 1 bis 3; Post 4 läuft in der Karussell-Frage).
+- Wild West fehlt in den Shop-Daten (30.11. 08:35): ausverkauft, Ruhetag-Effekt oder raus?
+- Rohmaterial: nach dieser Woche ist kein Clip und kein Foto mehr frei. Wünsche: Wild West mit BBQ-Zickzack, Arancini aus der Fritteuse, Teiglinge formen (Staglio), alle hochkant.
+- KW50 vormerken: zweites Dezember-Special ab Mi 09.12. (Entscheidung offen), dafür Foto von oben und ein Hochkant-Clip nötig.
+- Gesperrt bei Veröffentlichung: 6324 bis 13.01.2027, 6406 bis 14.01.2027. Nächste freie Ungeschnitten-Nummer danach #27.
+- Weiter offen, niedrig: private Screenshots 6409 und 6188 und Clip 6136 liegen öffentlich in der Mediathek, Querclip-Entwürfe 441354977 und 441354999 (überfällig, gehen nicht raus).
