@@ -745,3 +745,7 @@ Bearbeitet vom Manager: ja (01.12.)
 ### 2026-12-01 | Damian | Bestellwert Shop und Lieferando 50 €
 (Damian, 01.12.2026: "durchschnittlicher bestellwert über shop / lieferando liegt bei 50€") Durchschnittlicher Bestellwert Shop und Lieferando: 50 € (Shop November laut orderu 50,64 €; Kasse gesamt 42,86 € je Bon). Damit Lieferando je Bestellung rund 10 € Gebühr (14 % = 7 € plus 3 € Top-Rank, zusammen 20 %), im eigenen Shop 5 € (10 % günstiger): Unterschied rund 5 € je Bestellung. Von 1 € Bruttoumsatz bleiben über Lieferando rund 0,57 €, über eigene Kanäle rund 0,77 € (vor Lieferkosten und Personal). Schwellen unverändert rund 1,3 € bzw. 1,8 € Mehrumsatz je Werbe-Euro.
 Bearbeitet vom Manager: ja (01.12.)
+
+### 2026-12-01 | Entscheidung von Damian | Personen in den neuen Aufnahmen freigegeben
+(Damian, 01.12.2026, zu den Aufnahmen für die neuen Varianten des Reels "Beste Pizza in Augsburg", Uploads nach Mediathek-ID 6425: "Alle Menschen in den Aufnahmen haben zugestimmt") Für diese Uploads sind erkennbare Gäste und Team freigegeben (Reels, Posts, Anzeigen). Gilt nicht automatisch für ältere Mediathek-Dateien.
+Bearbeitet vom Manager: ja (01.12.)
