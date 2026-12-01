@@ -13,7 +13,7 @@ Gemeinsames Postfach der Siprego-Agenten (Social Wochenplan, Newsletter Hauptmai
 ## Eingänge" an. Der Manager-Berichts-Lauf (Mo bis Sa 09:45) fasst zusammen und pflegt die Warteschlange, der Manager-Fragen-Lauf (Mo bis Sa 10:15) stellt Damian die Fragen einzeln und trägt seine Antworten unter "## Entscheidungen von Damian" ein. Damian trägt hier nichts selbst ein; Notizen an die Agenten gehören in die Playbooks. Angelegt 04.11.2026.
 
 ## Offene Fragen an Damian
-- [gestellt am 01.12. 22:05] Social | Beste-Pizza-Variante A, Ende: A fertige Pizza auf der Schaufel im Ofen (verlangsamt) ... B Nachdreh Pizza kommt aus dem Ofen | Frist Mi 02.12. 12:00 | Ohne Antwort: A
+- [beantwortet 01.12. 23:21] Social | Beste-Pizza-Variante A, Ende: A fertige Pizza auf der Schaufel im Ofen (verlangsamt) ... B Nachdreh Pizza kommt aus dem Ofen | Frist Mi 02.12. 12:00 | Ohne Antwort: A | Antwort: Damian lädt neue Clips hoch ("Neue Clips hochgeladen", 6444 bis 6448) | B = Nachdreh geliefert: Ende von A2 wird "Pizza kommt aus dem Ofen" aus 6448/6447, Social-Agent baut A2
 - [offen, als Nächstes] Ads Catering | Wie viele der 125 Catering-Anfragen seit 01.09. wurden gebucht, mit welchem Auftragswert, am besten je Quelle (Google 39, Meta bezahlt 32, Meta organisch 18, sonstige 36)? | Frist Mo 07.12. 12:00 | A Zahlen aus Pipedrive ... B nicht greifbar, weiter mit 15 % Abschluss und 5.750 € je Event | Ohne Antwort: B
 - [offen] Google Ads (nur Damian) | Abschaltliste Catering 01.12.: 11 Keywords der Hochzeitskampagne pausieren, Kampagne "Firmencatering 2026-07" pausieren bis Februar, Negativ-Keywords; Pizzeria: "Pizza Bestellen - Augsburg" pausieren
 - [offen, niedrig] Ads Pizzeria | Awareness ganz pausieren (weitere 70 €/Woche)? Prüfen Mo 07.12.
