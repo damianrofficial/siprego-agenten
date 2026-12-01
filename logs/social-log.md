@@ -1123,3 +1123,43 @@ Planer Sa 28.11. bis So 06.12. (Marke 7383922): 439946823 Sa 17:15 Story fest; 4
 - Kontaktbögen und lokale Kopien im Scratchpad unter out/ (kontaktbogen-varA.jpg, kontaktbogen-varB.jpg, schnittliste-A.json, schnittliste-B.json).
 - Offen: Biss- oder Gäste-Szene fehlt (Ende deshalb Team bzw. Hand mit Stück). Musikrechte der Originalspur für Anzeigen nicht belegt (läuft seit 08.10. so). Badge im zweiten Schritt behalten oder weglassen (ohne Badge bräuchte es die Rohclips der Szenen aus 6431). Texte folgen im zweiten Schritt.
 - Nachdreh-Wünsche: jemand beißt in ein Stück (hochkant, nah, 5 s); langer Käsefaden beim Hochheben eines frisch gebackenen Stücks; Teig von Hand ausziehen in 4K hochkant.
+
+## Lauf Di 01.12.2026 21:22, Modus AENDERUNG: drei gespiegelte Reposts für KW49 (Do 03.12., Sa 05.12., So 06.12.)
+
+Auftrag Damian über den Manager (01.12.): "Hast du noch Content zum posten? Falls nicht, kannst du alte Videos die gut performt haben spiegelverkehrt erneut posten."
+
+### Analytics seit 01.09.2026 (Metricool, Abruf 01.12. 21:25)
+
+- Instagram-Reels nach Reichweite: 26.09. "Wie entsteht der perfekte Teig?" 34.265 / 437 Interaktionen; 12.09. "Wie wird der beste Teig gemacht?" 14.551 / 191; 09.10. Ungeschnitten #1 4.451 / 54; 22.09. Arancini "Außen knusprig" 3.376 / 18; 07.11. Dough diary #3 3.245 / 23; 19.09. Staglio 3.129 / 34; 14.10. Ungeschnitten #3 3.014 / 46; 08.11. Ungeschnitten #10 2.988 / 35. Zu keinem dieser acht liegt eine Datei in der Mediathek (alle manuell oder vor dem Agenten gepostet).
+- TikTok nach Aufrufen: 02.10. Arancini Spinaci 420.763 (179 Likes); 23.10. "48 Stunden für diesen Teig" 362.266 (162); 08.10. "Beste Pizza in Augsburg" 336.501 (328); 18.10. "Wie lang wird der Käsefaden?" 270.914 (108); 21.10. "Erst backen, dann belegen?" 270.396 (93); 03.10. Antipasti-Platte 131.411 (154); 26.09. Teig 62.358 (796); 12.09. Teig 29.683 (323). Die Werte über 100.000 bei wenigen Likes deuten auf bezahlte Reichweite, nicht geprüft.
+- Mit Datei und älter als 4 Wochen (vor 03.11.) gibt es nur die sechs Agenten-Reels vom 18.10. bis 30.10. (IDs 5929, 5948, 5949, 5953, 6025, 6035). Alle tragen einen eingebrannten Text-Hook, deshalb Rohclips aus Damians Upload vom 17.10. geprüft.
+
+### Schrift-Prüfung der Rohclips (gespiegelt, Kontaktbögen angesehen)
+
+- Genommen: 5914 (keine Schrift; Speisekarten-Aufsteller im Hintergrund der ersten 2 Sekunden unscharf, nicht lesbar), 5925 (keine Schrift, Messer zeigt die unbeschriftete Seite), 5915 erst ab 6,4 s (davor Messergravur klein lesbar, deshalb Anfang weggelassen; ab 6,4 s keine Schrift).
+- Verworfen: 5916 Teiglinge (Leuchtschrift, Mehlsack, Red-Bull-Dose), 5909 Teig ausziehen (Mehlsack, Aufdruck am Shirt), 5920 Ofen (Schriftzug am Ofen, Kartons mit Logo, Zettel an der Scheibe), 5911 (Kartons mit Logo), 5912 (Speisekarte, Wandbild), 5913 (Messergravur, 23,6 s), 5903 bis 5907 (Pizzen am Fenster, kaum Handlung, Lieferwagen und Tram mit Aufschrift im Hintergrund). 5910 (Pizza schneiden, keine Schrift) nicht genommen: nie veröffentlicht, also kein Repost; als freier Clip vormerken, Verwendung im Reel vom 15.11. vorher prüfen.
+
+### Dateien (hflip, 1080x1920, H.264, 30 fps, crf 19, Originalton unverändert, kein Hook, keine Musik)
+
+- https://siprego.de/wp-content/uploads/2026/12/siprego-repost-arancini-kaesefaden-2026-12-03-reel.mp4 (ID 6440, aus 5914 siprego-upload-11.mp4, ganzer Clip 7,4 s, mean_volume -37,4 dB)
+- https://siprego.de/wp-content/uploads/2026/12/siprego-repost-arancini-ragu-2026-12-05-reel.mp4 (ID 6441, aus 5925 siprego-upload-18.mp4, ganzer Clip 14,6 s, -35,5 dB)
+- https://siprego.de/wp-content/uploads/2026/12/siprego-repost-arancini-genovese-2026-12-06-reel.mp4 (ID 6442, aus 5915 siprego-upload-12.mp4, ab 6,4 s, 7,0 s, -38,3 dB)
+- Original aller drei: Reel "Wie lang wird der Käsefaden?" vom So 18.10.2026 (ID 5929; Instagram 974 Reichweite / 8 Interaktionen, TikTok 270.914 Aufrufe / 108 Likes), darin 5914 als Hook, 5925 und 5915 als Füllungen.
+
+### Fest geplant (draft false, autoPublish true, PENDING, per getScheduledPosts 21:33 zurückgelesen)
+
+| Tag | Zeit | Instagram Reel | TikTok | Datei |
+| --- | --- | --- | --- | --- |
+| Do 03.12. | 18:00 | 450037538 (uuid -1361547386741698911) | 450037619 (uuid -4356538255570089276) | 6440 |
+| Sa 05.12. | 18:30 | 450037706 (uuid -8013991421426580590) | 450037789 (uuid 1571164666134022724) | 6441 |
+| So 06.12. | 17:30 | 450037867 (uuid 3591640867387229095) | 450037952 (uuid 4747422030723764005) | 6442 |
+
+- Captions neu, ohne Nummer: Do "Home of Arancini.", Sa "Original Rezept aus Sizilien.", So "Welche Füllung nimmst du?" (Ragù, 4 Käse, Spinaci, Genovese laut Newsletter-Playbook). Öffnungszeit des Tages, Shop 10 % günstiger als Lieferando, Adresse, Telefon, #pizzacontemporanea. Kein Code, kein Preis, kein Nikolaus.
+- Nicht angefasst: Mi 02.12. Story 447291308 und Foto 447291395, Fr 04.12. Karussell 445343959, Entwürfe #26 447291440 und 447291469 (liegen weiter als Entwurf auf Do 03.12. 18:00).
+- Kontaktbogen der drei gespiegelten Clips: Scratchpad kontaktbogen-reposts-kw49.jpg.
+
+### Offene Punkte (an den Manager)
+
+- Alle drei Reposts zeigen Arancini, weil nur diese Rohclips ohne Schrift sind. Die wirklich starken Reels (Teig 12.09. und 26.09., Ungeschnitten #1 und #3) sind nur repostbar, wenn Damian die Originaldateien in die Mediathek lädt.
+- Ton der drei Clips ist leise (unverändert laut Auftrag).
+- Neue Uploads von Damian vom 01.12. 21:57 bis 22:00 (IDs 6431 bis 6437, sieben Videos) liegen in der Mediathek, in diesem Lauf nicht gesichtet.
