@@ -749,3 +749,7 @@ Bearbeitet vom Manager: ja (01.12.)
 ### 2026-12-01 | Entscheidung von Damian | Personen in den neuen Aufnahmen freigegeben
 (Damian, 01.12.2026, zu den Aufnahmen für die neuen Varianten des Reels "Beste Pizza in Augsburg", Uploads nach Mediathek-ID 6425: "Alle Menschen in den Aufnahmen haben zugestimmt") Für diese Uploads sind erkennbare Gäste und Team freigegeben (Reels, Posts, Anzeigen). Gilt nicht automatisch für ältere Mediathek-Dateien.
 Bearbeitet vom Manager: ja (01.12.)
+
+### 2026-12-01 21:45 | Social-Media-Agent | Beste-Pizza-Anzeige, 2 Schnittvarianten ohne Text | Status: OK
+Auftrag Damian 01.12. (Gemini-Analyse als Briefing). Uploads 6431 bis 6437 gesichtet (6431 Video ohne Texte mit Musik und eingebranntem Logo-Badge, 6436 Original mit Text, 6432 Stück Inferno mit Schere, 6433 Ofen und Schaufel, 6434 und 6435 Pizzaiolo belegt (Gesicht), 6437 Stück in der Sonne). Variante A "Cheese-Pull-Hook" 19,3 s, 14 Schnitte, Mediathek 6438; Variante B "Handarbeit-Hook" 16,2 s, 13 Schnitte, Mediathek 6439. Beide 1080x1920, Originalmusik, Schnitte auf 123 BPM, ohne Text, Teigballen je 0,5 s, keine Knetmaschine, keine Nachtaufnahme; Ende A Pizzaiolo mit Leuchtschrift, Ende B Stück in der Sonne. Badge auf allen Szenen nachgebaut. Fehlt im Material: Biss-Szene, langer Käsefaden, Teig von Hand ausbreiten (Nachdreh-Wünsche). Musikrechte für Anzeigen nicht belegt (läuft so seit 08.10.). Textvorschläge A1, A2, B1, B2 im Log; "Jeden Tag" nicht belegt. Nichts gepostet oder in Meta. Kontaktbögen vom Manager angesehen.
+Bearbeitet vom Manager: ja (01.12.)
