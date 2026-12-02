@@ -560,3 +560,4 @@ Bearbeitet vom Manager: ja (29.11.)
 - Vorher 07:57: "Wild West - Static 2026-11-25" (120251735064650078) pausiert, weil Wild West im Shop fehlte. 08:08 wieder ACTIVE nach Damians Nachricht "wild west ist wieder aktiviert" (Shop geprüft: aktiv, 15,90/17,90/28,90 €). Status gelesen: ACTIVE, effective_status IN_PROCESS.
 - Entwürfe Inga Arancini (120251623392930078) und Beste Pizza Shop-Link (120251820471500078) weiter nicht live (nicht unter den live-Anzeigen).
 - Hinweis: Ab 08:00 Sicherheitsvorfall auf siprego.de (Web-Shell auf /wp-json bei Upload). Startseite und ?change=store für Besucher um 08:10 normal, Anzeigen laufen weiter. Siehe manager/postfach.md.
+- Frequenz-Stichprobe 02.12. 08:20 (last_7d, Spend über 0): höchster Wert Wild West 2,30 (149 € Spend), dann RT 80 Gäste v5 1,92, Beste Pizza 1,79. Nichts über 2,5, kein Handlungsbedarf.
