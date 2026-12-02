@@ -552,3 +552,11 @@ Bearbeitet vom Manager: ja (29.11.)
 - Prüfen: Mi 02.12. 08:00 Status und 105 €; Mo 07.12. KW49 (Sales Mi bis So höchstens rund 710 € erwartet, Übergangswoche).
 
 - (Damian, 01.12.2026: "rechne mit 13.500€ wochenziel") Wochenziel Pizzeria 13.500 € (ersetzt 13.000 € für KW49 und KW50; gilt bis Damian es ändert). 8-%-Rahmen damit 1.080 €/Woche für alles: Google rund 63 €, Awareness 7 x 10 = 70 €, Sales 7 x 135 = 945 €, zusammen 1.078 €. UMGESETZT vom Manager 01.12.: Sales-Kampagne 120251130156120078 Tagesbudget 105 auf 135 € (unter Damians früherem Stand 160 €), veröffentlicht nur mit object_ids der Kampagne, publish_as_active false; zurückgelesen: 135 €, status PAUSED. Entwürfe 120251623392930078 und 120251820471500078 weiter nur Entwurf. Quote bei Ist-Umsatz: 8,0 % bei 13.500 €, 9,0 % bei 12.000 €, 9,8 % bei 11.000 €. Montagsregel bleibt: Quote der Vorwoche (Ist) über 8 % heißt Sales minus 10 €/Tag.
+
+## Mi 02.12.2026 08:08, Öffnungstage-Schaltung (geplante Aufgabe "Meta Ads an Mi 08:00", ausgeführt vom Manager)
+
+- Sperrtermine geprüft (playbooks/newsletter.md): heute kein Urlaub, kein Feiertag.
+- Kampagne "Pizzeria - Sales - Kauf - 2026-10" (120251130156120078): PAUSED auf ACTIVE, Tagesbudget 135 € unverändert. Per ads_activate_entity nur mit entity_id, ohne object_ids. Die Aufgabe kam erst nach dem Lauf in der Sitzung an, deshalb hat der Manager selbst geschaltet.
+- Vorher 07:57: "Wild West - Static 2026-11-25" (120251735064650078) pausiert, weil Wild West im Shop fehlte. 08:08 wieder ACTIVE nach Damians Nachricht "wild west ist wieder aktiviert" (Shop geprüft: aktiv, 15,90/17,90/28,90 €). Status gelesen: ACTIVE, effective_status IN_PROCESS.
+- Entwürfe Inga Arancini (120251623392930078) und Beste Pizza Shop-Link (120251820471500078) weiter nicht live (nicht unter den live-Anzeigen).
+- Hinweis: Ab 08:00 Sicherheitsvorfall auf siprego.de (Web-Shell auf /wp-json bei Upload). Startseite und ?change=store für Besucher um 08:10 normal, Anzeigen laufen weiter. Siehe manager/postfach.md.

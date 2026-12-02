@@ -133,7 +133,7 @@ Diese Einträge laufen nur an Öffnungstagen (Mi bis So). Geplante Aufgaben in d
 
 | Ebene | Name | ID |
 | --- | --- | --- |
-| Kampagne | Pizzeria - Sales - Kauf - 2026-10 (Tagesbudget 160 € auf Kampagnenebene seit 25.11. 19:36 durch Damian, vorher 144 € seit 22.11. 19:50 und 120 € seit 15.11.; enthält seit 13.11. auch die Gruppe "Retargeting Pizzeria 2026-11") | 120251130156120078 |
+| Kampagne | Pizzeria - Sales - Kauf - 2026-10 (Tagesbudget 135 € seit 01.12., davor 160 € auf Kampagnenebene seit 25.11. 19:36 durch Damian, vorher 144 € seit 22.11. 19:50 und 120 € seit 15.11.; enthält seit 13.11. auch die Gruppe "Retargeting Pizzeria 2026-11") | 120251130156120078 |
 
 Nicht in der Liste (laufen weiter durch): "Pizzeria - Awareness - Lokal - 2026-09", "Leads - Pizza Catering" samt "Retargeting Catering Statics 2026-11" (Damian, 08.11.: Antwort A, Catering-Retargeting läuft weiter durch, weil Anfragen auch an Ruhetagen kommen; eine aktive Pizzeria-Retargeting-Kampagne gibt es am 08.11. nicht).
 
