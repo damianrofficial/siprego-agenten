@@ -108,6 +108,7 @@ Gemeinsames Postfach der Siprego-Agenten (Social Wochenplan, Newsletter Hauptmai
 - [offen, niedrig] Social | upload-33 (ID 6136) ist privat und öffentlich in der Mediathek, löschen? Dazu alte Entwürfe 406322950, 406323120, 406323232, 406323322 löschen? | Frist So 15.11. | Antworten: A beides löschen (Agent löscht die Entwürfe, Damian upload-33) ... B lassen | Quelle: Eintrag 2026-11-09 08:45
 
 ## Entscheidungen von Damian
+- 03.12.2026 Newsletter: "code ist: NIKOLAUS26 / 10% ab 30€". Code NIKOLAUS26, 10 % ab 30 €, gültig Do 03.12. bis Sa 05.12.2026.
 - 03.12.2026 Newsletter: "wir ändern code und newsletter. er gilt donnerstag-samstag. sonntag ist eh viel los aktuell / außerdem an alle empfänger. die neue kundenliste (erlaubnis haben wir) schicke ich dir später. / und ein anders bild. das ist zu generisch." Code-Mail geht damit am Do 03.12. raus (statt Fr), an Aktive UND Schläfer, mit eigenem Foto statt Shop-Produktbild. Neue Kundenliste kommt von Damian.
 - 03.12.2026 Newsletter: "A" auf die Frage nach der Code-Mail. Fr 04.12. 10:30 Mail mit Code an die Aktiven, Code 10 % ab 30 €, gültig Fr 04.12. und Sa 05.12., Sonntag ohne Code. Name des Codes nennt Damian noch.
 - 02.12.2026 09:42 Social: "passt. kannst du es als trial reels posten?" A3 und B4 mit Text als Instagram Trial Reels Mi 02.12. 11:00 (450628127, 450628168). Auswertung Sa 05.12. 11:00.
