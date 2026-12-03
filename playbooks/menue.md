@@ -34,6 +34,12 @@ Die Vorschläge orientieren sich an den gehypten Pizzerien der Welt. Der Agent r
 | Rudy's Pizza | Großbritannien (mehrere Läden) | Rhythmus: alle 8 Wochen ein neuer Satz Specials, zeitlich begrenzt, in allen Läden. Belegte Specials: Salsiccia mit Fenchel, Friarielli, frischer roter Chili und gereifter Pecorino (Seite "January Specials", Jahr nicht genannt); Kürbis-Pizza im Feiertags-Satz (Belag nicht belegt); 'Nduja mit Broccolini. Quellen: rudyspizza.co.uk/monthly-specials, rudyspizza.co.uk/newsfeed/ciao-january-specials/, rudyspizza.co.uk/newsfeed/ciao-april-specials/ | recherchiert 03.12.2026, nur Suchauszüge |
 | I Fontana | Somma Vesuviana (Neapel) | Winterkarte: Padellino mit Friarielli (als Creme und geschwenkt), Salsiccia, geräucherter Provola und Provola-Fonduta; dazu Artischocke und Kürbis als eigene Pizzen. Quelle: eroicafenice.com/napoli/food/i-fontana-un-menu-invernale-che-parla-di-pizza-e-solidarieta/ | recherchiert 03.12.2026, nur Suchauszug |
 | Arancini und Supplì (Vorbilder für "Home of Arancini") | Sizilien, Rom, London, New York | Sizilien: zwei Klassiker sind Fleisch (Ragù) und "al burro" (Mozzarella, Kochschinken, Béchamel); in Catania "alla Norma" (Aubergine, Tomate). Ke Palle (Palermo): klassische und kreative Sorten, z. B. Lachs, Pistazie mit Scamorza, wechselt nach Saison. Palermo feiert am 13.12. (Santa Lucia) den Tag der Arancine, es gibt dort auch süße Sorten (Füllungen nicht belegt). Supplizio (Rom): Supplì klassisch, Cacio e Pepe, Amatriciana, Carbonara, je 3 € (Stand 2022). Arancina (London, Notting Hill): scharfe 'Nduja, neu Schwarzkohl mit Ziegenkäse. Arancino of Sicily (London): Pilze mit Fontina, Steinpilz und Trüffelöl; scharfe 'Nduja mit Mozzarella. Arancini Bros (New York): sechs wechselnde Sorten, darunter Pilze mit Taleggio. Quellen: greatbritishchefs.com/features/sicilian-arancini-guide, eatingeurope.com/blog/arancini-palermo/, gamberorosso.it/rubriche/miniguide/dove-mangiare-arancine-palermo/, turismoroma.it/it/accoglienza/supplizio, scattidigusto.it/suppli-roma-i-10-migliori/, deliveroo.co.uk/menu/london/notting-hill/arancina-pizzeria, just-eat.co.uk/restaurants-arancino-of-sicily-london/menu, timeout.com/newyork/restaurants/arancini-bros | recherchiert 03.12.2026, nur Suchauszüge, Einträge teils ohne Datum |
+| Una Pizza Napoletana, Nachtrag | New York | Karte direkt gelesen (unapizza.com/menu, 03.12.2026): Marinara 36 $, Margherita 40, Bianca 42, Filetti 44, Cosacca 38. Aktuelles Special "Cacio e Pepe" 48 $: Büffelmozzarella, Knoblauch, Meersalz, Olivenöl, nach dem Backen schwarzer Pfeffer und Pecorino Sardo, keine Änderungen. Extras je 8 $ (36 Monate gereifter Parmesan, lange scharfe Peperoni, Sardellen, frisch geschnittene Pepperoni). Damit sind die 23 bis 28 $ der Drittseite vom 29.11. überholt | direkt abgerufen 03.12.2026 |
+| Pizzana | Los Angeles | Karte direkt gelesen (pizzana.com/menu, 03.12.2026, ohne Preise): Cacio e Pepe (Provoloncino, Parmesancreme, Pfeffer, Fior di Latte), Diavola (scharfe Salami, geröstete Schalotte, Walnuss-Romesco, Honig), Bianca (Fenchelsalsiccia, Fenchel, rote Zwiebel), Funghi (Pilze, Fontina, karamellisierte Zwiebel), Vodka (Vodkasoße, geräucherte Coppa, Petersilienpesto, Chili), Neo Margherita (Tomate, Basilikum-Crumb) | direkt abgerufen 03.12.2026 |
+| L'Industrie Pizzeria | New York | Bekannt für die Burrata-Pizza: Margherita, darauf nach dem Backen kalte Burrata (Kontrast warm und kalt), als ganze Pizza mit Parmaschinken und großen Basilikumblättern, 47 $ (Preis evtl. alt). Weitere: scharfe Salami mit scharfem Honig, Trüffel, Feigenmarmelade mit Bacon. Quellen: timeout.com/newyork/restaurants/lindustrie-pizzeria, theinfatuation.com/new-york/reviews/lindustrie-pizzeria-west-village, gotodestinations.com (Burrata Slice) | recherchiert 03.12.2026, Suchauszüge |
+| Roberta's | New York, Los Angeles | Meistverkaufte Pizza laut Quelle: Tomate, Mozzarella, Soppressata, Basilikum, Chili und Honig; steht nicht auf der gedruckten Karte. Scharfer Honig auf Pizza kommt aus Brooklyn (Roberta's, Paulie Gee's). Quellen: bkmag.com/2021/12/14/robertas-levels-up-the-neapolitan-pie/, pmq.com/hot-honey-is-where-the-moneys-at-but-how-did-that-happen/ | recherchiert 03.12.2026, Suchauszüge |
+| Pizzeria Beddia | Philadelphia | Sehr kleine Karte: Nummer eins (Tomate, Mozzarella, sizilianischer Oregano, Olivenöl, Hartkäse, bis zu zwei Extras), Nummer zwei (nur Tomate), eine scharfe weiße Pizza mit Chili-Creme, Grün und Schnittlauch. Quellen: order.toasttab.com/online/pizzeria-beddia (Auszug), visitphilly.com/things-to-do/food-drink/pizzeria-beddia/ | recherchiert 03.12.2026, Suchauszüge |
+| Lucali | New York (Brooklyn) | Eine Pizza plus Calzone, Markenzeichen sind große Bündel frisches Basilikum auf jeder Pizza; wenige Extras (Pepperoni, Schalotten, Pilze, Artischocke). Quelle: theinfatuation.com/new-york/reviews/lucali | recherchiert 03.12.2026, Suchauszug, Rezensionen teils älter |
 
 Nicht belegt am 29.11.2026 (nichts daraus ableiten): I Masanielli (nur Angaben von 2019), Razza (keine aktuelle Karte gefunden). Platz 4 der Rangliste ist in den Quellen widersprüchlich (Seu oder I Masanielli).
 
@@ -44,6 +50,7 @@ Prinzipien, die für uns daraus folgen (29.11.2026):
 3. Weiße Pizza mit Creme als Basis und frischem Grün nach dem Backen (Ceres: Crème fraîche, Zwiebeln, Schnittlauch). Die Creme bäckt mit, das Grün kommt danach: passt zur Lieferung.
 4. Ein Kontrast als Finish nach dem Backen, nicht drei (Ceres: Balsamico auf 'Nduja und Burrata; Una: Pistazien auf Mortadella und Ricotta). Inferno und Mortabella folgen diesem Muster schon.
 5. Rhythmus und Regeln: ein Special zur Zeit, klares Ende, keine Extras und keine Änderungen am Special (Una wöchentlich, Napoli on the Road alle drei Monate). Für uns monatlich.
+6. (03.12.2026) Der Hype entsteht fast immer durch EINEN Handgriff nach dem Backen, den man im Video sofort versteht: kalte Burrata auf heißer Pizza (L'Industrie), Honig im Faden (Roberta's), Pfeffer und Pecorino (Una), ein Bündel Basilikum (Lucali).
 
 Weitere Vorbilder ergänzt der Agent aus aktuellen Ranglisten (z. B. 50 Top Pizza) und nennt die Quelle.
 
@@ -73,6 +80,33 @@ Weitere Vorbilder ergänzt der Agent aus aktuellen Ranglisten (z. B. 50 Top Pizz
 - Gehoben: Capri, Paradiso, Wild West (Special) 15,90 / 17,90 / 28,90; Parma 16,90 / 18,90 / 28,90
 - Premium: Inferno, Mortabella, Cheese Supreme, Salmone 16,90 / 18,90 / 31,90; Pescatora 17,90 / 19,90 / 33,90
 - Arancini: 1 Stück 6,90, 3 Stück 16,90, 6 Stück 29,90. Desserts: Tiramisu 7,90 (weitere Preise per scripts/shop_karte.py).
+- Stand 03.12.2026 09:24 (25 Pizzen mit Daten, 3 ohne): Piccola 8,90 bis 17,90 €, Median 14,90 €; Grande 10,90 bis 19,90 €, Median 16,90 €; Familia (24) 21,90 bis 33,90 €, Median 27,90 €. Abstand Piccola zu Grande: 3 € bei den Klassikern (Margherita bis Vegetaria), nur 2 € bei 15 Pizzen (alle Signatures, Specials, Marinara). Familia liegt 8 bis 14 € über Grande.
+- Streetfood 7,90 bis 8,90 €, Salate 6,90 bis 18,90 €, Desserts 6,90 bis 7,90 €, Softdrinks 0,33 l 3,75 bis 3,82 €, 1 l 5,75 €, Bier 4,82 €, Wein 14,90 €, Party Menü 79,90 €, Mittagsmenü 16,90 €.
+
+## Preisvergleich (angelegt 03.12.2026, Damian: "außerdem überlegen wir unsere preise nach oben anzupassen")
+
+Kostensätze von Damian (01.12.): Wareneinsatz 18 %, Lieferando 14 % netto plus 3 € Top-Rank je Bestellung, Bestellwert Shop und Lieferando rund 50 €. Shop November 272 Bestellungen, 13.772,89 € (50,64 € je Bestellung). Kasse November 46.973,19 €. Stückzahlen je Produkt: fehlen.
+
+Eigene Preise früher (Drittseite speisekarte.de, "zuletzt aktualisiert 13.04.2026", direkt abgerufen 03.12.2026, nicht von Damian bestätigt): Margherita 9,90 / 12,90 / 19,90 €; Salami, Prosciutto 10,90 / 13,90 / 21,90 €; Sofia 11,90 / 14,90 / 23,90 €; Signatures in Piccola meist 1 € unter heute (Diavolo 13,90, Mortabella 15,90, Cheese Supreme 14,90 / 17,90 / 28,90, Pescatora 15,90 / 18,90 / 31,90), Grande der Signatures meist wie heute. Arancini 6,90 / 17,90 / 32,90 € (heute 6,90 / 16,90 / 29,90 €). Wenn das stimmt, gab es 2026 schon eine Erhöhung um rund 1 € bei Klassikern (alle Größen) und bei Signatures nur in Piccola; daher der kleine Abstand von 2 €.
+
+| Betrieb | Ort | Margherita | Premium-Pizza | Quelle, Stand |
+| --- | --- | --- | --- | --- |
+| Siprego | Augsburg | 10,90 / 13,90 / 21,90 € | Inferno, Mortabella 16,90 / 18,90 / 31,90 € | Shop, 03.12.2026 |
+| Nuva | Augsburg | 13,00 € (Uber Eats), 13,50 € (Wolt), 12 € (Verzeichnis, Restaurant) | Margherita di Bufala 16,00 € (Uber Eats) | ubereats.com/de/store/nuva-augsburg, wolt.com/de/deu/augsburg/restaurant/nuva-augsburg, Suchauszüge 03.12.2026, ohne Datum |
+| Pizzeria Napolicious | Augsburg | 11,00 € (Lieferando) | fehlt | lieferando.de/speisekarte/pizzeria-napolicious-kaltenhofer-augsburg, Suchauszug 03.12.2026 |
+| Na'Pizz | Augsburg | 8,90 € (Wolt) | fehlt | wolt.com/de/deu/augsburg/restaurant/na-pizz, Suchauszug 03.12.2026 |
+| Nineofive | Augsburg | 9 € (mit Fior di Latte) | fehlt | speisekarte.menu/restaurants/augsburg/nineofive-augsburg/menu, Suchauszug 03.12.2026 |
+| Augsburger Pizzaservice | Augsburg | 8,70 € (Stand 24.05.2024, klassischer Lieferdienst) | fehlt | speisekarte.de, Suchauszug |
+| Pizza 4 You | Augsburg | 7,90 € (Stand 24.01.2024, klassischer Lieferdienst) | fehlt | speisekarte.de, Suchauszug |
+| L'Osteria | Augsburg | fehlt | fehlt | Seite nicht abrufbar (410) |
+| 60 Seconds to Napoli | Kette (Essen, Aachen, Hamburg) | 12,00 € | Margherita mit Burrata 17,00 € | speisekarte.de, Hamburg Stand 13.07.2025, Suchauszug |
+| Lovebirds Contemporary Pizza | Berlin | 15,90 € | Trüffel-Pizza 21,00 €, weitere 18,50 € | speisekarte.de, Stand 15.07.2026, direkt abgerufen 03.12.2026 |
+| La Pizzetta | München | 13,50 € | fehlt | speisekarte.de, Stand 24.02.2026, Suchauszug |
+| Di Palma | München | 11,50 € | fehlt | speisekarte.de, Stand 13.07.2026, Suchauszug |
+
+Lücken: Durchmesser der Vergleichspizzen fehlen (unsere Größen Piccola und Grande in cm stehen nicht im Playbook), Premium-Preise in Augsburg fast überall, Siprego-Preise bei Lieferando (Seite gibt 403, kein Suchtreffer). Lesart: Mit der Grande-Margherita liegt Siprego in Augsburg schon am oberen Rand (nur Nuva auf Lieferplattformen gleichauf), mit den Signatures über Nuva und 60 Seconds, unter Berlin.
+
+Varianten (Vorschlag 03.12.2026, nichts entschieden): 1 pauschal plus 1 € je Pizza (Familia plus 2 €); 2 nur Signatures und Specials in Grande plus 1 €, Familia plus 2 €, Klassiker und alle Piccola bleiben (Empfehlung, stellt den Abstand von 3 € her, Grande bleibt mit 19,90 € unter 20 €); 3 nur Rand: Familia plus 2 €, Arancini 3 Stück 17,90 € und 6 Stück 31,90 €. Frühester Start Mi 16.12.2026 (KW49 Code NIKOLAUS26, KW50 Vergleichswoche ohne Code). Shop und Lieferando immer am selben Tag ändern, damit "im Shop 10 % günstiger" weiter stimmt.
 
 ## Zutatenbestand (abgeleitet aus den Shop-Beschreibungen, Stand 29.11.2026; "in der Küche vorhanden" ist eine Annahme aus der Karte, keine Inventur)
 
@@ -106,6 +140,11 @@ Weitere Vorbilder ergänzt der Agent aus aktuellen Ranglisten (z. B. 50 Top Pizz
 | Jan 2027 | Arancini Prosciutto (Vorderschinken, Fior di Latte, Béchamel NEU) | Arancini, neue Sorte | vorgeschlagen 03.12. | Vorbild sizilianischer Klassiker "al burro". Bester Käsefaden |
 | Jan 2027 | Arancini Mortabella (Mortadella, Fior di Latte, Pistazien, etwas Basilikumpesto) | Arancini, neue Sorte | vorgeschlagen 03.12. | Vorbild Ke Palle (Pistazie mit Scamorza), knüpft an die Pizza Mortabella an. Keine neue Zutat |
 | Dez 2026 | Arancino Dolce (süßer Reis, Kern aus Pistaziencreme NEU, Zimtzucker NEU) und Anlass Santa Lucia So 13.12. | Arancini, Bonus süß und saisonal | vorgeschlagen 03.12. | Süße Arancine in Palermo belegt, Füllung nicht. Eigener Versuch nötig |
+| Jan 2027 | Miele Piccante (Tomatensoße, Fior di Latte, Salami, Peperoni; nach dem Backen scharfer Honig NEU aus der Quetschflasche, Basilikum) | Pizza, Special, süß-scharf | vorgeschlagen 03.12. vormittags (Empfehlung über alle Vorschläge) | Vorbild Roberta's, L'Industrie, Pizzana. Preisvorschlag 14,90 / 16,90 / 27,90 € (wie Diavolo) |
+| Jan 2027 | Nuvola (Tomatensoße, Fior di Latte; nach dem Backen eine ganze kalte Burrata in die Mitte, Basilikum, Olivenöl, schwarzer Pfeffer) | Pizza, Special, vegetarisch, Hype | vorgeschlagen 03.12. vormittags (zweite Wahl) | Vorbild L'Industrie. Keine neue Zutat. Preisvorschlag 16,90 / 18,90 / 31,90 € (wie Inferno) |
+| Jan 2027 | Pepe Bianco (weiß: Fior di Latte, Ricotta, Knoblauch; nach dem Backen Pecorino NEU, viel schwarzer Pfeffer) | Pizza, Special, weiß, vegetarisch | vorgeschlagen 03.12. vormittags | Vorbild aktuelles Una-Special und Pizzana. Preisvorschlag 14,90 / 16,90 / 27,90 € (wie Pepe Spinaci) |
+| Jan 2027 | Carciofa (weiß: Fior di Latte, Artischocken, Knoblauch; nach dem Backen Ricotta-Tupfen, Zitronenzeste, Parmesan) | Pizza, Special, vegetarisch | vorgeschlagen 03.12. vormittags | Vorbild Artischocken-Specials bei Una (2023) und I Fontana. Keine neue Zutat. Preisvorschlag 14,90 / 16,90 / 27,90 € (wie Bufala Verde) |
+| Jan 2027 | Doppia (Tomatensoße, doppelt Fior di Latte; nach dem Backen Parmesan, Basilikum im Bündel, Olivenöl) | Pizza, Special, sehr einfach | vorgeschlagen 03.12. vormittags | Vorbild da Michele (doppelter Fior di Latte), Lucali (Basilikum). Keine neue Zutat. Preisvorschlag 12,90 / 15,90 / 25,90 € (wie Sofia) |
 
 ## Ideenspeicher (noch nicht vorgeschlagen)
 
@@ -124,6 +163,11 @@ Weitere Vorbilder ergänzt der Agent aus aktuellen Ranglisten (z. B. 50 Top Pizz
 - Pizza mit Zitrus nach dem undatierten Una-Special (Räuchermozzarella, Fenchelsaat, Pinienkerne, Grapefruit): mutig, drei neue Zutaten, deshalb nur verkürzt denkbar (z. B. Scamorza und Orange aus dem Bestand), wenn Fumo kommt. Angelegt 03.12.
 - 'Nduja mit Broccolini (Rudy's Special) als Variante, falls Friarella gut läuft. Angelegt 03.12.
 - Rhythmus-Idee: Santa Lucia (13.12.) jedes Jahr als Arancini-Tag für Social und Mail nutzen. Angelegt 03.12.
+- Stand 03.12. vormittags: Friarella, Zucca, Uovo und die Arancini Funghi, Prosciutto, Mortabella von Damian gesehen, nichts entschieden, nichts abgelehnt ("gib mir weitere vorschläge für neue pizzen").
+- Halb und halb nach da Michele (eine Hälfte Margherita, eine Hälfte Marinara): sehr einfach, starkes Bild, aber niedriger Preis. Angelegt 03.12.
+- Vodka-Pizza nach Pizzana (Tomaten-Sahne-Soße, geräucherte Coppa, Chili): drei neue Zutaten, deshalb nur verkürzt. Angelegt 03.12.
+- Scharfe weiße Pizza mit Chili-Creme und Grün nach Beddia: wäre mit 'Nduja und Ricotta aus dem Bestand denkbar. Angelegt 03.12.
+- Feige und Speck nach L'Industrie (süß-salzig): zwei neue Zutaten, eher Herbst. Angelegt 03.12.
 
 ## Abgelehnt oder gestoppt (nicht wieder vorschlagen)
 
@@ -136,3 +180,4 @@ Weitere Vorbilder ergänzt der Agent aus aktuellen Ranglisten (z. B. 50 Top Pizz
 - Vorbilder-Recherche 29.11.2026 abends (ab 21:51): WebSearch geht, WebFetch nicht. Alle fünf versuchten Seiten (unapizza.com, www.timeout.com, robertsietsema.substack.com, www.dissapore.com, www.finedininglovers.com) lösen in der Cloud-Umgebung nicht auf, sie stehen nicht in den erlaubten Netzwerk-Hosts. Notizen im Abschnitt "Vorbilder" stammen deshalb aus Suchauszügen, nicht aus den Seiten selbst. Wer die Karten direkt lesen will, braucht die Hosts in den Netzwerk-Einstellungen der Umgebung (entscheidet Damian über den Manager).
 - Nachtrag 01.12.2026 (Check-Agent): Am Sa 28.11. 08:32 war Wild West bei geschlossenem Laden in den Shop-Daten sichtbar, seit So 29.11. 21:40 fehlen 7 Produkte. Ein Ruhetag allein blendet also nichts aus; fehlende Produkte sind vermutlich als ausverkauft markiert oder deaktiviert.
 - Abruf Menü-Agent Do 03.12.2026 07:38: 60 Produkte mit Daten, Wild West und Arancini Ragù wieder da (Wild West mit Labels new, limited). Weiter 5 gelistete ohne Daten (3 Pizza, 2 Arancini & Streetfood), unbekannt.
+- WebFetch 03.12.2026 vormittags: geht wieder teilweise. Abrufbar: www.unapizza.com/menu, pizzana.com/menu, www.speisekarte.de (einzelne Seiten, andere 410), www.50toppizza.it (Rangliste dort noch nicht veröffentlicht). Gesperrt (403): lieferando.de, ubereats.com, speisekarte.menu, order.toasttab.com. wolt.com liefert nur den Seitentitel.
