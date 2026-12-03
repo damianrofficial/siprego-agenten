@@ -35,3 +35,18 @@ Ein Abschnitt je Lauf: Datum, Modus, Monat, Quellen, Vorschläge, Empfehlung, of
 - Fahrplan: Entscheidung Mi 02.12. 18:00, Testbacken und Foto bis So 06.12., Shop bis Di 08.12., Start Mi 09.12., Ende offen bis Damians Feiertagszeiten feststehen.
 - Kartenblick: Inferno und Mortabella entsprechen schon dem Muster der Vorbilder; 28 Pizzen bei uns gegen 4 bis 9 bei den Vorbildern, vier Varianten Vorderschinken mit Champignons; keine weiße Pizza mit Creme, nur eine vegane.
 - Offen: Feiertagszeiten; Wareneinsatz; ob Crème fraîche im Ofen der Küche hält (Testbacken); Netzwerk-Hosts für direkte Kartenabrufe; 5 unbekannte Produkte ohne Shop-Daten.
+
+### 2026-12-03 | IDEE | neue Pizzen und neue Arancini (Zielmonat Januar 2027)
+
+- Anlass: Damian 02.12. abends: "Gib mir Vorschläge für neue Pizzen und neue Arancini." Bosco, Fumo, Rossa bis 02.12. 18:00 nicht entschieden, kein zweites Special im Dezember.
+- Quellen intern: playbooks/menue.md, logs/menue-log.md, scripts/shop_karte.py (Do 03.12. 07:38, 60 Produkte, 5 gelistete ohne Daten).
+- Recherche: WebSearch am 03.12.2026 morgens, nur Suchauszüge (WebFetch nicht versucht, Hosts am 29.11. gesperrt).
+  - Pizza: https://rudyspizza.co.uk/monthly-specials (Specials alle 8 Wochen, Kürbis-Pizza), https://www.rudyspizza.co.uk/newsfeed/ciao-january-specials/ (Salsiccia, Friarielli, Chili, Pecorino), https://www.rudyspizza.co.uk/newsfeed/ciao-april-specials/, https://www.eroicafenice.com/napoli/food/i-fontana-un-menu-invernale-che-parla-di-pizza-e-solidarieta/ (Friarielli, Salsiccia, Provola; Kürbis), https://theinfatuation.com/new-york/reviews/razza (jede Saison eine neue Pizza, im Winter Kürbis), https://unapizza.com/?p=582 und https://unapizza.com/?p=109 (Special mit Räuchermozzarella, Fenchelsaat, Pinienkernen, Grapefruit, ohne Datum), https://dailybruin.com/2026/01/19/culinary-grand-prix-pizzeria-sei-rises-above-with-quality-slices-unique-menu (Signature mit Ei, Stand 29.11.).
+  - Arancini: https://greatbritishchefs.com/features/sicilian-arancini-guide, https://www.eatingeurope.com/blog/arancini-palermo/ (Fleisch und "al burro", Ke Palle, alla Norma), https://www.gamberorosso.it/rubriche/miniguide/dove-mangiare-arancine-palermo/ (auch süße Sorten), https://www.gamberorosso.it/attualita/digiunare-con-le-arancine-storia-del-sacrificio-penitenziale-secondo-i-palerminati/ (Santa Lucia 13.12.), https://www.turismoroma.it/it/accoglienza/supplizio und https://scattidigusto.it/suppli-roma-i-10-migliori/ (Supplizio), https://deliveroo.co.uk/menu/london/notting-hill/arancina-pizzeria, https://www.just-eat.co.uk/restaurants-arancino-of-sicily-london/menu, https://www.timeout.com/newyork/restaurants/arancini-bros.
+  - Nicht belegt: aktuelles Una-Special, Belag der Kürbis-Pizzen bei Rudy's und Razza, Füllungen süßer Arancine, Jahr der Rudy's-Seite "January Specials".
+- Pizza A: Friarella, weiß, Fior di Latte, Salsiccia, Friarielli (NEU), danach Parmesan, Zitronenzeste, Pfeffer. 15,90 / 17,90 / 28,90 €.
+- Pizza B: Zucca, Kürbiscreme (NEU), Fior di Latte, Gorgonzola, Zwiebeln, danach Walnüsse, Pfeffer. Vegetarisch. 14,90 / 16,90 / 27,90 €.
+- Pizza C: Uovo, weiß, Fior di Latte, Vorderschinken, Ei, danach Parmesan, Pfeffer, Basilikum. Keine neue Zutat. 14,90 / 16,90 / 27,90 €.
+- Arancini: Funghi (Trüffel-Mayo-Dip, keine neue Zutat), Prosciutto (Béchamel NEU), Mortabella (keine neue Zutat). Bonus: Arancino Dolce (Pistaziencreme NEU, Zimtzucker NEU) und Santa Lucia So 13.12. als Anlass.
+- Empfehlung: Friarella als Januar-Special, Arancini Funghi als neue Sorte. Gegen die alten: Friarella vor Bosco; Bosco bleibt vor Zucca die bessere vegetarische.
+- Offen: Bezug Friarielli; Wareneinsatz; ob die Küche eine fünfte Arancini-Sorte schafft; Feiertagszeiten.
