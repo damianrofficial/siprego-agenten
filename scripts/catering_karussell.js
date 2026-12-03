@@ -405,14 +405,14 @@ ${at === 'top' ? '<div style="position:absolute;left:0;right:0;bottom:0;height:2
 const okRow = t => `<div style="display:flex;align-items:center;gap:20px;padding-top:44px">${check.replace('class="ck"', 'class="ck" style="width:40px;height:40px;margin-top:0"')}<div class="h" style="font-size:50px;color:#42301C">${t}</div></div>`;
 const p14 = [
   { light: true, cls: 'onphoto', html: coverFull({ img: 'img/5753.jpg', pos: '50% 0%', at: 'top', size: 88, shade: 640, eyebrow: 'Gut zu wissen', h: 'Gibt es bei uns eine <em>Mindestgästezahl</em>?', lead: 'Die kurze Antwort, mit Rechenbeispiel.' }) },
-  { html: statement({ eyebrow: 'Die kurze Antwort', size: 100, h: 'Nein. Es gilt ein <em>Mindestauftragswert</em>', lead: 'Eine Mindestgästezahl gibt es bei uns nicht. Entscheidend ist die Summe eures Auftrags.' }) },
+  { html: statement({ eyebrow: 'Die kurze Antwort', size: 90, h: 'Nein. Es gilt ein <em>Mindestauftragswert</em>', lead: 'Eine Mindestgästezahl gibt es bei uns nicht. Entscheidend ist die Summe eures Auftrags.' }) },
   { html: `
 <div class="pad">
-  <div class="eyebrow">Zwei Zahlen</div>
-  <div class="h" style="font-size:84px;margin-top:40px">Der Mindestauftragswert nach <em>Saison</em></div>
-  <div class="card" style="margin-top:60px;padding:30px 52px 34px">
-    <div style="display:flex;align-items:baseline;justify-content:space-between;padding:40px 0;border-bottom:1px solid #DCD8CF"><div style="font-size:36px;color:#4D3823">Mai bis September</div><div class="price" style="font-size:92px;color:#B0241F;white-space:nowrap">4.500&nbsp;€</div></div>
-    <div style="display:flex;align-items:baseline;justify-content:space-between;padding:40px 0"><div style="font-size:36px;color:#4D3823">Oktober bis April</div><div class="price" style="font-size:92px;color:#B0241F;white-space:nowrap">3.500&nbsp;€</div></div>
+  <div class="eyebrow">Der Mindestauftragswert</div>
+  <div class="h" style="font-size:92px;margin-top:40px">Zwei Zahlen, je nach <em>Saison</em></div>
+  <div class="card" style="margin-top:68px;padding:30px 52px 34px">
+    <div style="display:flex;align-items:baseline;justify-content:space-between;padding:56px 0;border-bottom:1px solid #DCD8CF"><div style="font-size:36px;color:#4D3823">Mai bis September</div><div class="price" style="font-size:104px;color:#B0241F;white-space:nowrap">4.500&nbsp;€</div></div>
+    <div style="display:flex;align-items:baseline;justify-content:space-between;padding:56px 0"><div style="font-size:36px;color:#4D3823">Oktober bis April</div><div class="price" style="font-size:104px;color:#B0241F;white-space:nowrap">3.500&nbsp;€</div></div>
   </div>
   <div class="muted" style="font-size:28px;line-height:1.45;margin-top:44px">Jeweils inkl. MwSt., ohne Anfahrt.</div>
 </div>` },
@@ -431,7 +431,7 @@ const p14 = [
   ctaStd,
 ];
 const p15 = [
-  { light: true, cls: 'onphoto', html: coverFull({ img: 'img/5841.jpg', pos: '50% 0%', at: 'bottom', size: 88, shade: 700, eyebrow: 'Hochzeits-Catering', h: 'Wie bucht ihr euer Catering für <em>2027</em>?', lead: 'Sechs Schritte von der Anfrage zum Eventtag.' }) },
+  { light: true, cls: 'onphoto', html: coverFull({ img: 'img/5841.jpg', pos: '50% 0%', at: 'bottom', size: 88, shade: 800, eyebrow: 'Hochzeits-Catering', h: 'Wie bucht ihr euer Catering für <em>2027</em>?', lead: 'Sechs Schritte von der Anfrage zum Eventtag.' }) },
   { html: step({ nr: '1', eyebrow: 'Schritt 1 von 6', h: 'Anfrage stellen', lead: 'Stellt euer Catering im Konfigurator zusammen: Anlass, Gästezahl, Termin, Paket. Euren Preis seht ihr sofort.' }) },
   { html: step({ nr: '2', eyebrow: 'Schritt 2 von 6', h: 'Angebot in 48&nbsp;Stunden', lead: 'Ihr erhaltet euer unverbindliches Angebot innerhalb von 48 Stunden. Transparent, mit Festpreis pro Person.' }) },
   { html: step({ nr: '3', eyebrow: 'Schritt 3 von 6', h: 'Verkostung oder Videoberatung', lead: 'Probiert euer Wunschpaket in unserer Pizzeria in Augsburg, oder lernt uns in 20 bis 30&nbsp;Minuten per Videoberatung kennen.' }) },

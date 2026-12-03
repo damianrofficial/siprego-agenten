@@ -116,3 +116,20 @@ Offene Punkte für den Manager:
 - Neue Metricool-IDs (uuid unverändert): Pizzen 442856987 (Mo 30.11.2026 19:00, 7 Slides), Pasta im Parmesanlaib 442857113 (Mi 02.12. 19:00, 6 Slides), vegan und glutenfrei 442857185 (Fr 04.12. 19:00, 5 Slides), Cannoli Concierge 442857297 (So 06.12. 19:00, 6 Slides).
 - Zurückgelesen: alle vier draft false, beide Kanäle PENDING, Zeiten und Zahl der Slides stimmen. In 7383922 nichts geändert.
 - Weiter offen: veganer Käse "4 € pro Person" (Wortlaut der Landingpage, Beitrag vom 04.12. zitiert ihn wörtlich).
+
+### 2026-12-03 08:45 | WOCHENPLAN (KW50, Mo 07.12. bis So 13.12.) | Status: OK
+
+- Stand in Metricool (19.11. bis 17.12.2026, Marke 7408163): Pizzen 30.11. und Pasta 02.12. veröffentlicht (Instagram https://www.instagram.com/p/DgYAWJ9FBzR/ und https://www.instagram.com/p/DgdKPypjepn/). Vegan und glutenfrei 04.12. (442857185) und Cannoli 06.12. (442857297) PENDING, fest geplant. Firmen 07.12. 19:00 (428418280) PENDING, draft false, 7 Slides, Text unverändert, nicht angefasst. 09.12. bis 13.12. war leer.
+- Zahlen Instagram, organisch (Reichweite / Aufrufe / gespeichert / geteilt): Reel 25.11. 480 / 682 / 3 / 1; Sparen 27.11. 335 / 836 / 1 / 1; Eventtag 29.11. 316 / 829 / 0 / 2; Pizzen 30.11. 181 / 473 / 2 / 0; Pasta 02.12. nach rund 14 Stunden 115 / 239 / 0 / 2. Zum Vergleich: Pakete 16.11. 1.033, Gästezahl 18.11. 656, Verkostung 312, Bewertungen 278, Vor Ort 263. Folgerung: je Woche ein Reel, ein Preis- oder Rechenthema, Titel-Slide mit Foto über die ganze Slide.
+- Beste Zeit laut Metricool (Instagram, 07.12. bis 13.12.): an allen Tagen 19 bis 20 Uhr vorn, deshalb alle Entwürfe 19:00.
+- Landingpage frisch gelesen (curl, 200, Inhalt normal): Mindestauftragswert und sechs Schritte unverändert zum Playbook. Die Seite nennt für den Konfigurator sowohl "3 Minuten" (Schritt 1) als auch "Preis in 2 Minuten berechnen"; im Beitrag steht in Schritt 1 keine Minutenangabe.
+- Drei Entwürfe (draft true, autoPublish true, Instagram und Facebook), mit getScheduledPosts zurückgelesen: 452127186 (Mi 09.12., Reel 8,75 s aus Video 6313), 452127287 (Fr 11.12., Mindestauftragswert, 6 Slides), 452127401 (So 13.12., sechs Schritte, 8 Slides). In 7383922 nichts angelegt.
+- Mediathek: 6459 bis 6473 (14 Slides, 6473 Reel). Alle Uploads 201 mit JSON. Jede Slide und ein Kontaktbogen des Reels vor dem Hochladen angesehen; Slide 2 und 3 des Mindest-Beitrags einmal neu gesetzt (Wort lief über den rechten Rand, unschöner Umbruch).
+- Vorlage scripts/catering_karussell.js erweitert: coverFull, okRow, Beiträge mindest und schritte.
+- Bildwahl: 5753 und 5841 über die ganze Slide, oben bündig (Damians Hinweis "höher wäre besser"), 5841 dafür 1,14-fach vergrößert. Reel ohne Zoom.
+- Nicht gebaut (offen bei Damian): Vorlaufzeiten, weitere Firmen-Themen (Anrede, Profil-Link), Mindestanzahl mit Rundung, Team-Fotos mit Gesichtern, veganer Käse, Rabatt auf Angebotssumme oder Paketpreis.
+
+Offene Punkte für den Manager:
+- Reel 09.12. zeigt erkennbar ein Brautpaar am Buffet, Gäste in Weiß und eine Mitarbeiterin (alles aus Video 6313, Personen laut Playbook am 19.11. von Damian freigegeben). Originalton wie beim Reel vom 25.11., Rechte daran weiter nicht belegt.
+- Rechenbeispiel Mindestauftragswert: 50 Gäste mal 95 € = 4.750 €, Fest im Juli. Was gilt, wenn ein Fest unter dem Wert liegt, steht nur so auf der Seite: Der Konfigurator schlägt das Paket für denselben Betrag vor.
+- Firmen-Beitrag 07.12. geht mit Anrede "euer" und ohne geklärten Profil-Link für Firmen raus (Freigabe vom 15.11.).
