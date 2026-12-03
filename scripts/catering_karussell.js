@@ -53,6 +53,11 @@ body.cta{background:linear-gradient(165deg,#B0241F 0%,#801511 100%);color:#F3F1E
 .btn{display:inline-flex;align-items:center;gap:14px;background:#F3F1EB;color:#5A4228;font-weight:600;font-size:34px;border-radius:12px;padding:30px 46px;line-height:1}
 .cta .foot,.cta .foot .l{color:rgba(250,246,240,.85)}
 .cta .footline{background:rgba(250,246,240,.28)}
+/* Titel mit Foto über die ganze Slide */
+body.onphoto{background:#2A1A10}
+.onphoto .h em{color:#F8F5EE}
+.onphoto .foot,.onphoto .foot .l{color:rgba(250,246,240,.9)}
+.onphoto .footline{background:rgba(250,246,240,.3)}
 `;
 
 const check = `<svg class="ck" viewBox="0 0 24 24" fill="none" stroke="#B0241F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5.2 5.2L20 6.8"/></svg>`;
@@ -386,8 +391,58 @@ const p13 = [
   ctaStd,
 ];
 
-const posts = { 'pakete': p1, 'gaestezahl': p2, 'verkostung': p3, 'firmen': p4, 'bewertung': p6, 'vorort': p7, 'sparen': p8, 'eventtag': p9, 'pizzen': p10, 'pasta': p11, 'veganglutenfrei': p12, 'cannoli': p13 };
-const monat = { firmen: '2026-12', pizzen: '2026-12', pasta: '2026-12', veganglutenfrei: '2026-12', cannoli: '2026-12' };
+// ---------- Lauf 03.12.2026 (KW50): Mindestauftragswert, sechs Schritte ----------
+// Titel mit Foto über die ganze Slide (Foto möglichst im vollen Ausschnitt), Text auf dunklem Verlauf oben (at:'top') oder unten
+const coverFull = ({ img, pos = 'center top', at = 'bottom', eyebrow, h, lead, size = 84, shade = 620 }) => `
+<div style="position:absolute;inset:0;background-image:url(${F(img)});background-size:cover;background-position:${pos}"></div>
+<div style="position:absolute;left:0;right:0;${at}:0;height:${shade}px;background:linear-gradient(${at === 'top' ? '180deg' : '0deg'},rgba(42,26,16,.93) 0%,rgba(42,26,16,.80) 45%,rgba(42,26,16,0) 100%)"></div>
+${at === 'top' ? '<div style="position:absolute;left:0;right:0;bottom:0;height:260px;background:linear-gradient(0deg,rgba(42,26,16,.82) 0%,rgba(42,26,16,0) 100%)"></div>' : ''}
+<div style="position:absolute;left:88px;right:88px;${at === 'top' ? 'top:88px' : 'bottom:186px'}">
+  <div class="eyebrow" style="color:rgba(250,246,240,.86)">${eyebrow}</div>
+  <div class="h" style="font-size:${size}px;margin-top:28px;color:#F8F5EE">${h}</div>
+  <div class="lead" style="margin-top:26px;font-size:35px;color:rgba(250,246,240,.92)">${lead}</div>
+</div>`;
+const okRow = t => `<div style="display:flex;align-items:center;gap:20px;padding-top:44px">${check.replace('class="ck"', 'class="ck" style="width:40px;height:40px;margin-top:0"')}<div class="h" style="font-size:50px;color:#42301C">${t}</div></div>`;
+const p14 = [
+  { light: true, cls: 'onphoto', html: coverFull({ img: 'img/5753.jpg', pos: '50% 0%', at: 'top', size: 88, shade: 640, eyebrow: 'Gut zu wissen', h: 'Gibt es bei uns eine <em>Mindestgästezahl</em>?', lead: 'Die kurze Antwort, mit Rechenbeispiel.' }) },
+  { html: statement({ eyebrow: 'Die kurze Antwort', size: 100, h: 'Nein. Es gilt ein <em>Mindestauftragswert</em>', lead: 'Eine Mindestgästezahl gibt es bei uns nicht. Entscheidend ist die Summe eures Auftrags.' }) },
+  { html: `
+<div class="pad">
+  <div class="eyebrow">Zwei Zahlen</div>
+  <div class="h" style="font-size:84px;margin-top:40px">Der Mindestauftragswert nach <em>Saison</em></div>
+  <div class="card" style="margin-top:60px;padding:30px 52px 34px">
+    <div style="display:flex;align-items:baseline;justify-content:space-between;padding:40px 0;border-bottom:1px solid #DCD8CF"><div style="font-size:36px;color:#4D3823">Mai bis September</div><div class="price" style="font-size:92px;color:#B0241F;white-space:nowrap">4.500&nbsp;€</div></div>
+    <div style="display:flex;align-items:baseline;justify-content:space-between;padding:40px 0"><div style="font-size:36px;color:#4D3823">Oktober bis April</div><div class="price" style="font-size:92px;color:#B0241F;white-space:nowrap">3.500&nbsp;€</div></div>
+  </div>
+  <div class="muted" style="font-size:28px;line-height:1.45;margin-top:44px">Jeweils inkl. MwSt., ohne Anfahrt.</div>
+</div>` },
+  { html: `
+<div class="pad">
+  <div class="eyebrow">Rechenbeispiel</div>
+  <div class="h" style="font-size:92px;margin-top:40px">Ein Beispiel <em>in Zahlen</em></div>
+  <div class="card" style="margin-top:64px;padding:36px 52px 52px">
+    ${ex('50 Gäste, Antipasti, Pizza &amp; Pasta', '4.750 €')}
+    ${ex('Mindestauftragswert im Juli', '4.500 €')}
+    ${okRow('Mindestauftragswert erreicht')}
+  </div>
+  <div class="muted" style="font-size:28px;line-height:1.45;margin-top:44px">Die Zahlen sind ein Beispiel: 50 Gäste mal 95&nbsp;€ pro Person inkl. MwSt., ohne Anfahrt.</div>
+</div>` },
+  { html: statement({ eyebrow: 'Kleine Gesellschaft?', h: 'Und wenn ihr <em>darunter</em> liegt?', lead: 'Der Konfigurator zeigt euch sofort, ob euer Paket unter dem Mindestauftragswert liegt, und schlägt euch dann das Paket vor, das ihr für denselben Betrag bekommt.' }) },
+  ctaStd,
+];
+const p15 = [
+  { light: true, cls: 'onphoto', html: coverFull({ img: 'img/5841.jpg', pos: '50% 0%', at: 'bottom', size: 88, shade: 700, eyebrow: 'Hochzeits-Catering', h: 'Wie bucht ihr euer Catering für <em>2027</em>?', lead: 'Sechs Schritte von der Anfrage zum Eventtag.' }) },
+  { html: step({ nr: '1', eyebrow: 'Schritt 1 von 6', h: 'Anfrage stellen', lead: 'Stellt euer Catering im Konfigurator zusammen: Anlass, Gästezahl, Termin, Paket. Euren Preis seht ihr sofort.' }) },
+  { html: step({ nr: '2', eyebrow: 'Schritt 2 von 6', h: 'Angebot in 48&nbsp;Stunden', lead: 'Ihr erhaltet euer unverbindliches Angebot innerhalb von 48 Stunden. Transparent, mit Festpreis pro Person.' }) },
+  { html: step({ nr: '3', eyebrow: 'Schritt 3 von 6', h: 'Verkostung oder Videoberatung', lead: 'Probiert euer Wunschpaket in unserer Pizzeria in Augsburg, oder lernt uns in 20 bis 30&nbsp;Minuten per Videoberatung kennen.' }) },
+  { html: step({ nr: '4', eyebrow: 'Schritt 4 von 6', h: 'Vertrag und Anzahlung', lead: 'Ihr unterschreibt und leistet die Anzahlung oder Vollzahlung. Direkt danach kommt eure Auftragsbestätigung, euer Termin ist verbindlich gesichert.' }) },
+  { html: step({ nr: '5', eyebrow: 'Schritt 5 von 6', h: 'Detail-Check, 7&nbsp;Tage vorher', lead: 'Eine Woche vor dem Event melden wir uns bei euch und klären die letzten Details: finale Gästezahl, eure Pizza-Auswahl und den Ablauf vor Ort.' }) },
+  { html: step({ nr: '6', eyebrow: 'Schritt 6 von 6', h: 'Euer Eventtag', lead: 'Wir bauen auf, verwöhnen euch und eure Gäste und bauen im Hintergrund wieder ab.' }) },
+  ctaStd,
+];
+
+const posts = { 'pakete': p1, 'gaestezahl': p2, 'verkostung': p3, 'firmen': p4, 'bewertung': p6, 'vorort': p7, 'sparen': p8, 'eventtag': p9, 'pizzen': p10, 'pasta': p11, 'veganglutenfrei': p12, 'cannoli': p13, 'mindest': p14, 'schritte': p15 };
+const monat = { firmen: '2026-12', pizzen: '2026-12', pasta: '2026-12', veganglutenfrei: '2026-12', cannoli: '2026-12', mindest: '2026-12', schritte: '2026-12' };
 (async () => {
   const only = process.argv[2];
   const b = await chromium.launch();
@@ -398,7 +453,7 @@ const monat = { firmen: '2026-12', pizzen: '2026-12', pasta: '2026-12', veganglu
     if (only && only !== name) continue;
     for (let i = 0; i < slides.length; i++) {
       const s = slides[i];
-      const html = `<!doctype html><html lang="de"><head><meta charset="utf-8"><style>${css}</style></head><body class="${s.cls || ''}">${s.html}${foot(i + 1, slides.length, s.cls === 'cta')}</body></html>`;
+      const html = `<!doctype html><html lang="de"><head><meta charset="utf-8"><style>${css}</style></head><body class="${s.cls || ''}">${s.html}${foot(i + 1, slides.length, s.cls === 'cta' || s.light)}</body></html>`;
       const hp = path.join(D, 'out', `${name}-${i + 1}.html`);
       fs.writeFileSync(hp, html);
       await pg.goto('file://' + hp);
