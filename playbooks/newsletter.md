@@ -147,6 +147,7 @@ Ohne Eintrag hier gibt es in keiner Mail einen Code, Rabatt oder eine Zugabe. Da
 | TOP10 | 10 % auf alles | keiner | Mi 11.11.2026 11:00 bis So 15.11.2026 22:00 | Von Damian am 09.11.2026 bestätigt: im orderu-Shop so angelegt. Für Hauptmail Mi 11.11. "Eure Top 10" und Zweitmail So 15.11. GÜLTIG. |
 | BLACK15 | 15 % auf alles (von Damian am 24.11.2026 bestätigt: "ja. 15%") | 30 € | Mi 25.11.2026 bis Sa 28.11.2026 (Samstag bis Ladenschluss 23:00; genaue Start- und Endzeit im Shop hat Damian nicht genannt) | Von Damian am 24.11.2026 bestätigt: "code ist eingestellt: BLACK15 / 30€ mindestbestellwert mi-sa". Black-Friday-Code. Für Hauptmail Mi 25.11. GÜLTIG. Gilt NICHT am So 29.11. |
 | Black Friday (Mi 25.11. bis So 29.11.) | ERLEDIGT, siehe BLACK15 in der Zeile darüber (24.11.2026) | | | Kein weiterer Code. Am So 29.11. gilt kein Code. |
+| NAME FEHLT (Nikolaus-Code, Platzhalter im Entwurf: CODE-FEHLT) | 10 % (Damian über Manager, 03.12.2026) | 30 € | Fr 04.12.2026 und Sa 05.12.2026, Uhrzeiten nicht genannt | Sondermail 126 (Fr 04.12.). NOCH NICHT VERWENDBAR: Damian legt den Code im orderu-Shop an und nennt den Namen. Gilt NICHT am So 06.12. |
 
 ## Versandmodus
 
