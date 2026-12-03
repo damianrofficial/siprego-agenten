@@ -1202,3 +1202,12 @@ Auftrag Damian über den Manager (01.12.): "Hast du noch Content zum posten? Fal
 - Nicht angefasst: Reposts Do 03.12. 18:00, Sa 05.12. 18:30, So 06.12. 17:30; Karussell 445343959 (Entwurf, liegt weiter auf Fr 04.12. 18:00, geht nicht raus); Teig-Entwürfe 447291440 und 447291469; Inferno-Foto-Entwurf 447291395.
 - Gesperrt: 6476 bis 15.01.2027; 6475 bis 20.01.2027, wenn #28 am 09.12. rausgeht. Nächste freie Ungeschnitten-Nummer: #29 (vorher in Metricool Analytics prüfen).
 - Lokale Dateien: Scratchpad out0312/ (beide Reels, Kontaktbögen kb-IMG_0481.jpg und kb-IMG_0482.jpg).
+
+## Lauf Do 03.12.2026 ca. 18:17, Modus AENDERUNG: Foto-Post Sucuk Supreme (Damian im Chat: "Zeit zum Posten.")
+
+- Foto von Damian (im Chat geschickt, 1920x1080 quer): Pizza von schräg oben auf rundem Holzbrett auf Edelstahl, Sucuk-Scheiben, grüne Peperoni-Ringe, Spiegelei in der Mitte, hoher gefleckter Rand, rechts oben ein Basilikumzweig. Keine Personen, keine Schrift. Rohdatei in der Mediathek: ID 6479 https://siprego.de/wp-content/uploads/2026/12/siprego-pizza-sucuk-supreme-2026-12-03.jpg
+- Zuordnung "Sucuk Supreme" durch den Manager nach Bild und Karte (Shop 03.12. 18:15: aktiv, Piccola 14,90 €, Grande 16,90 €, Familia 27,90 €, Zutaten "Türkische Sucuk (Knoblauchwurst), scharfe Peperoni, Ei"). Damian hat den Namen nicht dazugeschrieben.
+- Zuschnitt 4:3, 1440x1080 (Spalten 240 bis 1680, volle Höhe, nicht skaliert, kein Filter, keine Schrift, kein Logo; Brett ganz im Bild): ID 6480 https://siprego.de/wp-content/uploads/2026/12/siprego-pizza-sucuk-supreme-2026-12-03-feed.jpg. 4:3 statt 16:9, weil es im Feed höher steht und nur Edelstahl und die Flasche links wegfallen.
+- Instagram-Beitrag FEST (draft false, autoPublish true, PENDING, zurückgelesen): Do 03.12.2026 18:30, Metricool 452907955 (uuid 8288783861714666468), Typ POST, kein TikTok. Zweiter Post des Tages nach dem Arancini-Repost 18:00, auf Damians Wunsch.
+- Caption: Name, drei Zutaten laut Shop, "Ab 14,90 €", "Heute noch bis 22:00 offen", Shop 10 % günstiger als Lieferando, Adresse, Telefon, 9 Hashtags mit #pizzacontemporanea. Kein Code, kein "neu", keine Herkunftsangabe.
+- Gesperrt bis 14.01.2027: 6479 und 6480.
