@@ -1211,3 +1211,13 @@ Auftrag Damian über den Manager (01.12.): "Hast du noch Content zum posten? Fal
 - Instagram-Beitrag FEST (draft false, autoPublish true, PENDING, zurückgelesen): Do 03.12.2026 18:30, Metricool 452907955 (uuid 8288783861714666468), Typ POST, kein TikTok. Zweiter Post des Tages nach dem Arancini-Repost 18:00, auf Damians Wunsch.
 - Caption: Name, drei Zutaten laut Shop, "Ab 14,90 €", "Heute noch bis 22:00 offen", Shop 10 % günstiger als Lieferando, Adresse, Telefon, 9 Hashtags mit #pizzacontemporanea. Kein Code, kein "neu", keine Herkunftsangabe.
 - Gesperrt bis 14.01.2027: 6479 und 6480.
+
+## Lauf Fr 04.12.2026 ca. 15:20, Modus AENDERUNG: Produkt-Reel Wild West für heute 17:00 (Damian: "Neue 2 Videos hochgeladen")
+
+- Shop geprüft Fr 04.12. 15:19 (scripts/shop_karte.py): Wild West aktiv, Piccola 15,90 €, Grande 17,90 €, Familia 28,90 €, Beschreibung "Rinderhackfleisch, Mais, Kidneybohnen, BBQ-Sauce, Jalapeños", Labels new und limited.
+- ID 6481 IMG_0491.mov, 14,2 s, 3840x2160 mit rotation -90 (hochkant), Originalton mean -32,5 dB. Kontaktbogen über die volle Länge angesehen: Wild West auf weißem Teller am Tresen, Leuchtschrift Siprego im Hintergrund (seitenrichtig, nicht gespiegelt), Kamera fährt heran, ein Finger drückt den Rand ein, goldene Schere schneidet an, Schluss mit der ganzen Pizza. Nur Hände, keine Gäste. Im Bild sind auch rote Zwiebeln, die nicht in Damians Zutatenliste stehen: nicht genannt.
+- Posting-Version (ganzer Clip, kein Schnitt, kein Zoom, 1080x1920, H.264, 30 fps, crf 20, keine Schrift, keine Musik, Ton plus 10 dB mit Limiter, mean -22,2 dB): ID 6483 https://siprego.de/wp-content/uploads/2026/12/siprego-wild-west-2026-12-04-reel.mp4 (14,2 s, 13 MB). Upload-Antwort JSON, Status 201. Ton ist Raumgeräusch ohne Sprache, brauchbar.
+- FEST (draft false, autoPublish true, PENDING, zurückgelesen): Fr 04.12.2026 17:00, Instagram Reel 454192815 (uuid -2684324348482729359), TikTok 454192878 (uuid 4890807060977042315, Titel "Pizza Wild West, nur bis 23.12."), Cover 1000 ms. Kein Ungeschnitten, keine Nummer; nächste freie Ungeschnitten-Nummer bleibt #29.
+- Caption: Name, Zutaten nach Damians Liste vom 25.11., "Nur bis 23.12.", "Ab 15,90 €", "Heute noch bis 23:00 offen", Shop 10 % günstiger als Lieferando, Adresse, Telefon, #pizzacontemporanea. Kein Code, keine Nacherzählung.
+- ID 6482 IMG_0492.mov (7,8 s, hochkant, Kamerafahrt nah auf den Belag mit BBQ-Zickzack und zurück, keine Person): NICHT gepostet, FREI. Verwendung (Anzeige oder zweites Wild-West-Reel) entscheidet der Montagslauf 07.12. Ab 24.12. darf die Wild West nirgends mehr beworben werden.
+- Gesperrt bis 15.01.2027: 6481 und 6483, außer für weitere Wild-West-Posts und Anzeigen bis 23.12.
