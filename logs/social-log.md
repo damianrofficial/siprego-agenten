@@ -1230,3 +1230,15 @@ Auftrag Damian über den Manager (01.12.): "Hast du noch Content zum posten? Fal
 - Mittwochs-Entwurf (aus 6475, Posting-Version 6478) umbenannt von #28 auf #29 und von Mi 09.12. 18:00 auf Mi 09.12. 12:00 gelegt, bleibt ENTWURF (draft true): Instagram neue ID 455409848 (vorher 452809783, uuid 6830996218500106402), TikTok neue ID 455409862 (vorher 452809838, uuid -6920083883993313547). Geändert nur Nummer in Caption und TikTok-Titel und die Uhrzeit. Der Dateiname in der Mediathek trägt weiter "28", in der Caption steht #29.
 - Nicht angefasst: Repost Genovese So 06.12. 17:30 (450037867, 450037952).
 - Gesperrt bis 17.01.2027: 6484 und 6485. Nächste freie Ungeschnitten-Nummer: #30 (vorher in Metricool Analytics prüfen).
+
+## Lauf Sa 05.12.2026 ca. 16:25, Modus AENDERUNG: neues Ungeschnitten #28 für heute 17:15 ("Neues Video hochgeladen"), bisherige #28 und #29 rücken auf #29 und #30
+
+- ID 6486 IMG_0495.mov, 12,9 s, 3840x2160 mit rotation -90 (hochkant), Originalton mean -29,2 dB. Kontaktbogen über die volle Länge (zwei Bilder pro Sekunde) angesehen: Reihe Pizzen in Siprego-Kartons am Pass, Roller schneidet eine Pizza, Schwenk über die Reihe, am Ende stapelt ein Teammitglied mit roter Schürze die Kartons (von der Seite und von hinten). Nicht gespiegelt (Aufdruck www.siprego.de seitenrichtig). Keine Gäste im Bild. Sorten nicht genannt.
+- Posting-Version (ganzer Clip, kein Schnitt, kein Zoom, 1080x1920, H.264, 30 fps, crf 20, keine Schrift, keine Musik, Ton plus 10 dB mit Limiter, mean -22,0 dB): ID 6487 https://siprego.de/wp-content/uploads/2026/12/siprego-ungeschnitten-28-kartons-2026-12-05-reel.mp4 (12,9 s, 16 MB). Upload-Antwort JSON, Status 201.
+- Ungeschnitten #28 (neu), Sa 05.12.2026 17:15, FEST (draft false, autoPublish true, PENDING): Instagram Reel 455491225 (uuid -6628135691272696229), TikTok 455491250 (uuid -7282208210593166023), Cover 4500 ms. Caption "Heute bis 23:00 offen".
+- Umnummeriert, sonst unverändert (Zeit, Medium, Cover, Status):
+  - So 06.12. 12:00, aus 6484 (Posting-Version 6485), jetzt Ungeschnitten #29, FEST: Instagram neue ID 455491279 (vorher 455409811, uuid 3339496608564725254), TikTok neue ID 455491302 (vorher 455409837, uuid -9218590395020195695).
+  - Mi 09.12. 12:00, aus 6475 (Posting-Version 6478), jetzt Ungeschnitten #30, ENTWURF: Instagram neue ID 455491320 (vorher 455409848, uuid 6830996218500106402), TikTok neue ID 455491325 (vorher 455409862, uuid -6920083883993313547).
+- Dateinamen in der Mediathek tragen weiter die alten Nummern (6485 "28", 6478 "28"); maßgeblich ist die Nummer in Caption und Titel.
+- Nicht angefasst: Repost Genovese So 06.12. 17:30 (450037867, 450037952).
+- Alle sechs Posts per getScheduledPosts zurückgelesen. Gesperrt bis 16.01.2027: 6486 und 6487. Nächste freie Ungeschnitten-Nummer: #31 (vorher in Metricool Analytics prüfen).
