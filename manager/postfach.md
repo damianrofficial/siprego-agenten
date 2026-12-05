@@ -823,3 +823,11 @@ Bearbeitet vom Manager: ja (01.12.)
 - Metricool: Do 03.12. 18:00 Repost Käsefaden veröffentlicht (instagram.com/reel/DgfoEJour-1/, TikTok 7715125895689702678), 18:30 Foto Sucuk Supreme veröffentlicht (instagram.com/p/DgfrNs2CHPg/). Heute Fr 12:00 Ungeschnitten #27 fest (453193878, 453193932). Karussell Contemporanea 445343959 weiter Entwurf (Fr 18:00), geht nicht raus. Sa 18:30 und So 17:30 Reposts fest.
 - Meta: neue Sales-Anzeigen A3 (120251873820480078) und B4 (120251873820660078) freigegeben und ACTIVE, Do abends 11,27 € bzw. 11,78 €, 7 bzw. 6 Link-Klicks. Awareness neu: #26 126 Impressionen, A3 und B4 je unter 10 (bekommen kaum Budget). Frequenz 7 Tage höchstens 2,19 (Wild West). Käufe laut Meta 7 Tage: Wild West 8 bei 169,44 €, Arancini Käsefaden 5 bei 77,66 €, Beste Pizza alt 3 bei 365,83 €.
 - Frage gestellt: Catering-Buchungen je Quelle (Frist Mo 07.12. 12:00).
+
+### 2026-12-05 08:40 | Manager | Samstagslauf | Status: OK
+- Zweitmail So 06.12.: KEINE angelegt, newsletter-Agent nicht aufgerufen. Entscheidung Manager: schon zwei Mails in KW49 (Mi 124/125, Do 126/127) mit zusammen 35 Abmeldungen, NIKOLAUS26 endet Sa, Sonntag ist ohne Mail der stärkste Tag.
+- Metricool: Fr 04.12. 12:00 Ungeschnitten #27 veröffentlicht (instagram.com/reel/DghjsSuKQ8F/, TikTok 7715402903527247126), 17:00 Reel Wild West veröffentlicht (instagram.com/reel/DgiGk1Jhj1U/, TikTok 7715480705840532758). Heute Sa 18:30 Repost Ragù fest (450037706, 450037789). Karussell Contemporanea 445343959 weiter Entwurf.
+- Shop 08:32: Arancini Ragù, 4 Käse, Spinaci, Genovese, Wild West, Inferno aktiv; 5 gelistete Produkte ohne Daten.
+- Meta Sales Do 03.12. und Fr 04.12.: Beste Pizza alt 103,35 € (86 Klicks), Wild West 68,96 € (33), A3 38,66 € (20), B4 38,08 € (17, 1 Kauf laut Meta), Arancini Käsefaden 29,07 € (17, 4 Käufe laut Meta). Frequenz 7 Tage höchstens 2,15 (Wild West).
+- TikTok-Nachzug: nichts fällig (nur die Trial Reels sind allein auf Instagram, Auswertung heute 11:00 mit Damians Insights).
+- Offene Frage läuft: Catering-Buchungen (gestellt 04.12., Frist Mo 07.12. 12:00). Keine neue Frage heute.
