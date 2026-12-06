@@ -603,3 +603,10 @@ Bearbeitet vom Manager: ja (29.11.)
 - Aktiv kalt jetzt 6: Beste Pizza 10-08 (120251130247860078), Inga Reel 11-20 (120251662593780078), Arancini Käsefaden 11-18 (120251631442250078), Wild West (120251735064650078), A3 (neu), B4 (neu). Retargeting aktiv 4, unverändert.
 - Nicht angefasst: Beste Pizza 10-08 bleibt heute aktiv (trägt #pizzanapoletana, Pausieren Mo 07.12., wenn die neuen freigegeben sind und ausliefern). Entwürfe 120251623392930078 und 120251820471500078 nicht live; der Shop-Link-Entwurf vom 01.12. ist überholt.
 - Zählt als Änderung vom 03.12. in der Sales-Kampagne. Prüfen Mo 07.12.: Freigabe, Ausgaben und Käufe A3 gegen B4, dann alte Beste Pizza pausieren.
+
+## So 06.12.2026 10:25, Budget Sales für heute erhöht (Manager, Auftrag Damian)
+
+- Damian: "sales kamapgne heute mehr budget. wir wollen den tag ausreizen". Kampagne "Pizzeria - Sales - Kauf - 2026-10" (120251130156120078): Tagesbudget 135 auf 160 € (plus 18,5 %). Per ads_update_entity als Entwurf, veröffentlicht mit ads_activate_entity (object_ids nur die Kampagne, publish_as_active false). Zurückgelesen: 160 €, status ACTIVE, effective_status IN_PROCESS.
+- Ausgaben KW49 vorher: Mi 02.12. 181,39 €, Do 171,65 €, Fr 156,40 €, Sa 127,68 € (zusammen 637,12 €), So bis 10:20 26,86 €.
+- Weicht ab von: 7 Tage Abstand (letzte Änderung 01.12.) und "nie in der Lernphase" (A3 und B4 seit 03.12.). Damians Auftrag.
+- Heute 21:30 beim Abschalten zurück auf 135 €.
