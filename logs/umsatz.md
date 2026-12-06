@@ -85,3 +85,12 @@ Werden ersetzt bzw. ergänzt, sobald die Z-Berichte vorliegen.
 - Umsatz je Woche: 9.036, 7.601, 10.495, 9.052, 10.736, 10.922, 12.225, 11.946 €.
 - Zusammenhang Umsatz mit Meta derselben Woche 0,67 (8 Wochen), mit Meta der Vorwoche 0,84 (7 Wochen). Die Verzögerung passt also etwas besser, aber: nur 7 bis 8 Wochen, und beides stieg im selben Zeitraum (Trend). Bei den Veränderungen von Woche zu Woche bleibt kein Zusammenhang übrig (minus 0,13 gleiche Woche, 0,21 Vorwoche). Kein Beweis, nur Hinweis.
 - Prüfbare Vorhersage: Stimmt die Verzögerung, zeigt sich das niedrigere Meta-Gesamtbudget der KW49 (minus 196 €) erst im Umsatz der KW50.
+
+## Ausblick Pasta ab Januar und Dienstag ab Februar (Manager, 06.12.2026, Anlass Damian: "Wir überlegen außerdem Pasta wieder anzubieten ab Januar und ab Februar dienstags zu öffnen. Wo sollte der Umsatz dann liegen?")
+
+- Stand: nur Überlegung von Damian, nichts entschieden.
+- Basis (Z-Berichte und Tageswerte KW46 bis KW49): 10.736, 10.922, 12.225, 11.946 € = Schnitt 11.457 € je Woche, 2.291 € je Öffnungstag. Je Wochentag (Schnitt der vier Wochen): Mi 1.870, Do 1.731, Fr 2.411, Sa 2.253, So 3.192 €.
+- ANNAHMEN des Managers, nicht belegt: Pasta bringt plus 3 bis 6 % (keine Pasta-Zahlen im Repo, Damian hat sie in der alten Kasse); ein Dienstag bringt 1.300 bis 1.800 € (70 bis 100 % vom Schnitt aus Mi und Do), davon wandern 20 bis 30 % vom Mittwoch ab, netto plus 1.000 bis 1.400 € je Woche.
+- Richtwerte: Januar (5 Tage, mit Pasta) 11.800 bis 12.700 € je Woche = rund 51.000 bis 55.000 € im Monat. Februar (6 Tage, mit Pasta und Dienstag) 12.800 bis 14.100 € je Woche = rund 55.500 bis 61.000 € im Monat. Damians Ziel 65.000 € im Monat (15.000 € je Woche) hieße bei 6 Tagen 2.500 € je Öffnungstag.
+- Fehlt für eine belastbare Rechnung: Pasta-Anteil aus der Zeit, als es Pasta gab; Personal- und Energiekosten eines Dienstags; Anteil Lieferando.
+- Folgen, falls es kommt: menue-Agent (Pasta in den Monatsplan Januar, Lauf Mo 14.12.), Öffnungstage-Schaltung der Sales-Kampagne (Di statt Mi einschalten), Mittwochsmail und Wochenplan, Öffnungszeiten im Newsletter-Playbook.
