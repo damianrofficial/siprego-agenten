@@ -610,3 +610,4 @@ Bearbeitet vom Manager: ja (29.11.)
 - Ausgaben KW49 vorher: Mi 02.12. 181,39 €, Do 171,65 €, Fr 156,40 €, Sa 127,68 € (zusammen 637,12 €), So bis 10:20 26,86 €.
 - Weicht ab von: 7 Tage Abstand (letzte Änderung 01.12.) und "nie in der Lernphase" (A3 und B4 seit 03.12.). Damians Auftrag.
 - Nachtrag 10:40: Damian "dauerhaft bei 160 lassen". Kein Zurücksetzen, 160 € bleiben.
+- Kontrolle 10:47: Kampagne status ACTIVE, effective_status ACTIVE, Tagesbudget 160 €, heute bisher 29,54 €, 3.427 Impressionen, 11 Link-Klicks. Liefert aus.
