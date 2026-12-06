@@ -618,3 +618,8 @@ Bearbeitet vom Manager: ja (29.11.)
 - Kampagne "Pizzeria - Sales - Kauf - 2026-10" (120251130156120078): ACTIVE auf PAUSED (nur Status, live). Zurückgelesen: status PAUSED, effective_status PAUSED, Tagesbudget 160 € unverändert.
 - Ausgaben KW49 (Mi bis So): 181,39 + 171,65 + 156,40 + 127,75 + 179,30 = 816,50 €. So 06.12.: 179,30 €, 118 Link-Klicks, 8 Käufe laut Meta (höchster Tageswert der Woche bei Käufen).
 - Wiedereinschalten Mi 09.12. 08:00 über die geplante Aufgabe, nur mit entity_id.
+
+## So 06.12.2026 22:15, Awareness-Budget erhöht (Manager, Auftrag Damian)
+
+- Damian: "Reach wieder auf 30". Anzeigengruppe "Lokal 10km Always-On" (120249692022930078) in "Pizzeria - Awareness - Lokal - 2026-09": Tagesbudget 10 auf 30 €. Per ads_update_entity als Entwurf, veröffentlicht mit ads_activate_entity (object_ids nur die Gruppe, publish_as_active false). Zurückgelesen: 30 €, status ACTIVE, effective_status ACTIVE. Sales-Kampagne unverändert PAUSED (Ruhetage), 160 €.
+- Hintergrund: Meta gesamt KW49 917 € gegen 1.113 € in KW48 (Awareness 100 statt 210 €). Auswertung in logs/umsatz.md, Abschnitt "Werbewirkung mit Verzögerung?".
