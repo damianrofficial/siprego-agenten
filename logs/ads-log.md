@@ -611,3 +611,10 @@ Bearbeitet vom Manager: ja (29.11.)
 - Weicht ab von: 7 Tage Abstand (letzte Änderung 01.12.) und "nie in der Lernphase" (A3 und B4 seit 03.12.). Damians Auftrag.
 - Nachtrag 10:40: Damian "dauerhaft bei 160 lassen". Kein Zurücksetzen, 160 € bleiben.
 - Kontrolle 10:47: Kampagne status ACTIVE, effective_status ACTIVE, Tagesbudget 160 €, heute bisher 29,54 €, 3.427 Impressionen, 11 Link-Klicks. Liefert aus.
+
+## So 06.12.2026 21:36, Öffnungstage-Schaltung (geplante Aufgabe "Meta Ads aus So 21:30", ausgeführt vom Manager)
+
+- Sperrtermine geprüft (playbooks/newsletter.md): Mo 07.12. regulär geschlossen, keine Sonderöffnung.
+- Kampagne "Pizzeria - Sales - Kauf - 2026-10" (120251130156120078): ACTIVE auf PAUSED (nur Status, live). Zurückgelesen: status PAUSED, effective_status PAUSED, Tagesbudget 160 € unverändert.
+- Ausgaben KW49 (Mi bis So): 181,39 + 171,65 + 156,40 + 127,75 + 179,30 = 816,50 €. So 06.12.: 179,30 €, 118 Link-Klicks, 8 Käufe laut Meta (höchster Tageswert der Woche bei Käufen).
+- Wiedereinschalten Mi 09.12. 08:00 über die geplante Aufgabe, nur mit entity_id.
