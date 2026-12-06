@@ -609,4 +609,4 @@ Bearbeitet vom Manager: ja (29.11.)
 - Damian: "sales kamapgne heute mehr budget. wir wollen den tag ausreizen". Kampagne "Pizzeria - Sales - Kauf - 2026-10" (120251130156120078): Tagesbudget 135 auf 160 € (plus 18,5 %). Per ads_update_entity als Entwurf, veröffentlicht mit ads_activate_entity (object_ids nur die Kampagne, publish_as_active false). Zurückgelesen: 160 €, status ACTIVE, effective_status IN_PROCESS.
 - Ausgaben KW49 vorher: Mi 02.12. 181,39 €, Do 171,65 €, Fr 156,40 €, Sa 127,68 € (zusammen 637,12 €), So bis 10:20 26,86 €.
 - Weicht ab von: 7 Tage Abstand (letzte Änderung 01.12.) und "nie in der Lernphase" (A3 und B4 seit 03.12.). Damians Auftrag.
-- Heute 21:30 beim Abschalten zurück auf 135 €.
+- Nachtrag 10:40: Damian "dauerhaft bei 160 lassen". Kein Zurücksetzen, 160 € bleiben.
