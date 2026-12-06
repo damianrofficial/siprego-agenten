@@ -65,6 +65,7 @@ Weitere Vorbilder ergänzt der Agent aus aktuellen Ranglisten (z. B. 50 Top Pizz
 - Team-Anleitung (PDF) baut der Manager nach Damians Entscheidung, immer mit drei Abschnitten: Vorbereitung (vor der Schicht), Vor dem Backen, Nach dem Backen (Damian, 25.11.2026). Vorlage: anleitungen/vorlage-anleitung.html.
 
 ## Notizen und Entscheidungen von Damian
+- (Damian über den Manager, 06.12.2026) Überlegung, noch NICHT entschieden: Pasta ab Januar 2027 wieder anbieten ("Wir überlegen außerdem Pasta wieder anzubieten ab Januar und ab Februar dienstags zu öffnen."). Früher gab es Pasta, ihr Anteil am Umsatz lag damals bei 15 % (Damian, 06.12.: "Wir hatten damals 15% Pastaanteil"). Welche Gerichte es damals gab, ist hier nicht belegt. Für den Monatsplan Januar (Lauf Mo 14.12.): Pasta als eigenes Thema aufnehmen (2 bis 4 liefergeeignete Gerichte als Vorschlag, mit Vorbildern), Damian nach der alten Pasta-Karte fragen lassen.
 
 - 18.11.2026: "mit gegrilltem gemüse haben wir keine arancini mehr." Vierte Sorte ist Spinaci.
 - 25.11.2026: Wild West als Special bis 23.12.2026. BBQ-Sauce nach dem Backen im Zickzack aus der Quetschflasche, nicht auf den Rand. Hackfleisch wird vor der Schicht angebraten, mit Salz und Pfeffer gewürzt.

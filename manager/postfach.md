@@ -133,6 +133,7 @@ Gemeinsames Postfach der Siprego-Agenten (Social Wochenplan, Newsletter Hauptmai
 - [offen, niedrig] Social | upload-33 (ID 6136) ist privat und öffentlich in der Mediathek, löschen? Dazu alte Entwürfe 406322950, 406323120, 406323232, 406323322 löschen? | Frist So 15.11. | Antworten: A beides löschen (Agent löscht die Entwürfe, Damian upload-33) ... B lassen | Quelle: Eintrag 2026-11-09 08:45
 
 ## Entscheidungen von Damian
+- 06.12.2026 23:10 Menü/Umsatz: "Wir hatten damals 15% Pastaanteil". Fakt für die Planung (Pasta ab Januar ist weiter nur Überlegung). In playbooks/menue.md und logs/umsatz.md eingetragen.
 - 06.12.2026 22:40 Ads: "Wild West Video am Mittwoch als Anzeige einsetzen". Zweites Wild-West-Video (6482) läuft ab Mi 09.12. als Anzeige in der Sales-Kampagne.
 - 06.12.2026 22:10 Ads: "Reach wieder auf 30". Awareness-Kampagne (Reach) wieder 30 €/Tag statt 10 €.
 - 06.12.2026 10:40 Ads: "dauerhaft bei 160 lassen". Sales-Tagesbudget bleibt dauerhaft 160 € (kein Zurücksetzen auf 135 €). Montagsregel zum 8-%-Ziel ausgesetzt, Quote wird nur noch berichtet.
