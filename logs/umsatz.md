@@ -77,3 +77,11 @@ Werden ersetzt bzw. ergänzt, sobald die Z-Berichte vorliegen.
 - Tageswerte Oktober: 01.10. 1.403,09; 02.10. 1.587,38 (40,68 plus 1.546,70); 03.10. 1.770,66; 04.10. 2.122,44; 08.10. 884,93; 09.10. 1.942,18; 10.10. 1.635,37; 11.10. 1.968,33; 14.10. 1.132,78; 15.10. 1.812,85; 16.10. 2.188,51; 17.10. 1.877,70; 18.10. 2.024,47; 21.10. 831,04; 22.10. 1.208,44; 23.10. 1.471,58; 24.10. 1.193,00; 25.10. 2.896,90; 28.10. 1.431,21; 29.10. 1.481,85; 30.10. 2.752,89; 31.10. 1.568,57.
 - Werbung dazu (Meta direkt): Oktober Pizzeria Sales 550,09 € (Start um den 21.10.), Awareness 928,62 €, zusammen 1.478,71 € = 4,0 % von 37.186 €. November Sales 3.569,28 €, Awareness 906,94 €, zusammen 4.476,22 € = 9,5 %; mit Google rund 314 € = 10,2 % von 46.973 €. Mehr Werbung November gegen Oktober: plus 2.997,51 €; mehr Umsatz: plus 9.787,02 €, also rund 3,3 € Mehrumsatz je zusätzlichem Werbe-Euro (Zusammenhang, kein Beweis: im November kamen auch Inferno, Wild West, TOP10, BLACK15, tägliche Reels und mehr Mails dazu). Sales je Meta-Woche: 22. bis 28.10. 292 €; 29.10. bis 04.11. 574 €; danach 892, 777, 902 €.
 - Shop-Anteil November: 13.772,89 € von 46.973,19 € = 29,3 %.
+
+## Werbewirkung mit Verzögerung? (Manager, 06.12.2026, Anlass Damian: "Ich gehe davon aus dass die werbewirkung verzögert ist")
+
+- Daten: Meta direkt (Sales plus Awareness je Woche Mo bis So) gegen Kassenumsatz Mi bis So, acht volle Wochen ab 12.10.
+- Meta gesamt je Woche: 12.10. 201 €, 19.10. 425 €, 26.10. 678 €, 02.11. 1.026 €, 09.11. 1.051 €, 16.11. 1.073 €, 23.11. 1.113 €, 30.11. 917 € (Sales 817 €, Awareness 100 € statt rund 210 €, weil Awareness seit 01.12. bei 10 €/Tag liegt).
+- Umsatz je Woche: 9.036, 7.601, 10.495, 9.052, 10.736, 10.922, 12.225, 11.946 €.
+- Zusammenhang Umsatz mit Meta derselben Woche 0,67 (8 Wochen), mit Meta der Vorwoche 0,84 (7 Wochen). Die Verzögerung passt also etwas besser, aber: nur 7 bis 8 Wochen, und beides stieg im selben Zeitraum (Trend). Bei den Veränderungen von Woche zu Woche bleibt kein Zusammenhang übrig (minus 0,13 gleiche Woche, 0,21 Vorwoche). Kein Beweis, nur Hinweis.
+- Prüfbare Vorhersage: Stimmt die Verzögerung, zeigt sich das niedrigere Meta-Gesamtbudget der KW49 (minus 196 €) erst im Umsatz der KW50.
