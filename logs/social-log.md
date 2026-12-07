@@ -1242,3 +1242,84 @@ Auftrag Damian über den Manager (01.12.): "Hast du noch Content zum posten? Fal
 - Dateinamen in der Mediathek tragen weiter die alten Nummern (6485 "28", 6478 "28"); maßgeblich ist die Nummer in Caption und Titel.
 - Nicht angefasst: Repost Genovese So 06.12. 17:30 (450037867, 450037952).
 - Alle sechs Posts per getScheduledPosts zurückgelesen. Gesperrt bis 16.01.2027: 6486 und 6487. Nächste freie Ungeschnitten-Nummer: #31 (vorher in Metricool Analytics prüfen).
+
+## Lauf Mo 07.12.2026 08:34 bis 08:50 (Wochenplan KW50, Mi 09.12. bis So 13.12., Modus WOCHENPLAN über den Siprego Manager, Autopilot)
+
+### Geprüft
+
+- Playbooks social und newsletter, Postfach (Entscheidungen bis 06.12.), Social-Log. Planer 30.11. bis 21.12. gelesen.
+- Mediathek 08:36: seit ID 6487 (05.12.) kein neuer Upload von Damian.
+- Shop Mo 07.12. 08:35 (scripts/shop_karte.py, 60 Produkte): Wild West aktiv (Piccola 15,90 €, Grande 17,90 €, Familia 28,90 €), Inferno aktiv, Arancini Ragu, 4 Käse, Spinaci, Genovese aktiv. Fünf gelistete Produkt-IDs ohne Produktdaten (drei Pizza, zwei Arancini und Streetfood), Namen nicht lesbar.
+- Nummern-Prüfung Ungeschnitten (Metricool Analytics IGRE03, 01.11. bis 07.12.): letztes Reel #29 (So 06.12.), kein manuelles Reel von Damian seit #12 (11.11.). #30 liegt für Mi 09.12., nächste freie Nummer war #31.
+
+### Auswertung KW49 (Metricool Analytics, Abruf Mo 07.12. 08:37, organisch)
+
+| Post | Instagram Reichweite | Aufrufe | Interaktionen (Likes / Kommentare / gespeichert / geteilt) | mittlere Wiedergabe | TikTok Aufrufe / Likes |
+| --- | --- | --- | --- | --- | --- |
+| Mi 02.12. 11:00 Trial Reel A3 (19 s) | 402 | 476 | 1 (1 / 0 / 0 / 0) | 4,7 s | nur IG |
+| Mi 02.12. 11:00 Trial Reel B4 (16 s) | 144 | 154 | 0 | 3,8 s | nur IG |
+| Mi 02.12. 18:17 Ungeschnitten #26 | 2.096 | 2.390 | 30 (26 / 0 / 2 / 2) | 12,0 s | 1.161 / 19 |
+| Do 03.12. 18:09 Repost Käsefaden | 2.311 | 2.788 | 29 (20 / 0 / 1 / 8) | 3,8 s | 784 / 5 |
+| Do 03.12. 18:34 Foto Sucuk Supreme | 300 | 505 | 8 (8 / 0 / 0 / 0) | | nur IG |
+| Fr 04.12. 12:06 Ungeschnitten #27 | 1.573 | 1.921 | 25 (22 / 0 / 0 / 3) | 8,0 s | 826 / 10 |
+| Fr 04.12. 17:11 Reel Wild West | 305 | 402 | 8 (7 / 1 / 0 / 0) | 4,2 s | 1.046 / 12 |
+| Sa 05.12. 14:05 Repost Ragù | 17.718 | 19.609 | 80 (65 / 2 / 9 / 4) | 6,5 s | 1.103 / 14 |
+| Sa 05.12. 17:15 Ungeschnitten #28 | 1.324 | 1.614 | 10 (9 / 0 / 1 / 0) | 5,5 s | 1.021 / 13 |
+| So 06.12. 12:08 Ungeschnitten #29 (rund 20 Stunden alt) | 3.103 | 3.674 | 21 (18 / 1 / 0 / 2) | 7,1 s | 982 / 6 |
+| So 06.12. 17:31 Repost Genovese (rund 15 Stunden alt) | 3.018 | 3.604 | 14 (13 / 0 / 1 / 0) | 3,9 s | 723 / 2 |
+
+- Trial Reels: A3 liegt vor B4 (Reichweite 402 gegen 144, Aufrufe 476 gegen 154, mittlere Wiedergabe 4,7 gegen 3,8 s, Abbruch in den ersten 3 Sekunden 61,1 gegen 61,3 %). Beide sehr klein, zusammen 1 Like. Anteil Nicht-Follower, Profilaufrufe und Follows liefert Metricool nicht: fehlt (Insights-Screenshot von Damian).
+- 12:00 gegen Abend bei Ungeschnitten: 12:00 hatte 1.573 (#27 Fr) und 3.103 (#29 So, noch jung), Abend 2.096 (#26 Mi 18:17) und 1.324 (#28 Sa 17:15). Mittel 2.338 gegen 1.710, Interaktionen 23 gegen 20. Vier Posts an vier verschiedenen Wochentagen: Die Zahl spricht nicht gegen 12:00, ein Beleg ist sie nicht. Regel bleibt.
+- Reposts: 2.311, 17.718 und 3.018 Reichweite, alle über dem Ungeschnitten-Mittel der Woche (2.024). Ragù am Sa 14:00 ist mit 17.718 der stärkste Post seit dem Teig-Reel vom 26.09. (34.265), bezahlte Reichweite laut Metricool leer.
+- Produkt-Posts schwach auf Instagram: Wild-West-Reel 305, Sucuk-Foto 300.
+- Konto Instagram: Follower 3.868 (So 29.11.) auf 3.898 (So 06.12.), plus 30. Kontoreichweite Summe der Tage Mo bis So 86.037 (Vorwoche 75.647). Interaktionen Feed plus Reels 226 (Vorwoche 111). Story-Reichweite: Feld leer, fehlt.
+- TikTok: Follower 3.324 auf 3.334, plus 10. Acht Videos mit zusammen 7.646 Aufrufen.
+- Beste Zeiten Metricool Instagram (Mi bis So): 10 Uhr stärkste Stunde an allen Tagen, 12 Uhr auf 85 bis 93 % davon, 18 Uhr auf 66 bis 87 %.
+
+### Medien (WordPress-Mediathek, Upload-Antworten JSON mit Status 201)
+
+- ID 6448 IMG_0170.mov (Upload Damian 01.12., 19,8 s, 3840x2160 mit rotation -90, hochkant, mean -28,4 dB): Kontaktbogen mit einem Bild pro Sekunde angesehen. Pizza auf der Schaufel schwenkt aus dem Ofen auf die Kamera zu, landet auf dem Marmor, Anschnitt mit der goldenen Schere, Stück wird gehoben. Ein Teammitglied kurz im Bild (Uploads ab 6431 laut Damian freigegeben), keine Gäste. Posting-Version ganzer Clip, kein Schnitt, kein Zoom, 1080x1920, H.264, 30 fps, crf 20, Ton plus 7 dB mit Limiter (mean -21,6 dB): ID 6498 https://siprego.de/wp-content/uploads/2026/12/siprego-ungeschnitten-31-ofen-schere-2026-12-10-reel.mp4
+- ID 6447 IMG_0168.mov (Upload Damian 01.12., 14,7 s, hochkant, mean -35,8 dB): Pizza kommt auf der Schaufel aus dem Ofen (zwei Teammitglieder am Ofen), landet auf dem Holzbrett, dampft, lächelnder Pizzaiolo. Coca-Cola-Kühlschrank im Hintergrund lesbar (kein Repost, nicht gespiegelt). Posting-Version ganzer Clip, Ton plus 13 dB mit Limiter (mean -22,7 dB): ID 6499 https://siprego.de/wp-content/uploads/2026/12/siprego-ungeschnitten-32-pizza-brett-2026-12-11-reel.mp4
+- ID 6482 IMG_0492.mov (7,8 s, hochkant, mean -31,8 dB): Wild West auf weißem Teller, Kamerafahrt nah auf den Belag und zurück, keine Person, Leuchtschrift am Anfang seitenrichtig. Posting-Version ganzer Clip, Ton plus 10 dB mit Limiter (mean -21,4 dB): ID 6500 https://siprego.de/wp-content/uploads/2026/12/siprego-wild-west-2-2026-12-12-reel.mp4
+- Repost Arancini: Posting-Version von Ungeschnitten #9 vom Fr 06.11.2026 (ID 6073, 27,1 s, Arancini in der Fritteuse, Korb raus, Anrichten auf Rucola, Inga mit Teller; damals 2.147 Reichweite, 17 Interaktionen) horizontal gespiegelt, sonst unverändert (crf 19, Ton kopiert, mean -21,0 dB). Gespiegelter Kontaktbogen (ein Bild pro Sekunde, dazu acht Bilder in 540x960) geprüft: keine lesbare Schrift, keine Gäste. ID 6497 https://siprego.de/wp-content/uploads/2026/12/siprego-repost-arancini-fritteuse-2026-12-13-reel.mp4
+- Als Repost verworfen (Schrift nach dem Spiegeln): 6078 Ofen vom 08.11. (Schriftzug am Ofen, Karton mit www.siprego.de), 6072 Inga belegt vom 05.11. (Leuchtschrift Siprego). upload-18 vom 03.11. (Arancini in die Fritteuse) nicht genommen, Mitte verwackelt.
+- Lokal: Scratchpad social-kw50/out/ (vier Reels), social-kw50/kb-*.jpg (Kontaktbögen).
+
+### Geplante Posts (Metricool 7383922, per getScheduledPosts um 08:44 zurückgelesen, alle autoPublish true, PENDING)
+
+| Nr. | Tag | Zeit | Kanal | Format | Metricool-ID | Datei | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Mi 09.12. | 12:00 | Instagram | Reel Ungeschnitten #30 | 457318104 (uuid 6830996218500106402, vorher 455491320) | 6478 | fest |
+| 1 | Mi 09.12. | 12:00 | TikTok | Ungeschnitten #30 | 457318114 (uuid -6920083883993313547, vorher 455491325) | 6478 | fest |
+| 2 | Do 10.12. | 12:00 | Instagram | Reel Ungeschnitten #31 | 457318624 (uuid 105668457319056365) | 6498 | fest |
+| 2 | Do 10.12. | 12:00 | TikTok | Ungeschnitten #31 | 457318656 (uuid 1304598972240578803) | 6498 | fest |
+| 3 | Fr 11.12. | 12:00 | Instagram | Reel Ungeschnitten #32 | 457318682 (uuid -4429294391259017387) | 6499 | fest |
+| 3 | Fr 11.12. | 12:00 | TikTok | Ungeschnitten #32 | 457318713 (uuid 7302684120186308853) | 6499 | fest |
+| 4 | Fr 11.12. | 18:00 | Instagram | Karussell Pizza Contemporanea, 8 Slides | 457318126 (uuid 7963460758955641398, vorher 445343959) | 6415 bis 6422 | ENTWURF |
+| 5 | Sa 12.12. | 17:15 | Instagram | Reel Wild West, zweites | 457318744 (uuid 1840443699129368688) | 6500 | fest |
+| 5 | Sa 12.12. | 17:15 | TikTok | Wild West | 457318797 (uuid 7700653738124526434) | 6500 | fest |
+| 6 | So 13.12. | 12:00 | Instagram | Reel Arancini Santa Lucia (Repost gespiegelt) | 457318837 (uuid 4576886615701540477) | 6497 | fest |
+| 6 | So 13.12. | 12:00 | TikTok | Arancini Santa Lucia | 457318853 (uuid 5842984845866388996) | 6497 | fest |
+
+- #30: nur draft auf false, Text, Zeit und Medium unverändert. Karussell: nur Termin von Fr 04.12. 18:00 auf Fr 11.12. 18:00, Text und Bilder unverändert, bleibt Entwurf.
+- 6447 und 6448 hat Damian am 01.12. als Material für die Beste-Pizza-Anzeige hochgeladen; im Playbook stehen sie als frei. Kurze Ausschnitte daraus laufen in A3 und B4 (Trial Reels 02.12., Anzeigen). Als Ungeschnitten fest geplant nach Autopilot, dem Manager ausdrücklich gemeldet (Damian kann stoppen).
+- Samstag: Caption "Heute bis 23:00 offen", stimmt bei Öffnung 17 Uhr und bei 14 Uhr. Meldet Damian 14 Uhr, Reel vorziehen. Wild West organisch am Sa, die Anzeige mit demselben Clip startet Mi 09.12. (Ads-Agent); kein anderer Wild-West-Post am Samstag.
+- Santa Lucia selbst belegt (WebSearch und WebFetch 07.12.): Sky TG24 vom 13.12.2024 ("Per ventiquattr'ore, infatti, i palermitani non mangiano pane e pasta e ripiegano sul riso", "Protagoniste ... sono le arancine"), dazu Gambero Rosso. Caption nennt nur diesen Kern, keine Jahreszahl, kein Wunder.
+- Kein Code, kein Rabatt, kein Mittagsmenü, keine Antipasti für 2, keine Feiertagszeiten, keine Pasta, kein Dienstag, kein neues Special. "Napoletana" nur im Karussell als Vergleich.
+- Mittwoch-Regel: #30 trägt "Mittwoch offen, 11 bis 22 Uhr". Keine Story und kein Static am Mittwoch (kein Thema ohne Code, Hauptmail-Thema für Mi 09.12. laut Newsletter-Playbook noch offen).
+- Musik: keine. Text-Hook: keiner.
+
+### Ausgefallen
+
+- Keiner. Jeder Tag Mi bis So hat ein Reel.
+
+### TikTok-Nachzug, Stand Mo 07.12.2026 08:37 (Zeitraum 23.11. bis 07.12.)
+
+- 15 Instagram-Reels in Analytics (#20, #21, #23, #24, #25, Trial A3 und B4, #26, Repost Käsefaden, #27, Wild West, Repost Ragù, #28, #29, Repost Genovese), dazu #22 (auf Instagram archiviert). Alle stammen vom Agenten. Bis auf die zwei Trial Reels (bleiben nur auf Instagram) stehen alle auf TikTok (14 TikTok-Videos im Zeitraum). Kein manuelles Reel von Damian. Nichts nachzuziehen.
+
+### Offene Punkte (an den Manager)
+
+- Karussell 457318126 (Fr 11.12. 18:00) wartet auf Damians Freigabe.
+- Abgelaufene Entwürfe, können weg (nichts gelöscht): Inferno-Story 447291308, Inferno-Foto 447291395, Teig-Entwürfe 447291440 und 447291469.
+- Rohmaterial: nach dieser Woche ist kein Clip mehr frei und kein Repost mehr möglich. Wünsche (alle hochkant, Kamera-App, 10 bis 25 s): Arancino wird aufgebrochen, Käsefaden nah; Teiglinge formen (Staglio) mit Händen und Mehl; Pizza kommt aus dem Ofen und wird am Pass mit der Schere geschnitten. Dazu die Originale der alten Reels vom 12.09. und 26.09. (Teig) für Reposts.
+- Trial Reels: Anteil Nicht-Follower und Follows fehlen, nur per Insights-Screenshot.

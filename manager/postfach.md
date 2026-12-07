@@ -13,6 +13,7 @@ Gemeinsames Postfach der Siprego-Agenten (Social Wochenplan, Newsletter Hauptmai
 ## Eingänge" an. Der Manager-Berichts-Lauf (Mo bis Sa 09:45) fasst zusammen und pflegt die Warteschlange, der Manager-Fragen-Lauf (Mo bis Sa 10:15) stellt Damian die Fragen einzeln und trägt seine Antworten unter "## Entscheidungen von Damian" ein. Damian trägt hier nichts selbst ein; Notizen an die Agenten gehören in die Playbooks. Angelegt 04.11.2026.
 
 ## Offene Fragen an Damian
+- [offen] Social | Karussell "Was ist eine Pizza Contemporanea?" (8 Slides, Metricool 457318126, vorher 445343959, Entwurf Fr 11.12. 18:00) fest einplanen? | Frist Do 10.12. 18:00 | A ja, fest ... B nein, verwerfen | Ohne Antwort: bleibt Entwurf und geht nicht raus | Quelle: Eintrag 2026-12-07 08:50
 - [beantwortet 01.12. 23:21] Social | Beste-Pizza-Variante A, Ende: A fertige Pizza auf der Schaufel im Ofen (verlangsamt) ... B Nachdreh Pizza kommt aus dem Ofen | Frist Mi 02.12. 12:00 | Ohne Antwort: A | Antwort: Damian lädt neue Clips hoch ("Neue Clips hochgeladen", 6444 bis 6448) | B = Nachdreh geliefert: Ende von A2 wird "Pizza kommt aus dem Ofen" aus 6448/6447, Social-Agent baut A2
 - 01.12. 22:25 (Chat, Screenshots) Social | Feedback B2 (6443): "die Aufnahme mit dem Pizzaiolo ist unnötig. Die ofen Clips sind nicht gut" | Pizzaiolo belegt (6434/6435) und Ofen/Schaufel (6433) fliegen aus B2 und A2; Social-Agent baut A2 und B3 ohne diese Szenen, Lücke mit Essen in Nahaufnahme
 - 01.12. nachts (Chat) Social | Feedback A2 (6449): "A2 sind paar Aufnahmen viel zu sehr gecroppt" | Neue Schnittregel: höchstens rund 20 % Zoom, sonst Szene ersetzen; Personen sind freigegeben, kein Zoom nur wegen Gesichtern. Social-Agent baut A3 und B4 im vollen Bild
@@ -846,3 +847,13 @@ Bearbeitet vom Manager: ja (01.12.)
 - Meta Sales Do 03.12. und Fr 04.12.: Beste Pizza alt 103,35 € (86 Klicks), Wild West 68,96 € (33), A3 38,66 € (20), B4 38,08 € (17, 1 Kauf laut Meta), Arancini Käsefaden 29,07 € (17, 4 Käufe laut Meta). Frequenz 7 Tage höchstens 2,15 (Wild West).
 - TikTok-Nachzug: nichts fällig (nur die Trial Reels sind allein auf Instagram, Auswertung heute 11:00 mit Damians Insights).
 - Offene Frage läuft: Catering-Buchungen (gestellt 04.12., Frist Mo 07.12. 12:00). Keine neue Frage heute.
+
+### 2026-12-07 08:50 | Social-Media-Agent | Wochenplan KW50 | Status: OK
+Frage an Damian: Karussell "Was ist eine Pizza Contemporanea?" am Fr 11.12. 18:00 fest einplanen? Frist Do 10.12. 18:00. A ja ... B verwerfen. Ohne Antwort: bleibt Entwurf.
+Freigabe nötig: Karussell 457318126 (Entwurf, nur Instagram).
+Erledigt: 5 Reels fest (je Instagram und TikTok): Mi 09.12. 12:00 Ungeschnitten #30 (457318104 / 457318114, Datei 6478), Do 10.12. 12:00 #31 (457318624 / 457318656, Datei 6498 aus Upload 6448), Fr 11.12. 12:00 #32 (457318682 / 457318713, Datei 6499 aus Upload 6447), Sa 12.12. 17:15 Reel Wild West zwei "Noch elf Tage Wild West" (457318744 / 457318797, Datei 6500 aus 6482), So 13.12. 12:00 Arancini zu Santa Lucia (457318837 / 457318853, Datei 6497, Repost Ungeschnitten #9 vom 06.11. gespiegelt). Kein Code in den Captions.
+Zahlen KW49: Instagram Follower 3.868 auf 3.898 (plus 30), Kontoreichweite 86.037 (Vorwoche 75.647), Interaktionen 226 (111). TikTok plus 10 auf 3.334, 8 Videos 7.646 Aufrufe. Stärkster Post Repost Ragù Sa 14:00 mit 17.718 Reichweite; Reposts 2.311 bis 17.718, Ungeschnitten 1.324 bis 3.103; Produkt-Posts schwach (Wild-West-Reel 305, Sucuk-Foto 300). Trial Reels: A3 402 Reichweite, B4 144 (Abbruch in 3 s je rund 61 %), Anteil Nicht-Follower fehlt (nur in Damians Insights). 12:00 gegen Abend bei Ungeschnitten: Mittel 2.338 gegen 1.710, spricht nicht gegen die Regel, kein Beleg.
+Santa Lucia belegt (Sky TG24 13.12.2024, Gambero Rosso): in Palermo am 13.12. kein Brot und keine Pasta, sondern Arancine.
+Material: nach KW50 kein freier Clip und kein Repost mehr. Wünsche: Arancino aufbrechen mit Käsefaden, Teiglinge formen, Pizza aus dem Ofen mit Schere am Pass; Originale der Teig-Reels 12.09. und 26.09.; Insights der Trial Reels.
+Kann weg (nichts gelöscht): 447291308, 447291395, 447291440, 447291469.
+Bearbeitet vom Manager: ja (07.12.), Frage in der Warteschlange
