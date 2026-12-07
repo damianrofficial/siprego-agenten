@@ -1337,3 +1337,13 @@ Auftrag Damian über den Manager (01.12.): "Hast du noch Content zum posten? Fal
 - Nicht angefasst: Ungeschnitten #30 Mi 12:00 (457318104, 457318114) und alle anderen KW50-Posts.
 - Gesperrt bis 20.01.2027: Foto 6410. Hinweis: 6410 ist auch Slide 1 des Karussell-Entwurfs 457318126 (Fr 11.12. 18:00); gibt Damian das Karussell frei, steht dasselbe Foto zweimal in einer Woche im Feed.
 - Lokal: Scratchpad social-kw50/wolt/out/ (beide Bilder), social-kw50/wolt/prev.jpg (Vorschau nebeneinander).
+
+## Lauf Mo 07.12.2026 ca. 15:40, Modus AENDERUNG: Wolt-Posts auf Entwurf, Fassung mit Wolt-Logo hinterlegt
+
+- Damian zu den Bildern: "gerne mit wolt logo irgendwo". Danach: "sollen wir überhaupt posten? lenkt doch von unserer eigenen plattform ab". Auftrag des Managers: beide Wolt-Posts auf ENTWURF, Logo-Fassung darf als Entwurf hinterlegt werden.
+- 15:38 beide Posts auf draft true gesetzt (zuerst, noch mit den Bildern ohne Logo), dann 15:40 die Bilder getauscht. Stand nach getScheduledPosts: Story Mi 09.12. 12:05 Instagram 457854464 (uuid 4549044485513694202, vorher 457785377 und 457852226), Beitrag Mi 09.12. 17:00 Instagram 457854436 (uuid -5636690892524338771, vorher 457785342 und 457852204), beide draft true. Sie gehen nicht raus, bis Damian es sagt. Caption, Zeiten und Foto unverändert.
+- Logo: offizielle Datei "Wolt_logo_RGB" (PDF, Adobe Illustrator, 18.11.2020) aus dem Wolt Newsroom, Media kit "Logo", https://press.wolt.com/en-WW/assets/225299/ (Datei https://d21buns5ku92am.cloudfront.net/69274/documents/43826-1608038201-Wolt_logo_RGB-86ecff.pdf). Mit pdftocairo bei 600 dpi transparent gerendert und auf die Zeichnung beschnitten, sonst nichts geändert: blaue Scheibe (0, 194, 232) mit weißer Wortmarke und weißem Ring, keine Umfärbung, keine Verzerrung, kein Schatten. Nichts nachgezeichnet.
+- Platzierung: rechts neben der Headline auf Creme. Feed 176 px bei x 840, y 928; Story 150 px bei x 866, y 478 (unter dem Siprego-Logomark, neben der zweiten Headline-Zeile). Headline bleibt Text in Bricolage Grotesque. Beide Bilder angesehen. Skript Scratchpad social-kw50/wolt/code/wolt_logo.py.
+- Mediathek (Status 201, JSON): Feed ID 6505 https://siprego.de/wp-content/uploads/2026/12/siprego-wolt-start-logo-2026-12-09-feed.jpg, Story ID 6506 https://siprego.de/wp-content/uploads/2026/12/siprego-wolt-start-logo-2026-12-09-story.jpg. Die Fassungen ohne Logo (6503, 6504) bleiben liegen.
+- Alle anderen KW50-Posts unverändert fest (Mi 12:00 #30 457318104 und 457318114 zurückgelesen).
+- Merker: Wird der Wolt-Start später doch gepostet, stimmen "Ab heute" im Bild und "Mittwoch offen, 11 bis 22 Uhr" in der Caption nur am Mi 09.12.
