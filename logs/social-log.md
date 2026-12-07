@@ -1323,3 +1323,17 @@ Auftrag Damian über den Manager (01.12.): "Hast du noch Content zum posten? Fal
 - Abgelaufene Entwürfe, können weg (nichts gelöscht): Inferno-Story 447291308, Inferno-Foto 447291395, Teig-Entwürfe 447291440 und 447291469.
 - Rohmaterial: nach dieser Woche ist kein Clip mehr frei und kein Repost mehr möglich. Wünsche (alle hochkant, Kamera-App, 10 bis 25 s): Arancino wird aufgebrochen, Käsefaden nah; Teiglinge formen (Staglio) mit Händen und Mehl; Pizza kommt aus dem Ofen und wird am Pass mit der Schere geschnitten. Dazu die Originale der alten Reels vom 12.09. und 26.09. (Teig) für Reposts.
 - Trial Reels: Anteil Nicht-Follower und Follows fehlen, nur per Insights-Screenshot.
+
+## Lauf Mo 07.12.2026 ca. 14:55, Modus AENDERUNG: Wolt-Start am Mi 09.12. (Damian: "ab mittwoch starten wir auch auf wolt. kannst gerne posten")
+
+- Fakt (playbooks/newsletter.md, Bestellwege): ab Mi 09.12.2026 ist Siprego zusätzlich auf Wolt bestellbar. Mehr ist nicht bekannt, also keine Preise, kein Vergleich mit Wolt, kein Liefergebiet, keine Lieferzeit, keine Gebühr, kein Link, keine Startaktion, kein Code.
+- Foto: Damians IMG_9883.jpeg (ID 6410, 1440x1920, Pizza mit Salami und Kirschtomaten im offenen Karton im Gastraum, keine Personen, Sortenname nicht belegt und nicht genannt). Bisher nur im Karussell-Entwurf (Slide 1) verwendet, nie veröffentlicht. Zuschnitt auf Karton und Pizza (Zoom 1,08, Finger am linken Rand fällt weg).
+- Static im Website-Design, Karten-Layout (Skript im Scratchpad social-kw50/wolt/code/wolt.py, Schriften Bricolage Grotesque und Figtree, echtes Logomark): Label "PIZZA CONTEMPORANEA · HOME OF ARANCINI", Headline "Ab heute auch auf Wolt." (zweite Zeile rot), Unterzeile "In der Wolt-App nach Siprego suchen.", Fußzeile "siprego.de" und "Augsburg-Pfersee". Der übliche Fußzeilen-Satz "10 % günstiger als auf Lieferando" steht bewusst NICHT im Bild, damit neben dem Wort Wolt kein Preisvergleich herausgelesen wird; in der Caption steht er getrennt wie gewohnt. Kein Wolt-Logo, keine Wolt-Farben. Beide Bilder angesehen.
+  - Feed 1080x1350: ID 6503 https://siprego.de/wp-content/uploads/2026/12/siprego-wolt-start-2026-12-09-feed.jpg
+  - Story 1080x1920 (Text und Logo zwischen y 280 und 660, Foto y 700 bis 1520): ID 6504 https://siprego.de/wp-content/uploads/2026/12/siprego-wolt-start-2026-12-09-story.jpg
+  - Upload-Antworten JSON, Status 201.
+- FEST (draft false, autoPublish true, PENDING, per getScheduledPosts zurückgelesen): Story Mi 09.12.2026 12:05, Instagram 457785377 (uuid 4549044485513694202), ohne Text. Feed-Beitrag Mi 09.12.2026 17:00, Instagram 457785342 (uuid -5636690892524338771), Typ POST. Kein TikTok (Statics laufen dort nicht). Story nach 12:00 wegen Damians Regel vom 11.11. (Bestell-Posts am Mittwoch ab 12:00).
+- Caption Feed: "Ab heute auch auf Wolt." / in der Wolt-App nach Siprego suchen / eigener Shop bleibt, 10 % günstiger als bei Lieferando / Mittwoch offen, 11 bis 22 Uhr / Adresse, Telefon / 9 Hashtags mit #pizzacontemporanea.
+- Nicht angefasst: Ungeschnitten #30 Mi 12:00 (457318104, 457318114) und alle anderen KW50-Posts.
+- Gesperrt bis 20.01.2027: Foto 6410. Hinweis: 6410 ist auch Slide 1 des Karussell-Entwurfs 457318126 (Fr 11.12. 18:00); gibt Damian das Karussell frei, steht dasselbe Foto zweimal in einer Woche im Feed.
+- Lokal: Scratchpad social-kw50/wolt/out/ (beide Bilder), social-kw50/wolt/prev.jpg (Vorschau nebeneinander).

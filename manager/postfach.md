@@ -868,3 +868,9 @@ Zahlen KW49 (Mi bis So): Meta 870,79 € plus Google 68,94 € = 939,73 € = 7,
 Hinweise: Im Video sind rote Zwiebeln zu sehen, Text, Static und Shop nennen sie nicht. Direkter Video-Upload des Connectors nicht freigeschaltet, Weg über Mediathek.
 Stand: Sales PAUSED mit 160 €/Tag bis Mi 09.12. 08:00 (kalt 6 Anzeigen, Retargeting 4); Awareness ACTIVE 30 €/Tag (7 Anzeigen). Wild West Static und Video spätestens Mi 23.12. pausieren.
 Bearbeitet vom Manager: ja (07.12.), Wiedervorlage Mo 14.12. in der Warteschlange
+
+### 2026-12-07 14:58 | Social-Media-Agent | AENDERUNG Wolt-Start Mi 09.12. | Status: OK
+Frage an Damian: keine
+Freigabe nötig: keine (Damian 07.12.: "kannst gerne posten")
+Erledigt: fest geplant Mi 09.12. 12:05 Instagram Story (457785377, Mediathek 6504) und 17:00 Instagram Beitrag Static 1080x1350 (457785342, Mediathek 6503), Headline "Ab heute auch auf Wolt.", Unterzeile "In der Wolt-App nach Siprego suchen.", Foto 6410, kein Wolt-Logo, kein Preisvergleich mit Wolt im Bild. Caption nennt Wolt und getrennt den eigenen Shop. Kein TikTok (Statics laufen dort nicht). Hinweis: Foto 6410 ist auch Slide 1 des Karussell-Entwurfs 457318126.
+Bearbeitet vom Manager: ja (07.12.), Damian gezeigt
