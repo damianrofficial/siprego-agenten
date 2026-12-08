@@ -875,3 +875,15 @@ Frage an Damian: keine
 Freigabe nötig: keine (Damian 07.12.: "kannst gerne posten")
 Erledigt: fest geplant Mi 09.12. 12:05 Instagram Story (457785377, Mediathek 6504) und 17:00 Instagram Beitrag Static 1080x1350 (457785342, Mediathek 6503), Headline "Ab heute auch auf Wolt.", Unterzeile "In der Wolt-App nach Siprego suchen.", Foto 6410, kein Wolt-Logo, kein Preisvergleich mit Wolt im Bild. Caption nennt Wolt und getrennt den eigenen Shop. Kein TikTok (Statics laufen dort nicht). Hinweis: Foto 6410 ist auch Slide 1 des Karussell-Entwurfs 457318126.
 Bearbeitet vom Manager: ja (07.12.), Damian gezeigt
+
+### 2026-12-08 08:40 | Newsletter-Agent | Hauptmail KW50 | Status: TEILWEISE
+Frage an Damian: keine neue
+Freigabe nötig: keine (Autopilot)
+Erledigt: Kampagne 128 "wild west nur noch bis 23.12." (Vorschautext "Danach nehmen wir sie wieder von der Karte."), queued für Mi 09.12.2026 10:30, nur Segment 1 Aktiv, 1.055 Empfänger, ohne Code, ohne Wolt. Bild Mediathek 6373 (Wild West von oben, schon in 122 und 123 verwendet); Wunschbild (Standbild aus 6481, Tresen) wegen der WordPress-Störung nicht hochladbar. Geänderte Variable gegen Abmeldungen: Betreff sagt klar, worum es geht.
+Zahlen (Brevo, Di 08:33): 126 Aktiv 1.058 zugestellt, 9 Klicks, 13 Abmeldungen, Öffnungen 22,9 %; 124 Aktiv 1.070, 5 Klicks, 14 Abmeldungen, 1 Beschwerde, 25,7 %; 127 Schläfer 821, 1 Klick, 6 Abmeldungen; 125 Schläfer 833, 1 Klick, 7 Abmeldungen.
+Bedarf: Auswertung 128 am Sa 12.12.; Zweitmail So 13.12. nur mit ausdrücklichem Auftrag; Code und Feiertagszeiten bis Mo 14.12. 18:00.
+Bearbeitet vom Manager: ja (08.12.)
+
+### 2026-12-08 08:45 | Manager | STÖRUNG siprego.de | Status: WARNUNG
+WARNUNG: siprego.de liefert seit Di 08.12. früh (Newsletter-Agent 08:33, Manager 08:40 bestätigt) auf alle nicht zwischengespeicherten Aufrufe Status 200 mit leerem Inhalt (wp-json, wp-login.php, wp-cron.php, robots.txt, beliebige unbekannte Adressen, Seiten mit fremdem Parameter); admin-ajax.php antwortet auf GET und POST mit 403. Erreichbar: Startseite, /pizza-catering/ und /firmen-catering/ aus dem WP-Rocket-Cache (Stand Mo 07.12. 17:42, auch mit utm, fbclid, gclid), Bilddateien, Shop (orderu, nicht betroffen). Letzte Formular-Anfrage im Sheet: Mo 07.12. 22:35, also lief das Formular gestern Abend noch. Ob das Catering-Formular für Besucher gerade funktioniert, ist von hier nicht prüfbar (keine Testanfrage abgeschickt). Läuft der Cache ab, zeigen die Landingpages vermutlich eine leere Seite. Nicht betroffen: Mittwochsmail 128, geplante Posts, Meta-Anzeigen der Pizzeria (Link in den Shop). Betroffen: Uploads der Agenten (gesperrt, playbooks/social.md), möglicherweise Catering-Anfragen (Meta Catering 50 €/Tag, Google). Damian informiert 08.12. 08:50.
+Bearbeitet vom Manager: ja
