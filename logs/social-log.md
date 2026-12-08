@@ -1347,3 +1347,20 @@ Auftrag Damian über den Manager (01.12.): "Hast du noch Content zum posten? Fal
 - Mediathek (Status 201, JSON): Feed ID 6505 https://siprego.de/wp-content/uploads/2026/12/siprego-wolt-start-logo-2026-12-09-feed.jpg, Story ID 6506 https://siprego.de/wp-content/uploads/2026/12/siprego-wolt-start-logo-2026-12-09-story.jpg. Die Fassungen ohne Logo (6503, 6504) bleiben liegen.
 - Alle anderen KW50-Posts unverändert fest (Mi 12:00 #30 457318104 und 457318114 zurückgelesen).
 - Merker: Wird der Wolt-Start später doch gepostet, stimmen "Ab heute" im Bild und "Mittwoch offen, 11 bis 22 Uhr" in der Caption nur am Mi 09.12.
+
+## Lauf Di 08.12.2026 ca. 20:35, Modus AENDERUNG: ZEIT-REGEL NEU, erster Post des Tages um 09:00
+
+- Damian über den Manager, wörtlich: "social media content pizzeria: der erste post des tages geht bereits um 8:00-10:00 damit die leute genug vorlauf haben für die mittagspause zu bestellen. stelle um". Ersetzt die ZEIT-REGEL vom 03.12. (12:00) und die Mittwochs-Regel vom 11.11. (Bestell-Posts ab 12:00). Im Playbook unter "Notizen von Damian" eingetragen, alte Regeln als ersetzt markiert, nicht gelöscht.
+- Standardzeit 09:00. Metricool-Bestzeiten Instagram (Abruf 08.12. 20:35) im Fenster 08:00 bis 10:00: Stunde 9 vor Stunde 8 an allen Tagen (Mi 5.201 gegen 3.781, Do 4.737 gegen 3.269, Fr 5.039 gegen 3.573, So 1.968 gegen 1.330). Stunde 10 ist die stärkste (Mi 6.506), beginnt aber erst am Ende des Fensters und ließe weniger Vorlauf bis 11 Uhr.
+- Umgestellt (updateScheduledPost mit vollem Inhalt, per getScheduledPosts um 20:36 zurückgelesen, alle draft false, PENDING, Medium und Cover unverändert):
+
+| Tag | Zeit alt | Zeit neu | Post | Instagram neu (alt) | TikTok neu (alt) |
+| --- | --- | --- | --- | --- | --- |
+| Mi 09.12. | 12:00 | 09:00 | Ungeschnitten #30 | 459824952 (457318104) | 459824970 (457318114) |
+| Do 10.12. | 12:00 | 09:00 | Ungeschnitten #31 | 459824997 (457318624) | 459825012 (457318656) |
+| Fr 11.12. | 12:00 | 09:00 | Ungeschnitten #32 | 459825031 (457318682) | 459825047 (457318713) |
+| So 13.12. | 12:00 | 09:00 | Arancini Santa Lucia | 459825063 (457318837) | 459825080 (457318853) |
+
+- Captions, nur die Öffnungszeile: #30 Instagram unverändert ("Mittwoch offen, 11 bis 22 Uhr."), #30 TikTok "Heute 11 bis 22 Uhr offen." (vorher "Heute bis 22 Uhr offen."). #31 Instagram "Heute von 11 bis 22 Uhr offen." (vorher "Heute bis 22:00 offen."), TikTok "Heute 11 bis 22 Uhr offen." #32 Instagram "Heute von 11 bis 23 Uhr offen.", TikTok "Heute 11 bis 23 Uhr offen." Santa Lucia Instagram "Heute von 11 bis 22 Uhr offen.", TikTok "Heute 11 bis 22 Uhr offen."
+- Kein Zusatz "ab 11 Uhr bestellbar": Ab wann der Shop Vorbestellungen annimmt, steht in keinem Playbook (Damian am 11.11.: vormittags viele Vorbestellungen, also offenbar schon vor 11 Uhr). Deshalb nur die Öffnungszeit, der Bestellhinweis "Link in der Bio" steht wie bisher. Kein Mittagsmenü, kein Code, kein Wolt.
+- Nicht angefasst: Sa 12.12. 17:15 Wild West (457318744, 457318797, fest), Entwürfe Karussell 457318126 (Fr 18:00), Wolt-Story 457854464 (Mi 12:05) und Wolt-Beitrag 457854436 (Mi 17:00).
