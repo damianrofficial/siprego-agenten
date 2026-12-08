@@ -921,3 +921,9 @@ Bearbeitet vom Manager: ja
 ### 2026-12-08 12:05 | Manager | siprego.de wieder erreichbar | Status: OK
 Geprüft 12:05: Startseite, /pizza-catering/ und /firmen-catering/ neu erzeugt (Cache-Stand Di 11:50), Seite mit fremdem Parameter liefert Inhalt, wp-json liefert JSON, wp-login.php normal, Mediathek mit Anmeldung social-agent lesbar (context=edit), leerer Formular-Aufruf an admin-ajax antwortet mit 422 "No corresponding form found" (Fluent Forms lebt). /datenschutz/ leitet auf /datenschutzerklaerung/ um. /wp-json/wp/v2/users/ wird vom Server mit 403 abgewiesen (Härtung). Ausfall des Formulars: spätestens ab Di 08:33, längstens seit Di 02:39, bis etwa 11:50. Sperre in playbooks/social.md aufgehoben. Bild der Mail 128 bleibt 6373: Das Tresen-Standbild zeigt deutlich rote Zwiebeln, die weder im Mailtext noch im Shop stehen; kein Tausch (Entscheidung Manager).
 Bearbeitet vom Manager: ja
+
+### 2026-12-08 20:40 | Social-Media-Agent | AENDERUNG Zeit-Regel 08.12. | Status: OK
+Frage an Damian: keine
+Erledigt: alle fünf Reels der KW50 auf den Vormittag gezogen, fest, zurückgelesen 20:37. Mi 09.12. 09:00 Ungeschnitten #30 (459824952 / 459824970), Do 10.12. 09:00 #31 (459824997 / 459825012), Fr 11.12. 09:00 #32 (459825031 / 459825047), Sa 12.12. 10:00 Wild West (459826071 / 459826089, "Heute von 14 bis 23 Uhr offen."), So 13.12. 09:00 Santa Lucia (459825063 / 459825080). Öffnungszeilen auf "Heute von 11 bis 22 Uhr offen." (Fr bis 23) geändert. Standardzeit 09:00: laut Metricool liegt Stunde 9 an jedem Tag vor Stunde 8 (Mi 5.201 gegen 3.781). Zusatz "ab 11 Uhr bestellbar" weggelassen, weil nicht belegt ist, ab wann der Shop Vorbestellungen annimmt. Entwürfe unverändert (Karussell 457318126, Wolt 457854436 und 457854464).
+Playbook: ZEIT-REGEL NEU (Damian 08.12.), alte Regeln vom 03.12. und 11.11. als ersetzt markiert, Sa 12.12. ab 14:00.
+Bearbeitet vom Manager: ja (08.12.)
