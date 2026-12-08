@@ -927,3 +927,11 @@ Frage an Damian: keine
 Erledigt: alle fünf Reels der KW50 auf den Vormittag gezogen, fest, zurückgelesen 20:37. Mi 09.12. 09:00 Ungeschnitten #30 (459824952 / 459824970), Do 10.12. 09:00 #31 (459824997 / 459825012), Fr 11.12. 09:00 #32 (459825031 / 459825047), Sa 12.12. 10:00 Wild West (459826071 / 459826089, "Heute von 14 bis 23 Uhr offen."), So 13.12. 09:00 Santa Lucia (459825063 / 459825080). Öffnungszeilen auf "Heute von 11 bis 22 Uhr offen." (Fr bis 23) geändert. Standardzeit 09:00: laut Metricool liegt Stunde 9 an jedem Tag vor Stunde 8 (Mi 5.201 gegen 3.781). Zusatz "ab 11 Uhr bestellbar" weggelassen, weil nicht belegt ist, ab wann der Shop Vorbestellungen annimmt. Entwürfe unverändert (Karussell 457318126, Wolt 457854436 und 457854464).
 Playbook: ZEIT-REGEL NEU (Damian 08.12.), alte Regeln vom 03.12. und 11.11. als ersetzt markiert, Sa 12.12. ab 14:00.
 Bearbeitet vom Manager: ja (08.12.)
+
+### 2026-12-08 20:45 | Web-Agent | PRUEFUNG erster Lauf nach dem Umbau | Status: OK
+Frage an Damian: keine
+Freigabe nötig: keine
+Erledigt: Prüfskript 13 von 13 OK; Sichtprüfung Startseite, /pizza-catering/, /firmen-catering/ je Desktop und Handy; Konfigurator auf beiden Catering-Seiten bis Schritt 3 bedient, nichts abgeschickt. playbooks/web.md um "Aufbau, von außen gesehen" ergänzt.
+Befunde: alle eigenen Dateien laden, kein 404, nichts Verdächtiges (keine versteckten Links, iframes, Weiterleitungen). Nur auf dem Handy: 403 auf den Messaufruf von WP Rocket (rocket_check_beacon) mit Konsolenfehler, für Besucher unsichtbar, Formular-Endpunkt selbst antwortet. Schönheitsfehler: Überschrift der Pizza-Catering-Seite trennt im Wort ("Cate-ring" Desktop, "Ca-tering" Handy). Neu: Messpixel für ChatGPT Ads (an Einwilligung Marketing gebunden, in der Datenschutzerklärung beschrieben), in playbooks/ads.md steht dazu noch nichts.
+Fehlt: Cookie-Einwilligung aus der Cloud nicht prüfbar (Container außerhalb der EU, kein Banner); Schritte 4 und 5 des Konfigurators und echter Versand ungeprüft (Testanfrage nur Damian); Ursache des 403 gehört in die Übergabe der lokalen Sitzung.
+Bearbeitet vom Manager: ja (08.12.), Wunschliste in playbooks/web.md

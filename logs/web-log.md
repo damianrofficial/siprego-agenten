@@ -7,3 +7,11 @@ Ein Abschnitt je Lauf des Web-Agenten. Nur Unkritisches (dieses Repo ist öffent
 - Erster Lauf des Prüfskripts: 13 von 13 Prüfungen OK (Seiten mit und ohne Cache, Schnittstelle, Formular-Endpunkt, Login-Seite, Skripte, Shop).
 - Privates Repo damianrofficial/siprego-website der Sitzung hinzugefügt, es ist noch leer.
 - Übergabe der lokalen Sitzung angefragt (manager/uebergabe-website.md). Auslieferung aus der Cloud noch nicht eingerichtet.
+
+### 2026-12-08 20:45 | PRUEFUNG | Erster Lauf nach dem Umbau
+- Prüfskript 20:33: 13 von 13 OK.
+- Sichtprüfung Startseite, /pizza-catering/, /firmen-catering/ je Desktop 1440 und Handy: alle Status 200, keine Weiterleitung, alle eigenen CSS-, JS-, Schrift- und Bilddateien geladen (30, 8 und 13 Bilder ohne Ausfall), kein 404 auf eigene Adressen.
+- Konfigurator auf beiden Catering-Seiten und beiden Geräten bedient bis Schritt 3 (Anlass, 80 Gäste, Termin und Ort), Kalkulation zählt mit. Nichts abgeschickt.
+- Auffällig, unkritisch: auf dem Handy lehnt der Server einen Messaufruf des Cache-Plugins ab (ein Konsolenfehler, für Besucher unsichtbar). Überschrift der Pizza-Catering-Seite trennt "Cate-ring" (Desktop) bzw. "Ca-tering" (Handy).
+- Neu gesehen: Messpixel für ChatGPT Ads, in der Datenschutzerklärung beschrieben. Cookie-Banner aus der Cloud nicht prüfbar (Container außerhalb der EU).
+- Privates Repo weiter leer, nichts gebaut. Aufbau in playbooks/web.md ergänzt.

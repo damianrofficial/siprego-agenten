@@ -25,6 +25,17 @@ Weitere Seiten laut lokaler Sitzung (08.12.2026): Jobs, Firmenbestellung, Teigre
 
 Technik, soweit von außen sichtbar: WordPress, Cache-Plugin WP Rocket, Yoast SEO, Formulare über Fluent Forms (Anfragen gehen ins Google Sheet "Siprego Catering Anfragen" und über Zapier als Offline-Conversion an Meta, siehe playbooks/ads.md).
 
+## Aufbau, von außen gesehen (Web-Agent, 08.12.2026)
+
+- Catering-Konfigurator: eigene React-Anwendung (React 18), kein eingebettetes Fremdformular. Einhängepunkt `#siprego-wizard-root` im Abschnitt `#anfragen`, Dateien im Mediathek-Ordner `uploads/siprego/`: `siprego-wizard-v7.min.js` (Stand 08.12.: `?v=19`, intern v7.0.0), `siprego-konfigurator-v7.min.css`, dazu `siprego-landing.min.css` (`?v=13`) für die Landingpage. Nach einer Änderung muss die Versionsnummer in der Adresse hochgezählt werden, sonst liefert der Cache die alte Datei.
+- 5 Schritte: Anlass, Gäste, Termin und Ort, Paket, dann der Abschluss (Schritte 4 und 5 am 08.12. nicht geöffnet). Die Anfrage ist der letzte Schritt des Konfigurators, ein separates Formular steht nicht auf der Seite. Versand an Fluent Forms, danach Weiterleitung auf `/danke-catering/` bzw. `/danke-firmencatering/`.
+- Beide Catering-Seiten nutzen denselben Konfigurator. Pizza-Catering: Ansprache "ihr", Preise inkl. MwSt., Anfahrt ab 25 km. Firmen-Catering: Ansprache "Sie", Preise netto zzgl. 7 % MwSt., Anfahrt ab 60 km (Wortlaut der Seite).
+- Kopf und Fuß aller Seiten: eigene Datei `uploads/siprego/kopf-fuss/kopf-fuss-<Zeitstempel>.js` plus CSS (Stand 08.12.2026 11:49). Darunter liegt weiter das gekaufte Theme, die sichtbaren Inhalte kommen aus den eigenen Dateien.
+- Schriften: Catering-Seiten Fraunces und Karla (Fraunces von Google Fonts, Karla lokal), Kopf und Fuß Figtree, Startseite Bricolage Grotesque und Figtree. Passt zur CI in playbooks/social-catering.md.
+- Bilder werden erst beim Scrollen nachgeladen (Lazy Load von WP Rocket). Bildschirmfotos der ganzen Seite deshalb erst nach echtem Scrollen mit dem Mausrad aufnehmen, sonst bleiben Flächen leer. Elemente mit Höhe in Bildschirmhöhe (Hero der Startseite) wirken im Ganzseitenfoto gestreckt, das ist kein Fehler der Seite.
+- Messung: Google Tag Manager lädt CookieScript (Einwilligung), Google Analytics, Google Ads, Meta Pixel und TikTok Pixel. Neu am 08.12.2026: Messpixel für ChatGPT Ads (im Seitenkopf als `sip-oai-pixel`, misst nur mit Einwilligung "Marketing", steht in der Datenschutzerklärung Stand Dezember 2026). Bekannte fremde Quellen damit: googletagmanager.com, cookie-script.com, Google (Analytics, Ads), facebook.net, tiktok.com, openai.com, orderu.shop, calendly.com (nur als Link).
+- Die Cookie-Einwilligung lässt sich aus der Cloud NICHT prüfen: Der Container steht außerhalb der EU, CookieScript zeigt dort kein Banner und gibt alles frei. Ob das Banner erscheint und vor der Zustimmung nichts misst, kann nur jemand mit deutschem Anschluss sehen (Damian, privates Fenster).
+
 ## Prüfung von außen
 
 - `bash scripts/web_check.sh`: Seiten mit und ohne Cache, Schnittstelle, Formular-Endpunkt (leerer Aufruf, legt nichts an), Login-Seite, fremde Skripte, Shop. Ändert nichts. Erster Lauf 08.12.2026 20:30: alles OK.
@@ -57,6 +68,11 @@ Technik, soweit von außen sichtbar: WordPress, Cache-Plugin WP Rocket, Yoast SE
 - 08.12.2026: Web-Agent einrichten, lokale Sitzung in die Cloud umziehen, damit er die Seite von überall ändern kann.
 
 ## Offene Wünsche und Punkte
+
+- Überschrift /pizza-catering/ trennt mitten im Wort ("Italienisches Cate-ring" am Desktop, "Ca-tering" am Handy), gesehen 08.12.2026. Erste Änderung für den Web-Agenten, sobald Code und Auslieferung stehen (Silbentrennung für die Überschrift abschalten).
+- Nur am Handy: Messaufruf von WP Rocket wird mit 403 abgewiesen (Konsolenfehler, für Besucher unsichtbar). Für die lokale Sitzung: Regel anpassen oder Messung abschalten.
+- Cookie-Einwilligung: Damian prüft einmal im privaten Fenster, ob das Banner kommt (aus der Cloud nicht prüfbar).
+- Testanfrage über den Konfigurator nach dem Umbau: nur Damian.
 
 - Übergabe der lokalen Sitzung (Code ins private Repo, Doku, Vorschlag zur Auslieferung): angefragt 08.12.2026, Damian muss den Text in der lokalen Sitzung absenden.
 - Auslieferung einrichten (Entscheidung und Freigabe von Damian an seinem PC).
