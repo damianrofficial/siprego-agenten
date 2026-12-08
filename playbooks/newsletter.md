@@ -36,12 +36,12 @@ Ausgangslage (Brevo, Öffnungen ohne Apple MPP): 109 Halloween-Code 24,8 %, 110 
 - Mittwoch: 11:00 bis 22:00 (neu ab 14.10.2026; Grund laut Damian am 13.10.: Wiedereröffnung am Mittwoch wegen hoher Nachfrage)
 - Donnerstag: 11:00 bis 22:00
 - Freitag: 11:00 bis 23:00
-- Samstag: 17:00 bis 23:00 (regulär, von Damian am 31.10.2026 bestätigt)
+- Samstag: 14:00 bis 23:00 (NEU ab Sa 12.12.2026, Damian, 08.12.2026: "Samstag immer 14"; bis 05.12.2026 regulär 17:00 bis 23:00, an einzelnen Samstagen schon ab 14 Uhr)
 - Sonntag: 11:00 bis 22:00
 
 Sonderzeiten und Sperrtermine (Urlaub, Feiertage):
 - Sa 31.10.2026 (Halloween): Sonderöffnung 14:00 bis 23:00, nur an diesem Samstag (Damian, 31.10.2026). Gilt nicht für andere Samstage.
-- Sa 12.12.2026: geöffnet 14:00 bis 23:00 (Damian, 08.12.2026: "samstag haben wir bereits um 14:00 uhr geöffnet."). Auch Sa 28.11. und Sa 05.12. war ab 14 Uhr offen (jeweils am Tag selbst gesagt). Ob Samstag ab jetzt IMMER ab 14:00 gilt, ist offen (Manager klärt); bis dahin bleibt die reguläre Zeile oben bei 17:00, und für jeden Samstag gilt: Zeit vorher beim Manager prüfen.
+- Sa 12.12.2026: geöffnet 14:00 bis 23:00 (Damian, 08.12.2026: "samstag haben wir bereits um 14:00 uhr geöffnet."). Auch Sa 28.11. und Sa 05.12. war ab 14 Uhr offen (jeweils am Tag selbst gesagt). Seit 08.12.2026 bestätigt: Samstag gilt ab jetzt IMMER 14:00 bis 23:00 (Damian, 08.12.2026: "Samstag immer 14").
 - So 01.11.2026 (Allerheiligen): normale Sonntagszeiten 11:00 bis 22:00 (über den Code HALLOWEEN bis So 22:00 bestätigt).
 - Feiertage 24.12. bis 01.01.: noch offen, Damian legt sie bis 01.12.2026 fest. Bis dahin keine Aussage dazu in Mails.
 

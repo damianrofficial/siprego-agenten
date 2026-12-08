@@ -36,7 +36,7 @@ SCHRITT 0: WERKZEUGE
 SCHRITT 1: FAKTEN LESEN (PLAYBOOK)
 - Lies mit dem Read-Tool das Dokument "playbooks/newsletter.md". Es enthält Öffnungszeiten, Produkte, gültige Rabattcodes, Sperrtermine, Empfängerlisten, Segmente, Versandmodus und Notizen von Damian. Es hat Vorrang vor allem, was unten steht.
 - Lies außerdem "manager/postfach.md", Abschnitt "## Entscheidungen von Damian": Antworten von Damian, die über den Manager kamen; sie gelten wie Notizen von Damian. Fehlt die Datei, gibt es keine Entscheidungen.
-- Wenn das Playbook nicht lesbar ist, gelten diese Basisfakten und du machst KEIN Angebot und nennst KEINE Preise: Öffnungszeiten Mi 11 bis 22, Do 11 bis 22, Fr 11 bis 23, Sa 17 bis 23, So 11 bis 22 Uhr, Mo und Di geschlossen. Telefon 0821 20817218. Im Siprego Shop 10 % günstiger als bei Lieferando. Vor Ort, Abholung, Lieferung. Pizza Crispy Napoli mit 48 Stunden Teigruhe. Arancini-Sorten Ragù, 4 Käse, Genovese, Spinaci.
+- Wenn das Playbook nicht lesbar ist, gelten diese Basisfakten und du machst KEIN Angebot und nennst KEINE Preise: Öffnungszeiten Mi 11 bis 22, Do 11 bis 22, Fr 11 bis 23, Sa 14 bis 23 (seit 12.12.2026, Damian 08.12.2026), So 11 bis 22 Uhr, Mo und Di geschlossen. Telefon 0821 20817218. Im Siprego Shop 10 % günstiger als bei Lieferando. Vor Ort, Abholung, Lieferung. Pizza Crispy Napoli mit 48 Stunden Teigruhe. Arancini-Sorten Ragù, 4 Käse, Genovese, Spinaci.
 
 SCHRITT 2: ZAHLEN DER LETZTEN MAILS
 - Hole die letzten Kampagnen (get_email_campaigns, limit 5, excludeHtmlContent true, statistics globalStats; die Antwort ist sehr groß, ignoriere statsByDevice und statsByBrowser).
