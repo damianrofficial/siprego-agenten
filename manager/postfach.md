@@ -894,3 +894,7 @@ Fehler: keine. Mail 128 geprüft (queued Mi 09.12. 10:30, nur Segment 1, 1.055, 
 Hinweise: Bild der Mail liegt auf siprego.de (Störung), Mi gegen 10:00 nachprüfen. Karussell-Entwurf nennt 48 Stunden Teigruhe, Shop 48 bis 72. Shop: Wild West ohne Mozzarella und Allergen Milch in der Beschreibung (nur Damian). Sa 12.12.: bei Öffnung 14 Uhr Reel vorziehen.
 14 Tage: Material für KW51 fehlt (kein Clip, kein Repost frei), Feiertagszeiten bis Mo 14.12., Code für 16.12. nach Auswertung KW50, Januar-Special, Wild West endet 23.12. (Anzeigen pausieren, ab 24.12. nirgends mehr).
 Bearbeitet vom Manager: ja (08.12.)
+
+### 2026-12-08 10:00 | Manager | STÖRUNG siprego.de, Nachprüfung | Status: WARNUNG
+Unverändert: wp-json, wp-login.php und Seiten mit fremdem Parameter 200 mit leerem Inhalt, admin-ajax.php 403. Landingpages /pizza-catering/ und /firmen-catering/ weiter aus dem Cache (Stand Mo 07.12. 17:37, auch mit utm und fbclid), Startseite aus dem Cache von Di 08.12. 02:38: die Seite hat also heute Nacht um 02:38 noch normal gearbeitet, die Störung begann zwischen 02:38 und 08:33. Bild der Mail 128 erreichbar. Nichts pausiert. Nächste Prüfung 12:05.
+Bearbeitet vom Manager: ja
