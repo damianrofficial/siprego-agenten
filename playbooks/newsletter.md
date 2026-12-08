@@ -41,6 +41,7 @@ Ausgangslage (Brevo, Öffnungen ohne Apple MPP): 109 Halloween-Code 24,8 %, 110 
 
 Sonderzeiten und Sperrtermine (Urlaub, Feiertage):
 - Sa 31.10.2026 (Halloween): Sonderöffnung 14:00 bis 23:00, nur an diesem Samstag (Damian, 31.10.2026). Gilt nicht für andere Samstage.
+- Sa 12.12.2026: geöffnet 14:00 bis 23:00 (Damian, 08.12.2026: "samstag haben wir bereits um 14:00 uhr geöffnet."). Auch Sa 28.11. und Sa 05.12. war ab 14 Uhr offen (jeweils am Tag selbst gesagt). Ob Samstag ab jetzt IMMER ab 14:00 gilt, ist offen (Manager klärt); bis dahin bleibt die reguläre Zeile oben bei 17:00, und für jeden Samstag gilt: Zeit vorher beim Manager prüfen.
 - So 01.11.2026 (Allerheiligen): normale Sonntagszeiten 11:00 bis 22:00 (über den Code HALLOWEEN bis So 22:00 bestätigt).
 - Feiertage 24.12. bis 01.01.: noch offen, Damian legt sie bis 01.12.2026 fest. Bis dahin keine Aussage dazu in Mails.
 
