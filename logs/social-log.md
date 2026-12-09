@@ -1416,3 +1416,37 @@ Auftrag Damian über den Manager (01.12.): "Hast du noch Content zum posten? Fal
 - Übrige Posts am Mi 09.12. beim Zurücklesen: Ungeschnitten #30 um 09:00 (Instagram 459824952, TikTok 459824970, fest). Wolt-Story 457854464 (12:05) und Wolt-Beitrag 457854436 (17:00) sind beide weiter draft true und gehen nicht raus.
 - Bewerben des Beitrags: Sache des Ads-Agenten nach 12:00, hier nichts angelegt.
 - Hintergrundfotos (pizza-bufala-verde.jpg, pizza-diavolo.jpg, Teig 6189, arancini-ragu.jpg, pizza-steinofen.jpg, pizza-mortabella.jpg) für Social gesperrt bis 20.01.2027.
+
+## Lauf Mi 09.12.2026 ca. 12:10, Modus AENDERUNG: zwei neue Clips von Damian, Woche nach der STÄRKE-REGEL umgeplant
+
+- Damian: "Neue Videos hochgeladen". Dazu neue Dauerregel (STÄRKE-REGEL, wörtlich im Playbook unter "Notizen von Damian"): die stärksten Posts Mittwoch, Donnerstag, Freitag, tauschen erlaubt.
+- Neue Rohclips (Autor Damian, beide 3840x2160 mit rotation -90, also hochkant; Kontaktbögen über die volle Länge angesehen):
+  - ID 6571 IMG_0519.mov, 30,8 s, Originalton mean -33,3 dB: Pizzaiolo mit roter Schürze wirft den Teig in die Luft (ab Sekunde 1), zieht ihn auf dem Marmor aus, Blick in den Ofen, am Ende verteilt er die Soße. Nur Team, keine Gäste. Schrift: nichts Auffälliges lesbar.
+  - ID 6570 IMG_0518.mov, 55,4 s, Originalton mean -33,5 dB: Derselbe Pizzaiolo (Shirt "Pizza Lovers Club Augsburg", seitenrichtig) belegt eine Reihe Pizzen, holt sie auf die Schaufel, schiebt sie in den Ofen, kurzer Schwenk zum Fenster (verschneite Straße, keine Personen erkennbar), dann die nächsten Böden. Nur Team, keine Gäste. Einstieg von hinten, die Handlung läuft sofort.
+- Posting-Versionen (ganzer Clip, kein Schnitt, kein Zoom, 1080x1920, H.264, 30 fps, crf 20, keine Schrift, keine Musik, Ton plus 11 dB mit Limiter; Upload Status 201, JSON):
+  - ID 6572 https://siprego.de/wp-content/uploads/2026/12/siprego-ungeschnitten-33-teig-fliegt-2026-12-11-reel.mp4 (30,8 s, 36 MB, mean -24,0 dB)
+  - ID 6573 https://siprego.de/wp-content/uploads/2026/12/siprego-ungeschnitten-34-belegen-ofen-2026-12-16-reel.mp4 (55,4 s, 69 MB, mean -22,5 dB)
+  - Die Dateinamen stammen vom ersten Plan (vor der STÄRKE-REGEL) und tragen andere Nummern als die Captions.
+- Einstufung (Maßstab KW49 und Bild):
+
+| Tag | Zeit | Post | Stufe | Warum |
+| --- | --- | --- | --- | --- |
+| Mi 09.12. | 09:00 | Ungeschnitten #30 Ofen, Belegen (gelaufen) | mittel | Einschieben und Schwenk, kein Hook am Produkt |
+| Mi 09.12. | 12:00 | Karussell 1-Sterne-Bewertungen (gelaufen) | offen | neues Format, Feed-Posts bisher 230 bis 300, Idee trägt |
+| Mi 09.12. | 17:30 | Ungeschnitten #31 Teig fliegt (6571) | stark | Teig in der Luft in Sekunde 1, Teig ist die Hauptsäule |
+| Do 10.12. | 09:00 | Ungeschnitten #32 Ofen und Schere (6448) | stark | Pizza kommt in Sekunde 1 auf die Kamera zu, Schere, Stück wird gehoben |
+| Fr 11.12. | 09:00 | Ungeschnitten #33 Belegen und Ofen (6570) | mittel | viel Bewegung und Team; lange Belege-Clips #20 und #26 lagen bei 1.930 und 2.096; 55 s, Einstieg von hinten |
+| Sa 12.12. | 10:00 | Wild West, noch elf Tage (6482) | schwach | Produkt-Reel, das erste Wild-West-Reel hatte 305 |
+| So 13.12. | 09:00 | Arancini Santa Lucia (Repost) | stark | Arancini-Reposts 2.311 bis 17.718, an den 13.12. gebunden |
+| Mi 16.12. | 09:00 | Ungeschnitten #34 Pizza aufs Brett (6447) | mittel | Pizza landet erst nach 4 s im Bild, davor zwei Personen am Ofen |
+
+- Getauscht und angelegt (alles draft false, autoPublish true, PENDING, per getScheduledPosts um 12:08 zurückgelesen):
+  - NEU Mi 09.12. 17:30 Ungeschnitten #31 (6572): Instagram 460654901 (uuid -3325156060874257589), TikTok 460654950 (uuid -5725399452661363240), Cover 3000 ms, "Heute noch bis 22:00 offen."
+  - Do 10.12. 09:00 Ofen und Schere von #31 auf #32 umbenannt, sonst unverändert: Instagram 460653881 (vorher 459824997), TikTok 460653898 (vorher 459825012).
+  - Fr 11.12. 09:00 Medium getauscht auf 6573, jetzt Ungeschnitten #33: Instagram 460655024 (vorher 459825031), TikTok 460655088 (vorher 459825047), Cover 16000 ms, "Heute von 11 bis 23 Uhr offen."
+  - NEU Mi 16.12. 09:00 Ungeschnitten #34 mit der Datei 6499 (bisher #32 für Fr 11.12.): Instagram 460654159 (uuid -4374944018628980863), TikTok 460654194 (uuid -3810675533965275204), Cover 5500 ms, "Mittwoch offen, 11 bis 22 Uhr."
+- 55 Sekunden: als Ungeschnitten lang, aber #20 (46,8 s) und #26 (50,3 s) liefen am oberen Rand der Reihe. Ganzer Clip nach Damians Regel, kein Schnitt.
+- Heute damit drei Posts: 09:00 #30, 12:00 Karussell, 17:30 #31. Wolt-Entwürfe und Karussell Contemporanea (457318126) unverändert Entwurf.
+- Shop 09.12. 12:06: Wild West aktiv (ab 15,90 €), Arancini aktiv.
+- Gesperrt: 6571 und 6572 bis 20.01.2027, 6570 und 6573 bis 22.01.2027, 6447 und 6499 bis 27.01.2027. Nächste freie Ungeschnitten-Nummer: #35.
+- Materialwunsch für KW51 (Upload bis Di 15.12. 18:00, hochkant, Kamera-App, 10 bis 25 s, Handlung ab Sekunde 1), nach Wirkung: 1. Arancino wird aufgebrochen, Käsefaden nah. 2. Teig fliegt oder Teiglinge formen, wie 6571, aus anderem Winkel. 3. Pizza kommt aus dem Ofen direkt auf die Kamera zu, dann Schere und Stück heben. 4. Käsefaden an einem Pizzastück. Für Reposts fehlen die Originaldateien der Teig-Reels vom 12.09. und 26.09., von Ungeschnitten #1 (09.10.) und #3 (14.10.) und des Arancini-Reels vom 22.09.

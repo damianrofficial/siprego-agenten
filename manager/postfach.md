@@ -984,3 +984,10 @@ Bearbeitet vom Manager: ja (09.12.)
 ### 2026-12-09 10:05 | Manager | Prüfung vor dem Mailversand | Status: OK
 Shop: Wild West active, Piccola 15,90 €, Grande 17,90 €, Familia 28,90 €. Mailbild 200 image/jpeg. web_check OK. Brevo: 128 (Segment 1, 1.055) und 129 (Segment 2, 819) queued für 10:30. Keine Nachricht an Damian nötig.
 Bearbeitet vom Manager: ja
+
+### 2026-12-09 12:15 | Social-Media-Agent | AENDERUNG zwei neue Clips, KW50 nach der STÄRKE-REGEL umgeplant | Status: OK
+Frage an Damian: keine
+Clips: 6571 IMG_0519.mov (30,8 s, Pizzaiolo wirft den Teig ab Sekunde 1 in die Luft), 6570 IMG_0518.mov (55,4 s, Pizzen belegen, auf die Schaufel, in den Ofen). Beide hochkant, nur Team.
+Plan, alles fest, zurückgelesen 12:08: Mi 09.12. 17:30 Ungeschnitten #31 Teig fliegt (stark; Instagram 460654901, TikTok 460654950, Datei 6572); Do 10.12. 09:00 #32 Ofen und Schere (stark; 460653881 / 460653898); Fr 11.12. 09:00 #33 Belegen und Ofen (mittel; 460655024 / 460655088, Datei 6573); Sa 12.12. 10:00 Wild West (schwach; 459826071 / 459826089); So 13.12. 09:00 Santa Lucia (stark; 459825063 / 459825080); Mi 16.12. 09:00 #34 Pizza aufs Brett (mittel; 460654159 / 460654194, Datei 6499). Heute gelaufen: 09:00 #30 (mittel), 12:00 Karussell Bewertungen.
+Materialwunsch KW51, Upload bis Di 15.12. 18:00: Arancino aufbrechen mit Käsefaden nah; Teig fliegt oder Teiglinge aus anderem Winkel; Pizza aus dem Ofen auf die Kamera zu mit Schere; Käsefaden am Pizzastück. Für Reposts fehlen Originale: Teig-Reels 12.09. und 26.09., Ungeschnitten #1 und #3, Arancini-Reel 22.09.
+Bearbeitet vom Manager: ja (09.12.)
