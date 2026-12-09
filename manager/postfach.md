@@ -991,3 +991,8 @@ Clips: 6571 IMG_0519.mov (30,8 s, Pizzaiolo wirft den Teig ab Sekunde 1 in die L
 Plan, alles fest, zurückgelesen 12:08: Mi 09.12. 17:30 Ungeschnitten #31 Teig fliegt (stark; Instagram 460654901, TikTok 460654950, Datei 6572); Do 10.12. 09:00 #32 Ofen und Schere (stark; 460653881 / 460653898); Fr 11.12. 09:00 #33 Belegen und Ofen (mittel; 460655024 / 460655088, Datei 6573); Sa 12.12. 10:00 Wild West (schwach; 459826071 / 459826089); So 13.12. 09:00 Santa Lucia (stark; 459825063 / 459825080); Mi 16.12. 09:00 #34 Pizza aufs Brett (mittel; 460654159 / 460654194, Datei 6499). Heute gelaufen: 09:00 #30 (mittel), 12:00 Karussell Bewertungen.
 Materialwunsch KW51, Upload bis Di 15.12. 18:00: Arancino aufbrechen mit Käsefaden nah; Teig fliegt oder Teiglinge aus anderem Winkel; Pizza aus dem Ofen auf die Kamera zu mit Schere; Käsefaden am Pizzastück. Für Reposts fehlen Originale: Teig-Reels 12.09. und 26.09., Ungeschnitten #1 und #3, Arancini-Reel 22.09.
 Bearbeitet vom Manager: ja (09.12.)
+
+### 2026-12-09 12:15 | Manager | Karussell live, Mails verschickt | Status: OK
+Karussell "Unsere 1-Sterne-Bewertungen" seit 12:05 live (Instagram-Medium 18111290432213200, https://www.instagram.com/p/DgubfRrEbuC/). Ads-Agent mit UMSETZEN beauftragt: Anzeige "Bewertungen Karussell 2026-12-09" in Sales "Lokal 10km - Kauf", ohne Budgetänderung.
+Mails 128 und 129 verschickt um 10:32. Stand 12:14: 128 Aktiv 1.054 gesendet, 1.046 zugestellt, 107 messbare Öffnungen, 1 Klick, 5 Abmeldungen, 0 Beschwerden; 129 Schläfer 819 gesendet, 805 zugestellt, 5 Öffnungen, 1 Klick, 3 Abmeldungen.
+Bearbeitet vom Manager: ja
