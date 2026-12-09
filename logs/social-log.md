@@ -1388,3 +1388,22 @@ Auftrag Damian über den Manager (01.12.): "Hast du noch Content zum posten? Fal
 - Angesehen: Kontaktbogen v3, dazu Slides 2 und 3 in Handygröße und die Sternreihen von vier Slides im Ausschnitt. Lesbar, nichts abgeschnitten, Blase als Gedankenblase erkennbar.
 - Lokal: Scratchpad rev/out3/ (Slides und kontaktbogen-1-stern-karussell-muster-v3.jpg), Skript rev/code/karu_v3.py.
 - Weiter kein Metricool-Entwurf, die Zitate fehlen.
+
+## Lauf Mi 09.12.2026 ca. 08:16, Modus AENDERUNG: Karussell "Unsere 1-Sterne-Bewertungen" mit echten Zitaten, Entwurf für Do 17.12.
+
+- Grundlage: Damians Screenshots von acht Google-Bewertungen der Pizzeria (09.12.2026 08:11, alle fünf Sterne), Abschrift A bis H vom Manager. Namen der Bewertenden liegen dem Agenten nicht vor. Quelle je Zitat: Google-Bewertung, 5 Sterne, Screenshot Damian 09.12.2026, Buchstabe.
+- Damian zusätzlich: "Rote sieht man schlecht auf dem Hintergrund" und "Das mit der blinden Mama, Oma erster slide".
+- Slides (1080x1350):
+  - 1 Hook (pizza-bufala-verde.jpg): "1 STERN BEI GOOGLE?" / "Unsere 1-Sterne-Bewertungen." / "Lies selbst. Weiterwischen."
+  - 2 (pizza-diavolo.jpg), Überschrift "Sogar Mama feiert mit.", aus A (vor 1 Woche): „... Und, DAS war mit Abstand die beste Pizza, die ich je gegessen habe. Selbst meine blinde Mama hat sie im Pflegeheim gefeiert. ...“
+  - 3 (Teig ID 6189), "Tiramisu war zu schnell weg.", B ganz (vor 8 Wochen): „Beste Pizza Augsburgs! Super leckeres Essen, toller Service und phänomenales Tiramisu!!!“ Das Pizza-Emoji am Ende fehlt im Bild (keine Farb-Emoji-Schrift eingebunden), einzige Abweichung vom Wortlaut.
+  - 4 (arancini-ragu.jpg), "Nicht mal am nächsten Tag hat man Ruhe.", aus C (vor 2 Tagen): „... Die Arancini Zuhause im Airfryer aufgewärmt waren auch super lecker. Wir kommen sicher wieder!“
+  - 5 (pizza-steinofen.jpg), "Zuschauen macht hungrig.", aus D (vor 2 Wochen): „... Eine Pizza nach der anderen wurde vor unseren Augen gebacken ... Allein beim Anblick läuft einem das Wasser im Mund zusammen. ...“
+  - 6 (pizza-mortabella.jpg), "Jetzt muss ich es allen erzählen.", aus G (vor 2 Wochen): „... Die Pizza ist die beste in ganz Augsburg und ich kann sie nur wärmstens weiterempfehlen.“
+  - 7 Auflösung auf Creme: "Spaß." / "Das sind alles echte 5-Sterne-Bewertungen." / "Geschrieben von euch bei Google. Danke." / "Bestellen über den Link in der Bio."
+- Wortlaut: jeder Ausschnitt per Skript als zusammenhängende Teilstücke in der Abschrift gefunden (A, B, C, D, G: stimmt), dazu jede Slide in Handygröße angesehen. Auslassungen am Anfang, in der Mitte und am Ende mit "..." gekennzeichnet. Keine Namen von Gästen oder Mitarbeitern, kein Wohnort, keine Gesamtnote. Aus E, F, H nichts verwendet.
+- Farbe: betontes Wort der Überschrift und Sterne auf den Foto-Slides 1 bis 6 in Gelb #F5B301, nicht mehr Rot. Fotos überall gleich abgedunkelt (Braun #2A1A10 mit Deckkraft 80 %, vorher 69 bis 73 %). Gemessener Kontrast Gelb gegen die hellste und die dunkelste Stelle hinter dem betonten Wort: Slide 1 5,0 und 9,5; Slide 2 4,8 und 8,9; Slide 3 5,4 und 6,3; Slide 4 4,9 und 8,8; Slide 5 9,4 und 9,6; Slide 6 4,8 und 9,3. Kleine helle Zeilen gegen die hellste Stelle im Textbereich 6,8 bis 7,9. Slide 7 unverändert mit Rot auf Creme.
+- Gedankenblase: Kreise jetzt unten rechts, das Logo-Feld unten links bleibt frei. Zitat in Figtree 42 px.
+- Mediathek (Status 201, JSON): IDs 6563 bis 6569, https://siprego.de/wp-content/uploads/2026/12/siprego-1-stern-bewertungen-2026-12-17-1.jpg bis -7.jpg. Überholte Zwischenfassung (Slide 2 mit kürzerem Ausschnitt aus A, vor Damians Nachtrag hochgeladen): 6556 bis 6562.
+- Metricool: ENTWURF (draft true, autoPublish true), Do 17.12.2026 17:00, nur Instagram, Typ POST mit 7 Bildern, ID 460413474 (uuid 6336585614242236483), per getScheduledPosts zurückgelesen. Caption beginnt mit der Auflösung ("Spaß vorweg: Das sind alles echte 5-Sterne-Bewertungen."), kein Code, kein Wolt, keine Öffnungszeit.
+- Lokal: Scratchpad rev/final2/ (7 Slides und kontaktbogen-1-stern-bewertungen-2026-12-17.jpg), Skript rev/code/karu_final2.py.
