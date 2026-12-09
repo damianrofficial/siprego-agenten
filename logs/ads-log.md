@@ -643,3 +643,9 @@ Bearbeitet vom Manager: ja (29.11.)
 - Stand nach den Änderungen: Sales aktiv kalt 6 (A3, B4, Inga Reel 11-20, Arancini Käsefaden 11-18, Wild West Static, Wild West Video), Retargeting 4. Entwürfe 120251623392930078 und 120251820471500078 nicht live. Zählt als Änderung vom 07.12. (wirksam ab Mi 09.12. 08:00).
 - Vorschläge, nicht umgesetzt: Retargeting beobachten (98,04 € ohne Kauf, Vorwoche 8 Käufe; 14 Tage 194,85 €, 8 Käufe), bei erneut 0 Käufen am Mo 14.12. die Mindestausgabe 18 €/Tag herausnehmen. Wild West Static am Mo 14.12. pausieren, wenn das Video ausliefert und die Static wieder höchstens 1 Kauf bringt. Google "Pizza Bestellen - Augsburg" pausieren (Damian).
 - Wiedervorlagen: Wild West Static (120251735064650078) und Video (120251928075240078) spätestens Mi 23.12. abends pausieren. Mo 14.12.: A3 gegen B4 mit einer vollen Woche, Verteilung Awareness bei 30 €/Tag, Freigabe Wild West Video.
+
+### 2026-12-09 08:08 | Öffnungstage-Schaltung, an (Manager)
+- Vorher geprüft: kein Sperrtermin, scripts/web_check.sh OK, Shop: Wild West und Inferno active.
+- "Pizzeria - Sales - Kauf - 2026-10" (120251130156120078): PAUSED auf ACTIVE, zurückgelesen ACTIVE, Tagesbudget 160 €.
+- Aktive Anzeigen in der Kampagne: 10 (kalt 6: Wild West Video 2026-12-09 neu und freigegeben, Wild West Static, Beste Pizza A3, Beste Pizza B4, Inga Reel, Arancini Käsefaden; Retargeting 4). Keine Ablehnung.
+- Unverändert ACTIVE: Awareness (30 €/Tag), Leads - Pizza Catering.

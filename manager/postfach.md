@@ -952,3 +952,11 @@ Stand: Layout-Muster mit 7 Slides fertig (Mediathek 6535 bis 6541, siprego-1-ste
 Fehlt: wörtliche Google-Bewertungen mit 5 Sternen, von außen nicht belegbar zu beschaffen. Damian soll Screenshots schicken. Gesamtnote nicht verwendet: siprego.de nennt auf der Startseite "4,6 bei Google, 320+ Bewertungen" (gelesen 09.12.2026), an Google selbst nicht geprüft.
 Terminvorschlag nach Freigabe: Do 17.12.2026 17:00, nur Instagram.
 Bearbeitet vom Manager: ja (09.12.), Damian gezeigt
+
+### 2026-12-09 08:08 | Manager | Öffnungstage-Schaltung an | Status: OK
+Sales-Kampagne 120251130156120078 ACTIVE (160 €/Tag), 10 Anzeigen aktiv, Wild-West-Video von Meta freigegeben und aktiv. Website-Prüfung OK, Wild West im Shop bestellbar.
+Bearbeitet vom Manager: ja
+
+### 2026-12-09 08:15 | Social-Media-Agent | AENDERUNG Karussell-Muster v3 | Status: OK
+Fassung v3: Sterne gelb (#F5B301, auf Creme mit feiner Kontur), Zitat in cremefarbener Gedankenblase mit drei Kreisen, fasst rund 200 Zeichen. Mediathek 6549 bis 6555 (siprego-1-stern-karussell-muster-v3-1.jpg bis -7.jpg). Überholt: v1 6535 bis 6541, v2 6542 bis 6548. Weiter kein Metricool-Entwurf, Zitate fehlen (Screenshots von Damian). Damian gezeigt 09.12. 08:10.
+Bearbeitet vom Manager: ja

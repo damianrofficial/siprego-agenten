@@ -1378,3 +1378,13 @@ Auftrag Damian über den Manager (01.12.): "Hast du noch Content zum posten? Fal
 - KEIN Metricool-Post angelegt: Ein Entwurf aus Platzhalter-Slides hätte keinen veröffentlichbaren Inhalt; er wird angelegt, sobald die Zitate da sind. Terminvorschlag Do 17.12.2026 17:00, nur Instagram (zweiter Post des Tages nach dem Reel am Vormittag).
 - Nicht verwendet: siprego-pfersee-innen.jpg (Gäste mit Gesicht erkennbar). Gesamtnote nicht im Karussell (4,6 und 320+ stehen nur auf der eigenen Website, an Google nicht geprüft).
 - Fehlt: Screenshots von 5 bis 8 echten 5-Sterne-Bewertungen der Pizzeria bei Google (mit Sternen und Datum sichtbar), von Damian.
+
+## Lauf Mi 09.12.2026 ca. 08:10, Modus AENDERUNG: Karussell-Muster mit gelben Sternen und Gedankenblase
+
+- Damian zum Muster, wörtlich: "Sterne in gelb" und "Bewertungen in einer Gedankenblase".
+- Sterne: gefüllt #F5B301 (245, 179, 1). Auf den dunklen Fotos ohne Kontur, leere Sterne als Kontur im selben Gelb (nach Ansicht klar als 1 von 5 lesbar). Auf der cremefarbenen Schluss-Slide fünf gefüllte Sterne mit feiner Kontur #C48800, damit sie sich vom Creme abheben. Rot bleibt nur für das betonte Wort der Überschriften und die Kennzeichnung "MUSTER-ÜBERSCHRIFT".
+- Gedankenblase auf den Slides 2 bis 6: eine cremefarbene, stark gerundete Fläche (Radius 96) mit drei kleiner werdenden Kreisen nach unten links, keine Verläufe, kein Schatten. Eine echte Wolkenform hätte den Text eingeengt, deshalb die gerundete Blase mit Gedanken-Kreisen. Inhalt: "ZITAT n FEHLT", Platzhaltertext mit rund 180 Zeichen in Figtree 38 px (vier Zeilen, Platz für fünf), "Gast bei Google" klein unten in der Blase. Gestrichelte Linie und eckige Karte sind weg. Texte, Überschriften, Hintergründe sonst unverändert.
+- Zwischenfassung v2 (nur gelbe Sterne, noch Karte): Mediathek 6542 bis 6548, überholt. Aktuell v3: Mediathek 6549 bis 6555, https://siprego.de/wp-content/uploads/2026/12/siprego-1-stern-karussell-muster-v3-1.jpg bis -7.jpg (Status 201, JSON). v1 6535 bis 6541 bleibt liegen.
+- Angesehen: Kontaktbogen v3, dazu Slides 2 und 3 in Handygröße und die Sternreihen von vier Slides im Ausschnitt. Lesbar, nichts abgeschnitten, Blase als Gedankenblase erkennbar.
+- Lokal: Scratchpad rev/out3/ (Slides und kontaktbogen-1-stern-karussell-muster-v3.jpg), Skript rev/code/karu_v3.py.
+- Weiter kein Metricool-Entwurf, die Zitate fehlen.
