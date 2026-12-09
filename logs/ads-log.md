@@ -649,3 +649,11 @@ Bearbeitet vom Manager: ja (29.11.)
 - "Pizzeria - Sales - Kauf - 2026-10" (120251130156120078): PAUSED auf ACTIVE, zurückgelesen ACTIVE, Tagesbudget 160 €.
 - Aktive Anzeigen in der Kampagne: 10 (kalt 6: Wild West Video 2026-12-09 neu und freigegeben, Wild West Static, Beste Pizza A3, Beste Pizza B4, Inga Reel, Arancini Käsefaden; Retargeting 4). Keine Ablehnung.
 - Unverändert ACTIVE: Awareness (30 €/Tag), Leads - Pizza Catering.
+
+### 2026-12-09 | Pizzeria | Umsetzung Sales: Bewertungen Karussell (Damian 09.12.: "Heute 12:00 posten und bewerben")
+- Umgesetzt 09.12. 12:13 (Ads-Agent, Auftrag Manager): neue Anzeige "Bewertungen Karussell 2026-12-09" (120251974597830078, Creative 2586943235113588) in "Lokal 10km - Kauf" (120251130156130078), beworbener Instagram-Beitrag 18111290432213200 (https://www.instagram.com/p/DgubfRrEbuC/ , Karussell 7 Bilder). Button ORDER_NOW, Link auf jedem der 7 Bilder: https://siprego.orderu.shop/store/pfersee/menu?utm_source=meta&utm_medium=paid&utm_campaign=pizzeria-sales&utm_content=bewertungen-karussell-2026-12 . Alle Advantage-Erweiterungen OPT_OUT, Reihenfolge der Bilder fest (multi_share_optimized false), die Auflösung bleibt also auf dem letzten Bild. Caption ohne "Napoletana". Veröffentlicht mit object_ids nur dieser Anzeige, publish_as_active true.
+- Zurückgelesen: status ACTIVE, effective_status IN_PROCESS (Prüfung bei Meta). Kampagne ACTIVE, 160 €/Tag, unverändert. Nichts pausiert, kein Budget geändert. Entwürfe 120251623392930078 und 120251820471500078 nicht live.
+- Aktiv kalt jetzt 7: A3, B4, Inga Reel 11-20, Arancini Käsefaden 11-18, Wild West Static, Wild West Video, Bewertungen Karussell. Heute bis rund 12:13: Wild West Video 20,93 € und 11 Klicks, A3 4,67 €, B4 3,70 €, Käsefaden 3,50 €, Inga Reel 0,47 €, Wild West Static 0,01 €.
+- Nicht in Awareness: Gruppe "Lokal 10km Always-On" optimiert auf ThruPlay (optimization_goal THRUPLAY), ein Bild-Karussell passt dort nicht.
+- Vorschlag für Mo 14.12., nicht umgesetzt: bei 7 kalten Anzeigen zwei schwache pausieren, zuerst "Ein Clip kein Schnitt - Inga Reel 2026-11-20" (120251662593780078; KW49 25,84 €, 0 Käufe), dann Wild West Static (120251735064650078), wenn das Video sie weiter verdrängt.
+- Zählt als Änderung vom 09.12. Prüfen Mo 14.12.: Freigabe, Ausgaben, Klicks, Käufe.
