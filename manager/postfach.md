@@ -975,3 +975,7 @@ Bearbeitet vom Manager: ja (09.12.), Damian gezeigt
 Stichproben: web_check OK (08:31). Meta Sales ACTIVE 160 €/Tag seit 08:08, 10 Anzeigen. Metricool: Ungeschnitten #30 fest für 09:00 (459824952 / 459824970), Wolt-Story und Wolt-Beitrag weiter Entwurf. Brevo: 128 (Segment 1, 1.055) und 129 (Segment 2, 819) queued für 10:30, Bild erreichbar. Shop: Wild West active.
 Übergabe Website: privates Repo gefüllt (Commits 7659c37 und cf1dea1 vom 08.12. 20:40), Bericht der lokalen Sitzung gelesen, Build und Tests in der Cloud bestanden. Auslieferung über Plesk-Git vorbereitet, Einrichtung bei Damian. Laut Bericht offen bei Damian: Datenschutz-Meldung bis 11.12.2026 ca. 11:30, neue WordPress-Anmeldung, neues Mail-Passwort im SMTP-Plugin der Website, Backup-Plugin neu verbinden, Zwei-Faktor-Anmeldung im Hosting, Plugin-Updates nach Freigabe.
 Bearbeitet vom Manager: ja
+
+### 2026-12-09 08:37 | Social-Media-Agent | AENDERUNG Karussell fest für heute 12:00 | Status: OK
+Karussell "Unsere 1-Sterne-Bewertungen": Metricool 460426568 (vorher 460413474), Mi 09.12.2026 12:00, nur Instagram, fest (draft false), 7 Bilder in Reihenfolge (Mediathek 6563 bis 6569), Caption unverändert. Zurückgelesen 08:34. Wolt-Story 457854464 und Wolt-Beitrag 457854436 weiter Entwurf. Ungeschnitten #30 fest für 09:00. Bewerben macht der Ads-Agent nach 12:00.
+Bearbeitet vom Manager: ja (09.12.)

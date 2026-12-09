@@ -1407,3 +1407,12 @@ Auftrag Damian über den Manager (01.12.): "Hast du noch Content zum posten? Fal
 - Mediathek (Status 201, JSON): IDs 6563 bis 6569, https://siprego.de/wp-content/uploads/2026/12/siprego-1-stern-bewertungen-2026-12-17-1.jpg bis -7.jpg. Überholte Zwischenfassung (Slide 2 mit kürzerem Ausschnitt aus A, vor Damians Nachtrag hochgeladen): 6556 bis 6562.
 - Metricool: ENTWURF (draft true, autoPublish true), Do 17.12.2026 17:00, nur Instagram, Typ POST mit 7 Bildern, ID 460413474 (uuid 6336585614242236483), per getScheduledPosts zurückgelesen. Caption beginnt mit der Auflösung ("Spaß vorweg: Das sind alles echte 5-Sterne-Bewertungen."), kein Code, kein Wolt, keine Öffnungszeit.
 - Lokal: Scratchpad rev/final2/ (7 Slides und kontaktbogen-1-stern-bewertungen-2026-12-17.jpg), Skript rev/code/karu_final2.py.
+
+## Lauf Mi 09.12.2026 ca. 08:35, Modus AENDERUNG: Karussell "Unsere 1-Sterne-Bewertungen" fest für heute 12:00
+
+- Freigabe Damian über den Manager, wörtlich: "Heute 12:00 posten und bewerben".
+- Entwurf von Do 17.12. 17:00 auf Mi 09.12.2026 12:00 gelegt und fest eingeplant: Instagram, Typ POST, neue Metricool-ID 460426568 (vorher 460413474, uuid 6336585614242236483), draft false, autoPublish true, PENDING. Per getScheduledPosts um 08:34 zurückgelesen: 12:00, 7 Bilder in der Reihenfolge Slide 1 bis 7 (Mediathek 6563 bis 6569), Caption unverändert mit der Auflösung in Zeile 1, Alt-Texte je Slide gesetzt (beschreibend, ohne Namen).
+- Die Dateinamen tragen weiter "2026-12-17", maßgeblich ist der Termin im Planer.
+- Übrige Posts am Mi 09.12. beim Zurücklesen: Ungeschnitten #30 um 09:00 (Instagram 459824952, TikTok 459824970, fest). Wolt-Story 457854464 (12:05) und Wolt-Beitrag 457854436 (17:00) sind beide weiter draft true und gehen nicht raus.
+- Bewerben des Beitrags: Sache des Ads-Agenten nach 12:00, hier nichts angelegt.
+- Hintergrundfotos (pizza-bufala-verde.jpg, pizza-diavolo.jpg, Teig 6189, arancini-ragu.jpg, pizza-steinofen.jpg, pizza-mortabella.jpg) für Social gesperrt bis 20.01.2027.
