@@ -15,3 +15,8 @@ Ein Abschnitt je Lauf des Web-Agenten. Nur Unkritisches (dieses Repo ist öffent
 - Auffällig, unkritisch: auf dem Handy lehnt der Server einen Messaufruf des Cache-Plugins ab (ein Konsolenfehler, für Besucher unsichtbar). Überschrift der Pizza-Catering-Seite trennt "Cate-ring" (Desktop) bzw. "Ca-tering" (Handy).
 - Neu gesehen: Messpixel für ChatGPT Ads, in der Datenschutzerklärung beschrieben. Cookie-Banner aus der Cloud nicht prüfbar (Container außerhalb der EU).
 - Privates Repo weiter leer, nichts gebaut. Aufbau in playbooks/web.md ergänzt.
+
+### 2026-12-09 08:35 | Manager | Übergabe geprüft
+- Privates Repo siprego-website hat seit 08.12. 20:40 den Projektstand (zwei Commits). In der Cloud ausgecheckt, `npm ci`, Build und alle Tests bestanden.
+- Auslieferung: Plesk-Git ist vorbereitet, Einrichtung in Plesk und GitHub liegt bei Damian. Bis dahin baut der Web-Agent Vorschauen, ausrollen kann nur die lokale Sitzung.
+- Prüfskript 08:31: OK.

@@ -42,7 +42,19 @@ Technik, soweit von außen sichtbar: WordPress, Cache-Plugin WP Rocket, Yoast SE
 - Der Manager lässt das Skript in jedem Morgenlauf mitlaufen (manager/ablauf.md, Stichproben). Bei FEHLER: WARNUNG an Damian in der ersten Zeile des Berichts, Uploads der Agenten sperren (playbooks/social.md), Agent `web` im Modus PRUEFUNG aufrufen.
 - Eine echte Testanfrage über das Formular schickt nur Damian.
 
-## Auslieferung (Stand 08.12.2026: NICHT eingerichtet)
+## Übergabe der lokalen Sitzung (ERHALTEN 08.12.2026 20:40, vom Manager geprüft 09.12.2026 08:35)
+
+- Der Code liegt im privaten Repo `damianrofficial/siprego-website`, Branch main (166 Dateien, rund 5 MB): Konfigurator (React 18, esbuild) in `src/`, `test/`, `dist/`; alle selbst gebauten Seiten und Plugins in `wordpress/`; Entwurf für das Ausrollen in `server/` und `ausrollen.txt`.
+- Dort zuerst lesen: `CLAUDE.md` (Arbeitsregeln, feste Regeln), `docs/UEBERGABE.md` (Zuordnung, Bauen, Serverwissen, Vorfälle, offene Punkte, nicht anfassen), `docs/BERICHT-AN-MANAGER.md`, `DEPLOY.md`, `BRIEFING.md`.
+- In der Cloud geprüft (Node 22): `npm ci`, `npm run build` und `npm test` laufen durch, alle 7 Testdateien bestanden. Der Build ändert `dist/siprego-wizard-v7.min.js` auch ohne Quelländerung leicht; `dist/` deshalb nur committen, wenn `src/` geändert wurde.
+- Keine Geheimnisse im Repo gefunden (eigene Suche des Managers nach Schlüsseln und Passwörtern ohne Treffer).
+- Vorschau der lokalen Sitzung: Test-Seite oder Schalter in der Adresse; live erst, wenn Damian "live" schreibt. Das deckt sich mit den Regeln des Web-Agenten.
+
+## Auslieferung (Stand 09.12.2026: vorbereitet, in Plesk noch NICHT eingerichtet)
+
+- Empfehlung der lokalen Sitzung und des Managers: Plesk-Git. Der Server holt sich das Repo selbst (nur lesender Deploy-Schlüssel, den Plesk erzeugt) und führt danach ein vorbereitetes Skript aus. Ausgelöst wird ein Lauf durch eine Zeile in `ausrollen.txt` (Auftrags-ID, Bereich, Modus trocken, vorschau oder live). Bereiche: konfigurator, jobs, firmenbestellung, kopf-fuss. Startseite, Rechtstexte, Sicherheits-Plugins und Server-Regeln bleiben Handarbeit der lokalen Sitzung.
+- Einrichten muss Damian in Plesk und GitHub (sieben Schritte, wörtlich in `docs/UEBERGABE.md`, Abschnitt 6, im privaten Repo). Danach ein Testauftrag im Modus trocken.
+- Alte Notizen dazu:
 
 - Der Cloud-Container hat kein SSH und kein SFTP (Port 22 nach außen ist zu, Schlüssel lassen sich in der Cloud nicht hinterlegen). Die lokale Sitzung liefert bisher per SSH vom PC aus.
 - Geplant ist ein Weg über GitHub: Der Agent ändert den Code im privaten Repo, der Server holt sich den Stand (Plesk-Git mit nur lesendem Deploy-Schlüssel und Webhook) oder ein GitHub-Actions-Workflow kopiert ihn hin. Was zur Ordnerstruktur passt, beurteilt die lokale Sitzung in der Übergabe. Empfehlung Manager: Plesk-Git, weil dabei kein Schlüssel für den Server den PC verlässt.
@@ -74,6 +86,6 @@ Technik, soweit von außen sichtbar: WordPress, Cache-Plugin WP Rocket, Yoast SE
 - Cookie-Einwilligung: Damian prüft einmal im privaten Fenster, ob das Banner kommt (aus der Cloud nicht prüfbar).
 - Testanfrage über den Konfigurator nach dem Umbau: nur Damian.
 
-- Übergabe der lokalen Sitzung (Code ins private Repo, Doku, Vorschlag zur Auslieferung): angefragt 08.12.2026, Damian muss den Text in der lokalen Sitzung absenden.
+- ERLEDIGT 08.12.2026 20:40: Übergabe der lokalen Sitzung ist im privaten Repo.
 - Auslieferung einrichten (Entscheidung und Freigabe von Damian an seinem PC).
 - Laut lokaler Sitzung offen bei Damian: eine Datenschutz-Meldung mit Frist 11.12.2026 und eine neue WordPress-Anmeldung. Das liegt bei Damian und der lokalen Sitzung.
