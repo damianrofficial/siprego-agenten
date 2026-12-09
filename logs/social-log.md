@@ -1450,3 +1450,19 @@ Auftrag Damian über den Manager (01.12.): "Hast du noch Content zum posten? Fal
 - Shop 09.12. 12:06: Wild West aktiv (ab 15,90 €), Arancini aktiv.
 - Gesperrt: 6571 und 6572 bis 20.01.2027, 6570 und 6573 bis 22.01.2027, 6447 und 6499 bis 27.01.2027. Nächste freie Ungeschnitten-Nummer: #35.
 - Materialwunsch für KW51 (Upload bis Di 15.12. 18:00, hochkant, Kamera-App, 10 bis 25 s, Handlung ab Sekunde 1), nach Wirkung: 1. Arancino wird aufgebrochen, Käsefaden nah. 2. Teig fliegt oder Teiglinge formen, wie 6571, aus anderem Winkel. 3. Pizza kommt aus dem Ofen direkt auf die Kamera zu, dann Schere und Stück heben. 4. Käsefaden an einem Pizzastück. Für Reposts fehlen die Originaldateien der Teig-Reels vom 12.09. und 26.09., von Ungeschnitten #1 (09.10.) und #3 (14.10.) und des Arancini-Reels vom 22.09.
+
+## Lauf Mi 09.12.2026 ca. 19:55, Modus AENDERUNG: Karussell "Was ist eine Pizza Contemporanea?" ohne Zeichnungen neu gebaut
+
+- Damian zur Vorschau, wörtlich: "Die Illustrationen sind schlecht." Gemeint sind die gezeichneten Querschnitte auf den Slides 3, 4 und 5.
+- Neu gebaut (1080x1350, Website-Design, Skript im Scratchpad con/code/con.py; das alte Bauskript vom 28.11. ist mit dem Scratchpad verloren, Texte deshalb von den alten Slides abgelesen):
+  - Slide 1: Layout wie bisher, neues Titelfoto statt 6410: Standbild bei 5,2 s aus Damians Clip ID 6437 (IMG_9816.mov, 4K hochkant, Upload 01.12.), Ausschnitt auf die Pizza (hoher, dunkel gebackener Rand, Tomatensoße, Mozzarella, Basilikum), ohne die Autos und den Lieferwagen im Hintergrund des Clips.
+  - Slide 2: unverändert übernommen ("Ein Stil. Kein Name.").
+  - Slide 3 Napoletana und Slide 4 Romana: rein typografisch auf Creme, Überschrift in 132 px, vier nummerierte Merkmale in 42 px mit Trennlinien. Keine Bilder, keine Zeichnungen. Wortlaut der Merkmale wie bisher.
+  - Slide 5 Contemporanea: einzige Stil-Slide mit Foto. Standbild bei 0,9 s aus 6437: ein Stück wird angehoben, der Rand ist innen hohl und luftig. Label "STIL 3 · 5 VON 8 · UNSERE", vier Merkmale wie bisher in 42 px.
+  - Slide 6 Vergleich: Tabelle mit vier Spalten ersetzt durch drei gestapelte Blöcke (Rand, Boden, Teig), je drei Zeilen Stil und Merkmal in 32 px, Contemporanea rot und fett. Zeile "Backen" gestrichen, sonst kein neuer Inhalt. Fußnote "Typische Merkmale. Jede Pizzeria backt ein bisschen anders." bleibt.
+  - Slides 7 (Foto 6185, "Bewusst Contemporanea.") und 8 ("Probier den Unterschied.") unverändert übernommen.
+- Alle neuen Slides in Handygröße angesehen, dazu die Übersicht: lesbar, nichts abgeschnitten.
+- Mediathek (Status 201, JSON): IDs 6574 bis 6581, https://siprego.de/wp-content/uploads/2026/12/siprego-contemporanea-karussell-v2-1.jpg bis -8.jpg. Alte Slides 6415 bis 6422 bleiben liegen.
+- Metricool: Entwurf aktualisiert, bleibt draft true, Fr 11.12.2026 18:00, nur Instagram, neue ID 461328210 (vorher 457318126, uuid 7963460758955641398). Caption unverändert, Alt-Texte an die neuen Slides angepasst.
+- Hinweis: Standbilder aus einem Video sind laut Playbook (03.11.) sonst nicht vorgesehen; hier auf ausdrückliche Vorgabe des Managers, aus 4K-Material und scharf. 6437 lief bisher nur als kurzer Ausschnitt in den Beste-Pizza-Varianten (Trial Reels, Anzeigen).
+- Lokal: Scratchpad con/out/ (8 Slides und uebersicht-contemporanea-karussell-v2.jpg).
