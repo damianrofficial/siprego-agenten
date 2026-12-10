@@ -1466,3 +1466,22 @@ Auftrag Damian über den Manager (01.12.): "Hast du noch Content zum posten? Fal
 - Metricool: Entwurf aktualisiert, bleibt draft true, Fr 11.12.2026 18:00, nur Instagram, neue ID 461328210 (vorher 457318126, uuid 7963460758955641398). Caption unverändert, Alt-Texte an die neuen Slides angepasst.
 - Hinweis: Standbilder aus einem Video sind laut Playbook (03.11.) sonst nicht vorgesehen; hier auf ausdrückliche Vorgabe des Managers, aus 4K-Material und scharf. 6437 lief bisher nur als kurzer Ausschnitt in den Beste-Pizza-Varianten (Trial Reels, Anzeigen).
 - Lokal: Scratchpad con/out/ (8 Slides und uebersicht-contemporanea-karussell-v2.jpg).
+
+## Lauf Do 10.12.2026 09:00, Modus AENDERUNG: Karussell "Was ist eine Pizza Contemporanea?" auf sieben Slides
+
+- Auftrag über den Manager, Damian wörtlich (10.12.2026): "zu post: was ist eine pizza contemporanea post - die 2 info slides (3 & 4) mit napoletana und romana weg. noch einen slide am ende bauen mit bild im hintergrund und call to action"
+- Gestrichen: Slide 3 "Napoletana. Die Klassische." und Slide 4 "Romana. Die Knusprige." (Dateien 6576 und 6577 bleiben in der Mediathek liegen, stecken in keinem Post).
+- Neue Reihenfolge (1080x1350, Dateien siprego-contemporanea-karussell-v3-1.jpg bis -7.jpg, Mediathek IDs 6583 bis 6589, Status 201, JSON):
+  - 1 Titel (6583), Label "PIZZA-WISSEN · 1 VON 7", sonst unverändert. Die Unterzeile "Und was ist anders als bei Napoletana und Romana?" bleibt, der Vergleich auf Slide 4 beantwortet sie.
+  - 2 "Ein Stil. Kein Name." (6584), nur der Zähler im Label neu gesetzt ("2 VON 7").
+  - 3 "Contemporanea. Die Luftige." (6585, bisher Slide 5), Label "UNSER STIL · 3 VON 7" statt "STIL 3 · 5 VON 8 · UNSERE", weil "Stil 3" ohne die Slides Stil 1 und 2 ins Leere läuft.
+  - 4 Vergleich "Auf einen Blick." (6586, bisher 6), Label "VERGLEICH · 4 VON 7", Inhalt unverändert.
+  - 5 "Bewusst Contemporanea." (6587, bisher 7, Foto 6185), nur Zähler neu ("5 VON 7").
+  - 6 "Probier den Unterschied." (6588, bisher 8), nur Zähler neu ("6 VON 7"). Text weiter: "Pizza Contemporanea aus Pfersee." / "Vor Ort essen, abholen oder liefern lassen." / Button "Bestellen im Siprego Shop: Link in der Bio".
+  - 7 NEU (6589): Label "SO GEHT'S · 7 VON 7", Headline "Jetzt bestellen. Direkt bei uns.", Schritte "1 Link in der Bio antippen." "2 Pizza im Siprego Shop aussuchen." "3 Abholen oder liefern lassen.", Button "Zum Siprego Shop: Link in der Bio", unten "siprego.de". Kein Lieferando-Hinweis, kein Wolt, kein Preis, kein Code, keine Icons.
+- Foto der neuen Slide: Damians Foto ID 6410 (IMG_9883.jpeg, https://siprego.de/wp-content/uploads/2026/11/IMG_9883.jpeg, Pizza mit Salami und Kirschtomaten im offenen Karton, dahinter Gastraum mit Leuchtschriftzug), bisher in keinem veröffentlichten Post. Vollflächig, Zuschnitt 4:5, Abdunklung in Braun #2A1A10: 72 % im Textbereich, 40 % über der Pizza, 74 % hinter der Fußzeile. Sortenname nicht genannt.
+- Kontrast gemessen (WCAG, gegen hellste und dunkelste Stelle des abgedunkelten Fotos hinter dem Text): Label 5,4 und 13,7 zu 1, Headline und Schritte 5,8 und 16,1 zu 1, Fußzeile 8,0 und 15,4 zu 1, Button Weiß auf Rot 7,4 zu 1. Rot als Schriftfarbe auf dem Foto vermieden (Damian 09.12.: "Rote sieht man schlecht auf dem Hintergrund"), Headline deshalb ganz in Creme.
+- Bezüge ins Leere geprüft: Zähler auf allen Slides von "VON 8" auf "VON 7", Label Slide 3 geändert (siehe oben). Sonst kein Verweis auf die gestrichenen Slides, auch nicht in der Caption.
+- Metricool: Entwurf aktualisiert, bleibt draft true, Fr 11.12.2026 18:00, nur Instagram, neue ID 462010379 (vorher 461328210, uuid 7963460758955641398), zurückgelesen: 7 Medien, draft true. Caption unverändert. Alt-Texte an die sieben Slides angepasst (Alt-Text Slide 6 nennt den Button-Text nicht mehr, beim nächsten Update ergänzen).
+- Offen: Slide 6 und Slide 7 nennen beide "Link in der Bio" (6 als Einladung, 7 als Bestellweg in drei Schritten). Teigruhe weiter "48 Stunden" (Shop nennt 48 bis 72 Stunden), Klärung bei Damian steht aus.
+- Lokal: Scratchpad cta/out/ (7 Slides und uebersicht-contemporanea-karussell-v3.jpg), Skript cta/code/v3.py.
