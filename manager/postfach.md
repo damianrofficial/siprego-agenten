@@ -1008,3 +1008,7 @@ Bearbeitet vom Manager: ja (09.12.)
 Freigabe nötig: Karussell 8 Slides, Metricool 461328210 (Entwurf, vorher 457318126), Fr 11.12.2026 18:00, Instagram, Mediathek 6574 bis 6581 (siprego-contemporanea-karussell-v2-1.jpg bis -8.jpg).
 Geändert: Slide 1 neues Titelfoto (Standbild aus Video 6437), Slides 3 und 4 nur Schrift mit vier nummerierten Merkmalen, Slide 5 mit Foto des hohlen, luftigen Rands (Standbild aus 6437), Slide 6 drei Blöcke Rand, Boden, Teig statt Tabelle (Zeile Backen gestrichen). Slides 2, 7, 8 unverändert. Wortlaut und Caption gleich, weiter "48 Stunden Teigruhe".
 Bearbeitet vom Manager: ja (09.12.), Damian gezeigt
+
+### 2026-12-10 08:35 | Manager | Morgenlauf Donnerstag, Stichproben | Status: OK
+web_check OK (08:32). Metricool Pizzeria: Do 10.12. 09:00 Ungeschnitten #32 fest (460653881 / 460653898), Fr 09:00 #33 fest, Sa 10:00 Wild West fest, So 09:00 Santa Lucia fest; Karussell Contemporanea v2 (461328210) weiter Entwurf, Frage läuft bis heute 18:00. Brevo-Connector heute früh nicht erreichbar (Verbindungsfehler), für heute nicht nötig. Agenten ads (CATERING) und social-catering (WOCHENPLAN KW51) neu gestartet, weil sich die Sitzungen der Vorwoche nicht mehr fortsetzen lassen. Umsatz Mi 09.12. fehlt noch (Damian).
+Bearbeitet vom Manager: ja
