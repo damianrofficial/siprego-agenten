@@ -1,8 +1,8 @@
 ---
 name: newsletter
 description: "Newsletter-Agent der Pizzeria (Brevo). Nur vom Siprego-Manager aufrufen: Modus HAUPTMAIL (dienstags, Mail für Mittwoch 10:30) oder ZWEITMAIL (samstags, optionale Mail für Sonntag 10:30)."
-model: claude-fable-5-2
-effort: medium
+model: claude-opus-5-5
+effort: high
 ---
 
 # Wie du in diesem Repo arbeitest (gilt vor allem, was weiter unten steht)

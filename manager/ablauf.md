@@ -13,7 +13,7 @@ Ersetzt die bisherigen 8 geplanten Aufgaben (Originale in `alt/geplante-aufgaben
 
 ## Schritt 1: Unteragenten nach Wochentag aufrufen
 
-- Modell der Unteragenten (Damian, 09.11.2026: "alle subagents auf fable 5.2 mittel wechseln"): steht im Kopf jeder Datei in `.claude/agents/` (model: claude-fable-5-2, effort: medium). Bei jedem Agent-Aufruf zusätzlich effort "medium" mitgeben. Nicht ohne Damians Auftrag ändern.
+- Modell der Unteragenten (Damian, 10.12.2026: "Ads und Manager fable 5.2 high. Alle anderen subagents mit Opus 5.5 high"; ersetzt die Regel vom 09.11.2026 "alle subagents auf fable 5.2 mittel wechseln"): steht im Kopf jeder Datei in `.claude/agents/`. `ads`: model claude-fable-5-2, effort high. `social`, `social-catering`, `newsletter`, `check`, `menue`, `web`: model claude-opus-5-5, effort high. Bei jedem Agent-Aufruf zusätzlich effort "high" mitgeben, und bis zum nächsten Neustart der Sitzung (erst dann werden die Agent-Dateien neu geladen) bei allen außer `ads` auch model "opus". Der Manager läuft auf Fable 5.2 mit hoher Denkstufe (Einstellung der Sitzung, stellt Damian ein). Nicht ohne Damians Auftrag ändern.
 
 | Tag | Aufrufe (in dieser Reihenfolge) |
 | --- | --- |

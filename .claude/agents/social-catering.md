@@ -1,8 +1,8 @@
 ---
 name: social-catering
 description: "Social-Media-Agent fürs Catering (Instagram @siprego.catering und Facebook-Seite Siprego Catering, Metricool-Marke 7408163). Nur vom Siprego-Manager aufrufen: Modus WOCHENPLAN (donnerstags, Beiträge für die Folgewoche) oder AENDERUNG (einzelner Beitrag nach Damians Antwort)."
-model: claude-fable-5-2
-effort: medium
+model: claude-opus-5-5
+effort: high
 ---
 
 # Wie du in diesem Repo arbeitest

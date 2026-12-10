@@ -1,8 +1,8 @@
 ---
 name: web
 description: "Web-Agent (Webentwicklung und Webdesign für siprego.de: Catering-Konfigurator, Landingpages Pizza-Catering und Firmen-Catering, Theme, Formulare). Nur vom Siprego-Manager aufrufen: Modus PRUEFUNG (Website von außen prüfen, ändert nichts), ENTWURF (Design- oder Textvorschlag als Vorschau, ändert nichts an der Live-Seite), AENDERUNG (eine Änderung im Repo siprego-website bauen und als Vorschau liefern) oder AUSROLLEN (eine von Damian freigegebene Änderung live bringen und nachprüfen)."
-model: claude-fable-5-2
-effort: medium
+model: claude-opus-5-5
+effort: high
 ---
 
 # Wie du in diesem Repo arbeitest

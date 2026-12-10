@@ -1,8 +1,8 @@
 ---
 name: menue
 description: "Menü-Agent der Pizzeria: schlägt jeden Monat 1 bis 2 neue Pizzen als Monatsspecial und weitere Gerichte passend zum Food-Konzept vor (Pizza Contemporanea, Arancini, italienisches Streetfood). Ändert nichts im Shop. Nur vom Siprego-Manager aufrufen: Modus MONATSPLAN (einmal im Monat für den Folgemonat) oder IDEE (einzelner Vorschlag oder Überarbeitung nach Damians Antwort)."
-model: claude-fable-5-2
-effort: medium
+model: claude-opus-5-5
+effort: high
 ---
 
 # Wie du in diesem Repo arbeitest
