@@ -36,6 +36,9 @@ Stand: 14.11.2026, angelegt vom Manager auf Damians Auftrag. Faktenquelle ist di
 - Ton der Seite: "ihr" und "euch", ruhig, konkret, Festpreis und Zahlen, keine Übertreibung. Beispiele: "Drei Pakete mit Festpreis pro Person", "Preis in 2 Minuten berechnen", "Antwort in 48 h, unverbindlich".
 - Handlungsaufruf: "Preis in 2 Minuten berechnen" bzw. "Jetzt unverbindlich anfragen", Link im Profil.
 
+- CI geprüft am 10.12.2026 (nach dem Umbau der Seiten am 08.12.2026, im Browser gemessen): unverändert. h1 Fraunces 500, 64 px, #5E3F2C; h2 40 px; h3 22 px; Lead Karla 400, 17,5 px, #4D3823; Hauptbutton Rot #B0241F, Karla 600, Radius 8 px; Hintergrund #F3F1EB. Einzige sichtbare Abweichung: Das betonte Wort im Hero ("eure Hochzeit" im Wechsel mit "eure Privatfeier") steht jetzt aufrecht in Rot, nicht mehr kursiv. Der Konfigurator nutzt Karla, dunkle Buttons #42301C mit Radius 6 px, ausgewähltes Paket mit rotem Rand.
+- Geschmack (Damian, 09.12.2026, zur Pizzeria, gilt als Hinweis auch hier): Karussell mit gezeichneten Querschnitten abgelehnt ("Die Illustrationen sind schlecht."), Karussell mit großer Schrift auf echten, abgedunkelten Fotos sofort freigegeben. Also: keine Zeichnungen, keine Icons, keine nachgebauten Diagramme; echte Fotos, große Schrift, klare Flächen.
+
 ## Fakten (Landingpage, 14.11.2026)
 
 - Angebot: Italienisches Catering für Hochzeit, Privatfeier, Firmenevent (Sommerfest, Weihnachtsfeier, Team-Event). Pizza aus dem Steinofen (485 °C, Pizza Contemporanea), Antipasti, Pasta, Dolci, live vor den Gästen. Bayern und Baden-Württemberg, Standort Augsburg.
@@ -72,6 +75,25 @@ Die Firmen-Seite weicht von der Hochzeits-Landingpage ab. Für Firmen-Beiträge 
 - Bezahlung: 80 % Anzahlung bei Events in den nächsten 3 Monaten, sonst 50 %, Rest nach dem Event; 5 % Rabatt auf die Nettosumme bei Vollzahlung (Events in mehr als 3 Monaten). Storno: mehr als 60 Tage 25 %, 30 bis 60 Tage 50 %, unter 30 Tagen volle Summe.
 - Indoor: 1x 400 V Starkstrom plus 2x 230 V. Outdoor 2x 230 V. Wasser: kein Anschluss notwendig.
 - Anlässe: Sommerfest, Weihnachtsfeier, Team-Event und Offsite, Firmenjubiläum, Kundenevent und Eröffnung, Messe und Roadshow.
+
+## Faktencheck 10.12.2026 (nach dem Umbau beider Landingpages am 08.12.2026)
+
+Beide Seiten vollständig im Browser gelesen (sichtbarer Text, eingeklappte Abschnitte, FAQ) und den Konfigurator bis Schritt 5 durchgeklickt, nichts abgeschickt. Ergebnis: Alle Zahlen der beiden Fakten-Abschnitte oben stehen heute noch so auf den Seiten. Neu oder anders:
+
+- Hero /pizza-catering/: "Italienisches Catering für eure Hochzeit" im Wechsel mit "eure Privatfeier", "ab 75 € pro Person" (das Paket Nur Pizza Live Cooking zu 60 € steht weiter als Zeile unter den drei Paketen), "5,0 bei Google", "Über 140 Hochzeiten begleitet", "Freie Termine verfügbar! Jetzt für 2026/27 anfragen."
+- Konfigurator in 5 Schritten: Anlass, Gäste, Termin & Ort, Paket, Kontakt. Die Seite nennt weiter beides: Button "Preis in 2 Minuten berechnen" und in Schritt 01 des Ablaufs "in 3 Minuten". In Beiträgen nur "2 Minuten" (Button) oder keine Minutenangabe.
+- NEU im Konfigurator (Pizza-Catering, nicht im Seitentext): "Montag bis Mittwoch feiert ihr 10 % günstiger. Die Tage sind im Kalender markiert." Geprüft: 50 Gäste mal 95 € an einem Montag im Juli 2027 = 4.750 € minus 475 € = 4.275 €, danach greift der Mindestauftragswert (plus 225 €, Gesamt 4.500 €). Im Firmen-Konfigurator gibt es diese Markierung nicht. Vor einem Beitrag dazu Damian fragen (steht nur im Konfigurator).
+- NEU im Konfigurator: Dessert als Zusatz zu jedem Paket, "Je +20 € pro Person" (Tiramisu & Panna Cotta im Glas oder Cannoli Concierge). Reiter "Selbst zusammenstellen". "Kinder unter 6 Jahren essen kostenfrei und werden nicht mitgerechnet. Die genaue Anzahl lässt sich später anpassen." Schnellwahl 40, 80, 120, 200 Gäste. Individuelle Anfrage für "Großevents über 500 Gäste".
+- Mindestauftragswert im Konfigurator (geprüft mit 40 Gästen mal 75 € = 3.000 €, Samstag im Juli 2027): Zeile "Mindestauftragswert Mai bis Sep: 4.500 €, +1.500 €", Gesamt 4.500 €, dazu der Vorschlag "Upgrade ohne Aufpreis: Antipasti, Pizza & Pasta" oder "Bei 4.500 € bleiben". Deckt sich mit dem FAQ-Satz. 50 Gäste mal 95 € an einem Samstag im Juli = 4.750 €, kein Aufschlag.
+- Zeitlicher Ablauf, neu gelesen: "Früherer Aufbau, diskret vor Ankunft der Gäste, gegen Aufpreis möglich". Geschirr-FAQ: "Gläser für das Dessert im Glas und Bambus-Pastateller bringen wir ohnehin mit."
+- Strom auf der Seite an drei Stellen unterschiedlich: "Ein 230-V-Anschluss genügt" (Abschnitt Mobiles Restaurant), "2× 230 V Steckdosen" (Anschlüsse und FAQ), Indoor 400 V (16 A). Für Beiträge gilt weiter Damians Angabe vom 14.11.2026.
+- Bewertungen Hochzeit: unverändert vier (Evi, Laura G., Carl Si., Sandra B.).
+- Firmen-Seite: Texte, vier Pakete, Upgrades, Anfahrt 60 km, Bezahlung, Storno unverändert. Neu gelesen: "Schlussrechnung spätestens 1 Woche nach dem Event", "Unter der Woche auch kurzfristig buchbar", "Dezember-Termine sind begrenzt, früh anfragen", drei Firmen-Bewertungen (öffentlich auf der Seite, zwei Personen mit vollem Namen und eine Firma; in Beiträgen nur wörtlich, gekürzt, Personen nur mit Vornamen).
+
+Widersprüche auf den Seiten (Stand 10.12.2026, nicht in Beiträgen verwenden, bis geklärt):
+- Veganer Käse: Seitentext und FAQ "4 € pro Person", Konfigurator "Preis auf Nachfrage".
+- Firmen-Pakete: Seitentext 95 € = Antipasti, Pizza & Dessert ("Bestseller") und 115 € = Antipasti, Pizza, Trüffelpasta & Dessert. Der Konfigurator auf derselben Seite zeigt 95 € = Antipasti, Pizza & Pasta ("Unsere Empfehlung") und 115 € = Antipasti, Pizza, Pasta & Dessert, dazu die Zeile "Bitte wählt zuerst ein Paket." (ihr statt Sie).
+- Konfigurator Pizza-Catering: "Du sparst 15 € pro Person gegenüber der Einzelbuchung." (du statt ihr).
 
 ## Angaben von Damian (Chat 14.11.2026), nicht auf der Landingpage
 
@@ -116,6 +138,7 @@ Ergänzt vom Manager (aus der Landingpage belegt):
 20. Videoberatung in 20 bis 30 Minuten
 21. Was passiert mit übrigen Pizzen
 22. Mindestauftragswert einfach erklärt
+23. Montag bis Mittwoch 10 % günstiger (steht seit 08.12.2026 nur im Konfigurator; erst nach Damians Bestätigung bauen)
 
 Ideen für Titelbilder: Mediathek 5841 (Brautpaar am Antipasti-Buffet, Erlaubnis liegt vor) als ganzes Bild für den Titel eines späteren Beitrags, z. B. Thema 12 (Antipasti-Buffet) oder Thema 17 (Was eine Bewertung sagt).
 
@@ -220,6 +243,16 @@ Lauf 03.12.2026 (KW50, Mo 07.12. bis So 13.12.), ENTWÜRFE (draft true, autoPubl
 | 15 | Mi 09.12.2026 19:00 | Stimmung: Reel "Pasta aus dem Parmesanlaib, Feuer, Buffet" aus Video 6313, fünf Szenen neu gereiht (Pasta 1,33 bis 3,07 s, Flamme 0 bis 1,33 s, Brautpaar am Buffet 15,23 bis 17,73 s, Gäste 3,07 bis 4,10 s, Pasta-Station 19,87 s bis Ende), voller Ausschnitt ohne Zoom, Originalton der ersten 8,75 s, Cover bei 0,9 s (Pasta im Parmesanlaib) | Reel 1080x1920, 8,75 s | 452127186 | 6740498053171858148 | 6473 | ENTWURF, wartet auf Damians Freigabe |
 | 16 | Fr 11.12.2026 19:00 | Thema 22, "Gibt es bei uns eine Mindestgästezahl?" (nein, Mindestauftragswert 4.500 € Mai bis September, 3.500 € Oktober bis April, inkl. MwSt., ohne Anfahrt; Beispiel 50 Gäste mal 95 € = 4.750 €, im Juli erreicht; Konfigurator schlägt bei kleineren Gesellschaften das Paket für denselben Betrag vor; Titelfoto 5753 über die ganze Slide) | Karussell, 6 Slides | 452127287 | 5580007559383895989 | 6459 bis 6464 | ENTWURF, wartet auf Damians Freigabe |
 | 17 | So 13.12.2026 19:00 | Thema 9, "Wie bucht ihr euer Catering für 2027?" (sechs Schritte wörtlich nach der Landingpage, ohne die Minutenangabe in Schritt 1 und ohne Geschirr in Schritt 6; Titelfoto 5841 über die ganze Slide) | Karussell, 8 Slides | 452127401 | 2134354448298821352 | 6465 bis 6472 | ENTWURF, wartet auf Damians Freigabe |
+
+Lauf 10.12.2026 (KW51, Mo 14.12. bis So 20.12.), ENTWÜRFE (draft true, autoPublish true), Instagram und Facebook, jeweils 19:00. Die Freigabe-Frage für KW50 blieb ohne Antwort, die drei Entwürfe vom 03.12. sind nicht rausgegangen und wurden nach dem Faktencheck vom 10.12. auf KW51 verschoben (gleiche uuid, neue IDs). Die Zeilen 15 bis 17 oben sind damit überholt:
+
+| Nr. | Termin | Thema | Format | Metricool-ID | uuid | Mediathek | Stand |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 15 | Mi 16.12.2026 19:00 | Reel "Pasta aus dem Parmesanlaib, Feuer, Buffet" (unverändert, 8,75 s, Cover bei 0,9 s). Zeigt erkennbar Brautpaar, Gäste und eine Mitarbeiterin aus Video 6313; am Pavillon ist eine Efeugirlande zu sehen | Reel 1080x1920 | 461994400 | 6740498053171858148 | 6473 | ENTWURF, Damian muss die gezeigten Personen ausdrücklich freigeben |
+| 16 | Fr 18.12.2026 19:00 | Thema 22, "Gibt es bei uns eine Mindestgästezahl?" (Slides unverändert, alle Zahlen am 10.12. auf der Seite und im Konfigurator bestätigt; Caption jetzt "für ein Fest an einem Samstag im Juli", weil Montag bis Mittwoch im Konfigurator 10 % günstiger ist) | Karussell, 6 Slides | 461994426 | 5580007559383895989 | 6459 bis 6464 | ENTWURF, wartet auf Damians Freigabe |
+| 17 | So 20.12.2026 19:00 | Thema 9, "Wie bucht ihr euer Catering für 2027?" (Slides und Caption unverändert, sechs Schritte am 10.12. wörtlich auf der Seite bestätigt) | Karussell, 8 Slides | 461994457 | 2134354448298821352 | 6465 bis 6472 | ENTWURF, wartet auf Damians Freigabe |
+
+Zahlen Instagram (Metricool, Abruf 10.12.2026 morgens, organisch; Reichweite, Aufrufe, Likes, gespeichert, geteilt): Sparen 27.11. 401 / 964 / 3 / 1 / 1; Eventtag 29.11. 380 / 989 / 2 / 1 / 2; Pizzen 30.11. 240 / 614 / 0 / 2 / 0; Pasta 02.12. 272 / 624 / 2 / 0 / 2; vegan und glutenfrei 04.12. 190 / 486 / 2 / 0 / 0; Cannoli 06.12. 221 / 537 / 1 / 0 / 0; Firmen 07.12. (nach rund 2,5 Tagen) 195 / 528 / 1 / 1 / 3. Kein Kommentar, kein neuer Follower aus einem Beitrag. Follower 3.362 (26.11.) auf 3.367 (09.12.), plus 5 in 14 Tagen (in den 14 Tagen davor plus 14). Facebook: Metricool meldet für alle sieben Beiträge 0 organische Reichweite. Lehre: Seit dem 30.11. liegen alle Karussells bei 190 bis 270 Reichweite, Preis- und Rechenthemen (Sparen 401, Eventtag 380) weiter vorn, Produkt-Slides hinten. Vom 08.12. bis 13.12. lief kein Beitrag.
 
 Zahlen Instagram (Metricool, Abruf 03.12.2026 morgens, organisch; Reichweite, Aufrufe, gespeichert, geteilt): Karussells Pakete 16.11. 1.033 / 2.926 / 17 / 15; Gästezahl 18.11. 656 / 1.847 / 6 / 2; Verkostung 20.11. 312 / 807 / 0 / 0; Bewertungen 22.11. 278 / 670 / 0 / 1; Vor Ort 23.11. 263 / 705 / 2 / 0; Sparen 27.11. 335 / 836 / 1 / 1; Eventtag 29.11. 316 / 829 / 0 / 2; Pizzen 30.11. 181 / 473 / 2 / 0; Pasta 02.12. (nach rund 14 Stunden) 115 / 239 / 0 / 2. Reels: 16.11. 645 / 858 / 2 / 2; 25.11. 480 / 682 / 3 / 1 (in den ersten 3 Sekunden weitergewischt: 72 % bzw. 77 %). Lehre: Seit dem 20.11. liegen die Karussells bei 260 bis 340 Reichweite, der Reel vom 25.11. mit 480 darüber. Preis- und Rechenthemen (Pakete, Gästezahl, Sparen) liegen vor reinen Produkt-Slides ("Kennt ihr schon ..."). Deshalb ab KW50: je Woche ein Reel, je Woche ein Preis- oder Rechenthema, Titel-Slide mit Foto über die ganze Slide statt Foto im Kasten.
 

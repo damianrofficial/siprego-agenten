@@ -81,6 +81,14 @@ Technik, soweit von außen sichtbar: WordPress, Cache-Plugin WP Rocket, Yoast SE
 
 ## Offene Wünsche und Punkte
 
+- Widersprüche auf den Catering-Seiten, gefunden 10.12.2026 (Social-Catering-Agent, vom Manager am Bildschirmfoto und im Code geprüft). Welche Angabe gilt, entscheidet Damian; danach ist das eine Änderung für den Web-Agenten oder die lokale Sitzung:
+  1. Firmen-Catering: Der Seitentext nennt 95 € mit Dessert und 115 € mit Trüffelpasta und Dessert, der Konfigurator zeigt 95 € Antipasti, Pizza & Pasta und 115 € Antipasti, Pizza, Pasta & Dessert. Dazu "Bitte wählt zuerst ein Paket." auf der Sie-Seite und ein Hochzeitsfoto im ersten Paket.
+  2. Veganer Käse: Seite 4 € pro Person, Konfigurator "Preis auf Nachfrage".
+  3. Konfigurator Pizza-Catering: "Du sparst 15 € pro Person" statt ihr.
+  4. "in 3 Minuten" (Schritt 01) gegen "Preis in 2 Minuten berechnen" (Button).
+  5. Stromanschluss an drei Stellen verschieden angegeben.
+- Seit dem Umbau vom 08.12.2026 kommt keine neue Zeile im Google Sheet der Catering-Anfragen an (letzter Eingang 07.12. 22:35, geprüft 10.12. 08:39). Ob Anfragen in Fluent Forms und Pipedrive ankommen, prüft Damian. Wenn ja: Übergabe ans Sheet neu verbinden.
+
 - Überschrift /pizza-catering/ trennt mitten im Wort ("Italienisches Cate-ring" am Desktop, "Ca-tering" am Handy), gesehen 08.12.2026. Erste Änderung für den Web-Agenten, sobald Code und Auslieferung stehen (Silbentrennung für die Überschrift abschalten).
 - Nur am Handy: Messaufruf von WP Rocket wird mit 403 abgewiesen (Konsolenfehler, für Besucher unsichtbar). Für die lokale Sitzung: Regel anpassen oder Messung abschalten.
 - Cookie-Einwilligung: Damian prüft einmal im privaten Fenster, ob das Banner kommt (aus der Cloud nicht prüfbar).
