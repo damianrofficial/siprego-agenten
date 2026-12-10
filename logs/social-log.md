@@ -1485,3 +1485,13 @@ Auftrag Damian über den Manager (01.12.): "Hast du noch Content zum posten? Fal
 - Metricool: Entwurf aktualisiert, bleibt draft true, Fr 11.12.2026 18:00, nur Instagram, neue ID 462010379 (vorher 461328210, uuid 7963460758955641398), zurückgelesen: 7 Medien, draft true. Caption unverändert. Alt-Texte an die sieben Slides angepasst (Alt-Text Slide 6 nennt den Button-Text nicht mehr, beim nächsten Update ergänzen).
 - Offen: Slide 6 und Slide 7 nennen beide "Link in der Bio" (6 als Einladung, 7 als Bestellweg in drei Schritten). Teigruhe weiter "48 Stunden" (Shop nennt 48 bis 72 Stunden), Klärung bei Damian steht aus.
 - Lokal: Scratchpad cta/out/ (7 Slides und uebersicht-contemporanea-karussell-v3.jpg), Skript cta/code/v3.py.
+
+## Lauf Do 10.12.2026 18:06, Modus AENDERUNG: TikTok-Nachzug (Donnerstags-Routine)
+
+### TikTok-Nachzug, Stand Do 10.12.2026 18:10 (Zeitraum 26.11. bis 10.12.)
+
+- Metricool Analytics Instagram-Reels (IGRE02, IGRE03, IGRE06): 17 Reels (#20 und #21 Do 26.11., #23 Fr 27.11., #24 Sa 28.11., #25 So 29.11., Trial A3 und B4 Mi 02.12., #26 Mi 02.12., Home of Arancini Do 03.12., #27 und Wild West Fr 04.12., Arancini Sizilien und #28 Sa 05.12., #29 und Füllung So 06.12., #30 und #31 Mi 09.12.). Dazu im Planer als veröffentlicht: #22 (Sa 28.11., auf Instagram archiviert) und #32 von heute 09:00 (https://www.instagram.com/reel/DgwrkRNyDaw/, in Analytics um 18:10 noch nicht sichtbar).
+- Abgleich über den Link: Alle 17 Links stehen im Metricool-Planer als Agent-Post (publicUrl identisch). Kein manuelles Reel von Damian. Feed-Posts (IGPO): nur Karussell 09.12. und Foto Sucuk 03.12., beide vom Agenten, kein Video.
+- TikTok (TKPO02, TKPO03, TKPO05): 16 Videos im Zeitraum in Analytics, dazu #32 von heute laut Planer veröffentlicht. Jedes Agent-Reel steht mit gleicher Nummer oder gleichem Motiv auf TikTok, außer den zwei Trial Reels (bleiben nur auf Instagram).
+- Ergebnis: nichts nachzuziehen, nichts eingeplant, kein "Datei fehlt". Kein Post angefasst, kein Upload. Entwürfe 462010379, 457854464 und 457854436 unverändert Entwurf.
+- Einschränkung: Analytics zeigt Reels mit Verzug (heutiges #32 fehlt noch). Ein manuelles Reel von heute wäre deshalb erst am Samstag sichtbar.
