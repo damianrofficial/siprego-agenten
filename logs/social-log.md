@@ -1495,3 +1495,22 @@ Auftrag Damian über den Manager (01.12.): "Hast du noch Content zum posten? Fal
 - TikTok (TKPO02, TKPO03, TKPO05): 16 Videos im Zeitraum in Analytics, dazu #32 von heute laut Planer veröffentlicht. Jedes Agent-Reel steht mit gleicher Nummer oder gleichem Motiv auf TikTok, außer den zwei Trial Reels (bleiben nur auf Instagram).
 - Ergebnis: nichts nachzuziehen, nichts eingeplant, kein "Datei fehlt". Kein Post angefasst, kein Upload. Entwürfe 462010379, 457854464 und 457854436 unverändert Entwurf.
 - Einschränkung: Analytics zeigt Reels mit Verzug (heutiges #32 fehlt noch). Ein manuelles Reel von heute wäre deshalb erst am Samstag sichtbar.
+
+## Lauf Do 10.12.2026 20:12, Modus AENDERUNG: Ungeschnitten #34 aus Damians neuem Clip, fest für Fr 11.12. 11:30
+
+- Auftrag über den Manager, Damian wörtlich (10.12.2026 abends): "Neues Video hochgeladen. Ungeschnitten für 11:30" und "Caption Idee: Kaum hat der Tag begonnen schon 32 Pizzen zu machen 😱".
+- Rohclip: ID 6590 IMG_0538.mov (https://siprego.de/wp-content/uploads/2026/12/IMG_0538.mov, 11,1 s, 3840x2160 mit rotation -90, also hochkant, 63 MB, Originalton mean -34,8 dB). Kontaktbogen mit 3 Bildern je Sekunde angesehen.
+- Inhalt: leere Pizzakartons am Pass, Schwenk über rund 15 belegte und vorbereitete Böden in zwei Reihen auf dem Marmor, weiter zur Bon-Leiste mit vier Bons und dem Kassen-Tablet an der Theke, zurück zum Pizzaiolo mit roter Schürze und Kappe, der Käse auf die Böden streut. Passt zur Caption-Idee (viele Bestellungen am Morgen). Die Zahl 32 ist im Bild nicht nachzählbar, sie stammt von Damian.
+- Personen: nur Team (Pizzaiolo; hinter dem Tablet kurz eine Person im dunklen Shirt hinter der Theke, Gesicht verdeckt). Keine Gäste.
+- Schrift: Bons in der Posting-Version auf doppelte Größe vergrößert geprüft: einzelne Pizzanamen zu erahnen, Kopfzeilen (Name, Adresse, Telefon) nicht lesbar. Tablet zeigt Bestellspalten mit Pizzanamen, keine Kundennamen erkennbar. Menü-Bildschirme im Hintergrund unscharf.
+- Posting-Version: ganzer Clip, kein Schnitt, kein Zoom, 1080x1920, H.264, 30 fps, crf 20, keine Schrift, keine Musik, Ton plus 11 dB mit Limiter (mean -23,0 dB). Upload Status 201, JSON: ID 6591, https://siprego.de/wp-content/uploads/2026/12/siprego-ungeschnitten-34-32-pizzen-2026-12-11-reel.mp4 (11,1 s, 15 MB).
+- Nummer: Die Nummer steht nur in Caption und TikTok-Titel (nichts eingebrannt). Das neue Reel ist #34, das Reel vom Mi 16.12. wurde auf #35 umgestellt.
+- Metricool, alles draft false, autoPublish true, PENDING, um 20:30 zurückgelesen:
+  - NEU Fr 11.12.2026 11:30 Ungeschnitten #34: Instagram Reel 462917560 (uuid 4845672517064019612), TikTok 462917672 (uuid 6551084123367294692), Cover 3000 ms.
+  - Mi 16.12.2026 09:00 von #34 auf #35 (nur Caption und TikTok-Titel, Datei 6499, Termin und Cover unverändert): Instagram 462917738 (vorher 460654159), TikTok 462917795 (vorher 460654194).
+  - Unverändert: Fr 11.12. 09:00 Ungeschnitten #33 (460655024, 460655088), Karussell-Entwurf 462010379 (draft true). Wolt-Entwürfe nicht angefasst.
+- Instagram-Caption #34: "Kaum hat der Tag begonnen, schon 32 Pizzen zu machen 😱 / Ungeschnitten #34 / Wir posten so lange ungeschnittene Clips, bis wir viral gehen. 👏🏼 / Heute von 11 bis 23 Uhr offen. Abholen, liefern lassen oder vorbeikommen: Bestellen über den Link in der Bio, im Siprego Shop 10 % günstiger als bei Lieferando. / 📍 Hessenbachstr. 1, Augsburg-Pfersee / ☎️ 0821 20817218 / #siprego #augsburg #augsburgcity #pizzacontemporanea #pizzaaugsburg #pfersee"
+- TikTok-Caption #34: "Kaum hat der Tag begonnen, schon 32 Pizzen zu machen 😱 Ungeschnitten #34. Wir posten so lange ungeschnittene Clips, bis wir viral gehen. Heute 11 bis 23 Uhr offen. #siprego #augsburg #pizza #pizzeria", Titel "Ungeschnitten #34".
+- Gesperrt: 6590 und 6591 bis 22.01.2027. Nächste freie Ungeschnitten-Nummer: #36.
+- Am Fr 11.12. laufen damit zwei Reels (09:00 #33, 11:30 #34), dazu liegt das Karussell für 18:00 als Entwurf.
+- Lokal: Scratchpad out/ (Posting-Version, Kontaktbögen, Standbilder).
