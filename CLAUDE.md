@@ -22,6 +22,7 @@ Repo der automatisierten Marketing-Agenten der Siprego GbR (Pizza Contemporanea 
 | --- | --- | --- |
 | `playbooks/newsletter.md` | Öffnungszeiten, Produkte, Preise, Rabattcodes, Segmente, Versandmodus, Notizen von Damian. Faktenquelle auch für Social und Ads | Newsletter-Agent ergänzt, Manager trägt Damians Entscheidungen ein |
 | `playbooks/social.md` | Kanäle, Mediathek, Rohmaterial, Musik, Ausrichtung, Rhythmus, Freigabe | Social-Agent ergänzt, Manager trägt Entscheidungen ein |
+| `playbooks/archiv/` | Wörtlich ausgelagerte alte Stand-Zeilen aus den Playbooks (seit 10.12.2026, Damian: "Playbook kürzen"). Nur zum Nachschlagen, gültig ist immer das Playbook | nur der Manager |
 | `playbooks/social-catering.md` | Catering: Kanäle, CI der Landingpage, Fakten, Themenliste, Bildbestand, Freigabe | Social-Catering-Agent ergänzt, Manager trägt Entscheidungen ein |
 | `playbooks/social-design.md` | Design für Statics und Static-Ads | selten |
 | `playbooks/social-hook-stil.md` | Text-Hook für Reels (nur noch Ausnahme) | selten |
