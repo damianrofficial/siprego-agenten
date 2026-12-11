@@ -309,3 +309,13 @@ Erster Lauf 09.11.2026 20:55, Zeitraum 26.10. bis 09.11. Quelle: Metricool Analy
 - Gesperrt: 6590 und 6591 bis 22.01.2027. Nächste freie Ungeschnitten-Nummer: #36.
 - Am Fr 11.12. laufen damit zwei Reels (09:00 #33, 11:30 #34), dazu liegt das Karussell für 18:00 als Entwurf.
 - Lokal: Scratchpad out/ (Posting-Version, Kontaktbögen, Standbilder).
+
+## Lauf Fr 11.12.2026 08:45, Modus AENDERUNG: Karussell Contemporanea fest eingeplant
+
+- Auftrag über den Manager, Damian wörtlich (11.12.2026 vormittags, nach erneuter Vorschau der Fassung v3): "einplanen".
+- Vorab geprüft: Termin Fr 11.12. 18:00 liegt in der Zukunft (Lauf 08:45). Am selben Tag fest: 09:00 Ungeschnitten #33 (460655024, 460655088), 11:30 Ungeschnitten #34 (462917560, 462917672), nicht angefasst. Abstand zum Karussell 6,5 Stunden.
+- updateScheduledPost auf 462010379 (uuid 7963460758955641398): nur draft von true auf false, autoPublish true. Caption, sieben Bilder, Reihenfolge, Alt-Texte, Termin unverändert übernommen.
+- Neue ID 463537775 (uuid gleich). Zurückgelesen per getScheduledPosts: draft false, Instagram PENDING, 18:00 Europe/Berlin, Typ POST, 7 Medien in unveränderter Reihenfolge, 7 Alt-Texte, Caption Zeile 1 "Was ist eigentlich eine Pizza Contemporanea?".
+- Sperre: 6437 (Standbilder), 6185, 6410 bis 22.01.2027. 6410 steckt weiter in den Wolt-Entwürfen 457854464 und 457854436 (nicht angefasst, bleiben Entwurf).
+- Offen wie bisher: Caption und Slide 5 nennen "48 Stunden Teigruhe", der Shop 48 bis 72 Stunden (unverändert gelassen, Auftrag ohne Textänderung).
+- Am Fr 11.12. laufen damit drei Posts (09:00, 11:30, 18:00).

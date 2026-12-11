@@ -140,13 +140,15 @@ Daraus die Regeln:
 
 Gekürzt am 10.12.2026 (Damian: "Playbook kürzen"). Alle früheren STAND-Zeilen stehen wörtlich in `playbooks/archiv/social-posts-bis-2026-12-10.md`. Das Archiv nur öffnen, wenn eine alte Metricool-ID, ein alter Stand oder die Herkunft einer Datei gebraucht wird. Neue STAND-Zeilen kommen wie bisher direkt unter diesen Absatz. Aufräumen (alte Zeilen ins Archiv, Sperren in die Sperrliste) macht der Manager, nicht der Agent.
 
+STAND Fr 11.12.2026 08:45 (Social-Agent, Modus AENDERUNG, Freigabe Damian über Manager: "einplanen"): Karussell "Was ist eine Pizza Contemporanea?" v3 fest eingeplant, Fr 11.12. 18:00, nur Instagram, Typ POST, sieben Bilder (Mediathek 6583 bis 6589), draft false, autoPublish true. Alte ID 462010379, neue ID 463537775 (uuid 7963460758955641398). Zurückgelesen: Status PENDING, 7 Medien in unveränderter Reihenfolge, 7 Alt-Texte, Caption unverändert ("Was ist eigentlich eine Pizza Contemporanea?"). Sperre für 6437 (Standbilder), 6185 und 6410 jetzt bis 22.01.2027.
+
 ### Aktueller Plan (Stand Do 10.12.2026 20:30)
 
 | Termin | Post | Dateien (Roh / Posting) | Instagram | TikTok | Status |
 | --- | --- | --- | --- | --- | --- |
 | Fr 11.12. 09:00 | Ungeschnitten #33 (Pizzen belegen, Schaufel, Ofen) | 6570 / 6573 | 460655024 | 460655088 | FEST |
 | Fr 11.12. 11:30 | Ungeschnitten #34 (Zeile 1 von Damian: "Kaum hat der Tag begonnen, schon 32 Pizzen zu machen 😱"; die 32 stammt von Damian, nichts dazuschreiben) | 6590 / 6591 | 462917560 | 462917672 | FEST |
-| Fr 11.12. 18:00 | Karussell "Was ist eine Pizza Contemporanea?" v3, sieben Slides (Mediathek 6583 bis 6589) | Fotos 6437 (Standbilder), 6185, 6410 | 462010379 | keins | ENTWURF, Frist am 10.12. 18:00 ohne Antwort abgelaufen, geht NICHT raus; fest nur auf Damians Stichwort "Karussell einplanen" |
+| Fr 11.12. 18:00 | Karussell "Was ist eine Pizza Contemporanea?" v3, sieben Slides (Mediathek 6583 bis 6589) | Fotos 6437 (Standbilder), 6185, 6410 | 463537775 (vorher Entwurf 462010379) | keins | FEST seit 11.12. 08:45 (Damian: "einplanen") |
 | Sa 12.12. 10:00 | Wild West, zweites Reel ("Noch elf Tage", "Ab 15,90 €", "Heute von 14 bis 23 Uhr offen."; bei Verschiebung Zahl der Tage anpassen) | 6482 / 6500 | 459826071 | 459826089 | FEST |
 | So 13.12. 09:00 | Arancini zu Santa Lucia (gespiegelter Repost von Ungeschnitten #9) | 6073 / 6497 | 459825063 | 459825080 | FEST |
 | Mi 16.12. 09:00 | Ungeschnitten #35 (Pizza aufs Brett) | 6447 / 6499 | 462917738 | 462917795 | FEST |
@@ -187,7 +189,7 @@ Gekürzt am 10.12.2026 (Damian: "Playbook kürzen"). Alle früheren STAND-Zeilen
 | 23.01.2027 | 6482, 6500 (Wild West) | ohnehin nur bis 23.12. nutzbar |
 | 24.01.2027 | 6073, 6497 | kein zweiter Repost |
 | 27.01.2027 | 6447, 6499 | |
-| bei Veröffentlichung, dann 6 Wochen | 6437 (Standbilder), 6185, 6410 | stecken im Karussell Contemporanea; 6410 auch in den Wolt-Entwürfen |
+| 22.01.2027 | 6437 (Standbilder), 6185, 6410 | Karussell Contemporanea, fest für Fr 11.12. 18:00 (463537775); 6410 steckt weiter in den Wolt-Entwürfen 457854464, 457854436, die nicht rausgehen |
 
 ### Feste Hinweise aus den bisherigen Posts
 
