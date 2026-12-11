@@ -140,22 +140,32 @@ Daraus die Regeln:
 
 Gekürzt am 10.12.2026 (Damian: "Playbook kürzen"). Alle früheren STAND-Zeilen stehen wörtlich in `playbooks/archiv/social-posts-bis-2026-12-10.md`. Das Archiv nur öffnen, wenn eine alte Metricool-ID, ein alter Stand oder die Herkunft einer Datei gebraucht wird. Neue STAND-Zeilen kommen wie bisher direkt unter diesen Absatz. Aufräumen (alte Zeilen ins Archiv, Sperren in die Sperrliste) macht der Manager, nicht der Agent.
 
+STAND Fr 11.12.2026 18:30 (Social-Agent, Modus AENDERUNG, Damian: "Neue Inhalte hochgeladen." und "Ein Video bereits manuell gepostet"): Neue Uploads 6592 bis 6598 gesichtet (alle Videos hochkant, rotation -90, keine Gäste). Damians manueller Instagram-Post von heute 18:14 ist Clip 6592 (IMG_0551.mov), Reel https://www.instagram.com/reel/Dg0O7fztw_F/ ("Wir lieben Pizza ❤️", ohne Ungeschnitten-Nummer), erkannt über die Meta-Mediathek (Länge 10,83 s gleich, Bild für Bild gleich). Auf TikTok nachgezogen am So 13.12. 13:00 (464245885, Datei 6601). Neu fest (draft false, autoPublish true, PENDING, zurückgelesen): Sa 12.12. 10:00 #35 Ofen (6594 / 6599; 464245748, 464245780), Mi 16.12. 09:00 #36 Rucola im Karton (6595 / 6600; 464245822, 464245855), Do 17.12. 09:00 #37 Belegen und Ofen (6598 / 6602; 464249625, 464249694), Fr 18.12. 09:00 #38 Ofen und Kartons (6593 / 6603; 464249760, 464249827). Verschoben: Wild West Sa 12.12. von 10:00 auf 17:00, Caption unverändert (464245310, 464245335; vorher 459826071, 459826089); bisheriges #35 (6447 / 6499) von Mi 16.12. 09:00 auf Sa 19.12. 10:00 als #39 mit Samstags-Öffnungszeile (464246108, 464246130; vorher 462917738, 462917795). Fotos 6596 und 6597 nicht eingeplant (frei). Nächste freie Nummer #40.
+
 STAND Fr 11.12.2026 08:45 (Social-Agent, Modus AENDERUNG, Freigabe Damian über Manager: "einplanen"): Karussell "Was ist eine Pizza Contemporanea?" v3 fest eingeplant, Fr 11.12. 18:00, nur Instagram, Typ POST, sieben Bilder (Mediathek 6583 bis 6589), draft false, autoPublish true. Alte ID 462010379, neue ID 463537775 (uuid 7963460758955641398). Zurückgelesen: Status PENDING, 7 Medien in unveränderter Reihenfolge, 7 Alt-Texte, Caption unverändert ("Was ist eigentlich eine Pizza Contemporanea?"). Sperre für 6437 (Standbilder), 6185 und 6410 jetzt bis 22.01.2027.
 
-### Aktueller Plan (Stand Do 10.12.2026 20:30)
+### Aktueller Plan (Stand Fr 11.12.2026 18:30)
 
 | Termin | Post | Dateien (Roh / Posting) | Instagram | TikTok | Status |
 | --- | --- | --- | --- | --- | --- |
 | Fr 11.12. 09:00 | Ungeschnitten #33 (Pizzen belegen, Schaufel, Ofen) | 6570 / 6573 | 460655024 | 460655088 | FEST |
 | Fr 11.12. 11:30 | Ungeschnitten #34 (Zeile 1 von Damian: "Kaum hat der Tag begonnen, schon 32 Pizzen zu machen 😱"; die 32 stammt von Damian, nichts dazuschreiben) | 6590 / 6591 | 462917560 | 462917672 | FEST |
 | Fr 11.12. 18:00 | Karussell "Was ist eine Pizza Contemporanea?" v3, sieben Slides (Mediathek 6583 bis 6589) | Fotos 6437 (Standbilder), 6185, 6410 | 463537775 (vorher Entwurf 462010379) | keins | FEST seit 11.12. 08:45 (Damian: "einplanen") |
-| Sa 12.12. 10:00 | Wild West, zweites Reel ("Noch elf Tage", "Ab 15,90 €", "Heute von 14 bis 23 Uhr offen."; bei Verschiebung Zahl der Tage anpassen) | 6482 / 6500 | 459826071 | 459826089 | FEST |
+| Fr 11.12. 18:14 | Manuell von Damian: "Wir lieben Pizza ❤️" (Teiglinge, Belegen, Ofen; keine Ungeschnitten-Nummer), https://www.instagram.com/reel/Dg0O7fztw_F/ | 6592 / 6601 | manuell | siehe So 13.12. 13:00 | VERÖFFENTLICHT |
+| Sa 12.12. 10:00 | Ungeschnitten #35 (Pizza dreht im Ofen, Rand geht auf, 12 s) | 6594 / 6599 | 464245748 | 464245780 | FEST seit 11.12. 18:22 |
+| Sa 12.12. 17:00 | Wild West, zweites Reel ("Noch elf Tage", "Ab 15,90 €", "Heute von 14 bis 23 Uhr offen."; am 11.12. nur die Uhrzeit von 10:00 verschoben, gleicher Tag, Text unverändert) | 6482 / 6500 | 464245310 | 464245335 | FEST |
 | So 13.12. 09:00 | Arancini zu Santa Lucia (gespiegelter Repost von Ungeschnitten #9) | 6073 / 6497 | 459825063 | 459825080 | FEST |
-| Mi 16.12. 09:00 | Ungeschnitten #35 (Pizza aufs Brett) | 6447 / 6499 | 462917738 | 462917795 | FEST |
+| So 13.12. 13:00 | TikTok-Nachzug von Damians manuellem Reel "Wir lieben Pizza" | 6592 / 6601 | keins | 464245885 | FEST |
+| Mi 16.12. 09:00 | Ungeschnitten #36 (Rucola, Käse, Öl auf die Pizza im Karton, 20 s) | 6595 / 6600 | 464245822 | 464245855 | FEST seit 11.12. 18:22 |
+| Do 17.12. 09:00 | Ungeschnitten #37 (Belegen, Schaufel, Ofen, 53 s) | 6598 / 6602 | 464249625 | 464249694 | FEST seit 11.12. 18:25 |
+| Fr 18.12. 09:00 | Ungeschnitten #38 (Pizza aus dem Ofen in den Karton, Ofen, 51 s) | 6593 / 6603 | 464249760 | 464249827 | FEST seit 11.12. 18:25 |
+| Sa 19.12. 10:00 | Ungeschnitten #39 (Pizza aufs Brett; bis 11.12. als #35 für Mi 16.12. geplant) | 6447 / 6499 | 464246108 | 464246130 | FEST |
 | ohne Termin | Wolt-Start, Story (6506) und Beitrag (6505), Fassung mit Logo | Foto 6410 | 457854464, 457854436 | keins | ENTWURF, gehen NICHT raus, bis Damian "Wolt posten" sagt |
 
 - Veröffentlicht in KW50: Mi 09.12. 09:00 Ungeschnitten #30 (6475 / 6478; 459824952, 459824970), Mi 12:00 Karussell "Unsere 1-Sterne-Bewertungen." (Slides 6563 bis 6569; 460426568, als Anzeige vom Ads-Agenten beworben), Mi 17:30 Ungeschnitten #31 Teig fliegt (6571 / 6572; 460654901, 460654950), Do 10.12. 09:00 Ungeschnitten #32 Ofen und Schere (6448 / 6498; 460653881, 460653898).
-- Nächste freie Ungeschnitten-Nummer: #36. Vor jedem neuen Ungeschnitten-Post die letzte Nummer in Metricool Analytics (IGRE03) prüfen, weil Damian selbst weiterzählt. Dateinamen in der Mediathek tragen teils andere Nummern (6572 "33", 6573 "34", 6498 "31", 6499 "32"); maßgeblich ist die Nummer in Caption und TikTok-Titel.
+- Veröffentlicht am Fr 11.12.: 09:00 #33 (https://www.instagram.com/reel/DgzQVTwBG16/), 11:30 #34 (DgzhPI5BvNg), 18:00 Karussell Contemporanea (https://www.instagram.com/p/Dg0PMk_DbCh/), 18:14 manuelles Reel von Damian (Dg0O7fztw_F, Datei 6592).
+- Einstufung KW51 (Lauf 11.12. abends): stark #36 Rucola im Karton (Hände am Produkt ab Sekunde 0, Nahaufnahme der fertigen Pizza); mittel #37 Belegen und Ofen (gleiches Format wie #33, das am 11.12. nach 10 Stunden die meisten Likes der Woche hatte), #38 Ofen und Kartons (Nahaufnahme ab 14 s, unruhiger Einstieg, lange Ofen-Passage), #39 Pizza aufs Brett, #35 Ofen dreht (Rand geht auf, 12 s, kein Handgriff). Für So 20.12. ist noch nichts geplant, kein freier Clip mehr übrig. Der Montagslauf 14.12. übernimmt Mi bis Sa wie eingeplant und plant nur noch So 20.12. und zweite Slots.
+- Nächste freie Ungeschnitten-Nummer: #40. Vor jedem neuen Ungeschnitten-Post die letzte Nummer in Metricool Analytics (IGRE03) prüfen, weil Damian selbst weiterzählt. Dateinamen in der Mediathek tragen teils andere Nummern (6572 "33", 6573 "34", 6498 "31", 6499 "32"); maßgeblich ist die Nummer in Caption und TikTok-Titel.
 - Einstufung KW50 nach der STÄRKE-REGEL: stark #31 Teig fliegt, #32 Ofen und Schere, Santa Lucia; mittel #33 Belegen, #35 Pizza aufs Brett; schwach Wild West. Für KW51 fehlt starkes Material für Do 17.12. und Fr 18.12.
 - Alte Entwürfe in Metricool, gehen nicht raus (nichts löschen): 447291308, 447291395, 447291440, 447291469, 441354977, 441354999.
 
@@ -188,7 +198,12 @@ STAND Fr 11.12.2026 08:45 (Social-Agent, Modus AENDERUNG, Freigabe Damian über 
 | 22.01.2027 | 6570, 6573; 6590, 6591 | |
 | 23.01.2027 | 6482, 6500 (Wild West) | ohnehin nur bis 23.12. nutzbar |
 | 24.01.2027 | 6073, 6497 | kein zweiter Repost |
-| 27.01.2027 | 6447, 6499 | |
+| 30.01.2027 | 6447, 6499 | seit 11.12. auf Sa 19.12. verschoben (vorher bis 27.01.2027) |
+| 22.01.2027 | 6592, 6601 (IMG_0551, manuelles Reel "Wir lieben Pizza" vom 11.12.) | TikTok-Nachzug So 13.12. |
+| 23.01.2027 | 6594, 6599 (IMG_0554, #35) | |
+| 27.01.2027 | 6595, 6600 (IMG_0555, #36) | |
+| 28.01.2027 | 6598, 6602 (IMG_0548, #37) | |
+| 29.01.2027 | 6593, 6603 (IMG_0552, #38) | |
 | 22.01.2027 | 6437 (Standbilder), 6185, 6410 | Karussell Contemporanea, fest für Fr 11.12. 18:00 (463537775); 6410 steckt weiter in den Wolt-Entwürfen 457854464, 457854436, die nicht rausgehen |
 
 ### Feste Hinweise aus den bisherigen Posts
@@ -203,6 +218,7 @@ STAND Fr 11.12.2026 08:45 (Social-Agent, Modus AENDERUNG, Freigabe Damian über 
 - Wild West: Special nur bis 23.12.2026, ab 24.12. nirgends mehr bewerben. Vor jedem Wild-West- oder Inferno-Post den Shop prüfen.
 - Reposts: Repostbar ist nichts mehr, bis Damian alte Originale hochlädt. Verworfen wegen Schrift nach dem Spiegeln: 6078 und 6072; 6092 und 6183 nicht geprüft.
 - Freies Rohmaterial (Stand 10.12.2026): 6406 (Teig im Behälter, Glutenfäden, 8,2 s, bisher nur B-Roll in den Anzeigen-Varianten), 6324 (Foto Inferno vor der Fassade, Reserve).
+- Neu frei seit 11.12.2026 (Fotos von Damian, 1920x2560, scharf, nur Team): 6597 IMG_0549-scaled.jpeg (https://siprego.de/wp-content/uploads/2026/12/IMG_0549-scaled.jpeg) und 6596 IMG_0550-scaled.jpeg (https://siprego.de/wp-content/uploads/2026/12/IMG_0550-scaled.jpeg): Behälter mit aufgegangenen Teiglingen im Vordergrund, dahinter der Pizzaiolo am Ofen (6597 von hinten, 6596 im Profil mit Schaufel, besser). Dieselbe Szene wie der Anfang von Damians manuellem Reel vom 11.12. Nicht eingeplant (Feed-Fotos bisher 150 bis 280 Reichweite); geeignet für Teig-Karussell, Dough diary, Story oder Hintergrund eines Statics. Bei 4:5 bleibt der Pizzaiolo im Bild.
 - Anzeigen-Material "Beste Pizza in Augsburg" (01. und 02.12.2026): gültig sind A3 und B4, ohne Text 6451 und 6452, mit Text 6455 und 6456 (liefen am Mi 02.12. 11:00 als Instagram Trial Reels 450624626 und 450624661, nur Nicht-Follower, kein TikTok). Überholt: 6438, 6439, 6443, 6449, 6450. Rohmaterial 6431 bis 6437. Nicht als organischen Post einplanen, solange Damian es nicht sagt. Damian 01.12.: "Alle Menschen in den Aufnahmen haben zugestimmt" (gilt für diese Uploads, nicht automatisch für ältere Dateien).
 - Lehren aus KW47 und KW48 (vor der ZEIT-REGEL vom 08.12.): Reels brachten 1.500 bis 1.900 Reichweite, Feed-Bilder und Statics 150 bis 280; keine Lückenfüller.
 
@@ -213,7 +229,7 @@ Damian wörtlich: "der social media agent muss außerdem regelmäßig prüfen, o
 1. Wann: bei jedem Lauf (WOCHENPLAN, AENDERUNG) und wenn der Manager den Agenten täglich dafür aufruft.
 2. Finden: Instagram-Reels der letzten 14 Tage aus Metricool Analytics lesen (Netzwerk instagram, Connector reels: IGRE02 Datum mit Uhrzeit in UTC, IGRE03 Text, IGRE06 Link; zusätzlich Connector posts IGPO02, IGPO03, IGPO06, IGPO07 für den Typ). Mit den vom Agenten angelegten Posts vergleichen (Social-Log, Metricool-Planer per getScheduledPosts, dort stehen auch veröffentlichte Posts mit publicUrl). Ein Reel, das nicht vom Agenten stammt, ist ein manueller Post von Damian. Nur Videos (Reels); Fotos und Karussells werden nicht nachgezogen.
 3. Prüfen, ob es schon auf TikTok @siprego ist: TikTok-Videos aus Metricool Analytics (Netzwerk tiktok, Connector posts: TKPO02, TKPO03, TKPO05) und TikTok-Posts im Planer, Abgleich über gleiche Caption-Nummer (z. B. "Ungeschnitten #10") oder gleichen Tag und gleiches Motiv. Damian kann auch selbst auf TikTok gepostet haben. Im Zweifel nicht posten und melden.
-4. Datei beschaffen: zuerst WordPress-Mediathek (siprego-upload-*, Motiv per Kontaktbogen prüfen); nur wenn die Datei eindeutig dasselbe Video ist. Sonst die Medien-URL aus Metricool Analytics per curl. Nie eine Fassung mit Instagram-Wasserzeichen. Stand 09.11.2026: Metricool Analytics liefert für Reels nur das Vorschaubild (IGRE05), keine Video-URL, und die Instagram-Server (cdninstagram.com, instagram.com) sowie tiktok.com sind aus der Cloud-Umgebung gesperrt. Praktisch bleibt also nur die Mediathek.
+4. Datei beschaffen: zuerst WordPress-Mediathek (siprego-upload-*, Motiv per Kontaktbogen prüfen); nur wenn die Datei eindeutig dasselbe Video ist. Sonst die Medien-URL aus Metricool Analytics per curl. Nie eine Fassung mit Instagram-Wasserzeichen. Stand 09.11.2026: Metricool Analytics liefert für Reels nur das Vorschaubild (IGRE05), keine Video-URL, und die Instagram-Server (cdninstagram.com, instagram.com) sowie tiktok.com sind aus der Cloud-Umgebung gesperrt. Praktisch bleibt also nur die Mediathek. Nachtrag 11.12.2026: Der Meta-Connector (ads_get_ig_media, Werbekonto 301514571034752, Instagram-Konto siprego.pizza 17841437370330749, nur lesen) zeigt neue Reels sofort, mit Zeitstempel, Caption und Video-URL; die Video-URL (720x1280, Instagram-Fassung) ließ sich am 11.12. per curl laden und eignet sich zum Bildvergleich mit der Mediathek-Datei. Für den TikTok-Post weiter die Mediathek-Datei nehmen.
 5. Aufbereiten: Posting-Version wie für Raw-Reels (1080x1920, H.264, 30 fps, Originalton, kein Hook, keine Musik, wenn Damians Fassung keine hat). Upload als siprego-tiktok-THEMA-DATUM.mp4.
 6. TikTok-Caption kurz aus der Instagram-Caption ableiten (10 bis 40 Wörter, gleiche Nummer, keine neuen Fakten, 3 bis 5 Hashtags, kein Link) plus TikTok-Titel mit höchstens 60 Zeichen.
 7. Einplanen: als reiner TikTok-Post (providers tiktok, tiktokData mit title), fest eingeplant mit draft false (Damians Regel ist die Freigabe), autoPublish true. Nächster freier Slot zwischen 10:00 und 20:00, höchstens ein nachgezogenes Video pro Tag, mindestens 3 Stunden Abstand zu jedem geplanten Agent-Post auf TikTok oder Instagram, nicht Montag oder Dienstag vormittags.

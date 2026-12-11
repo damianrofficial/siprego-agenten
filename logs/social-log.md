@@ -319,3 +319,47 @@ Erster Lauf 09.11.2026 20:55, Zeitraum 26.10. bis 09.11. Quelle: Metricool Analy
 - Sperre: 6437 (Standbilder), 6185, 6410 bis 22.01.2027. 6410 steckt weiter in den Wolt-Entwürfen 457854464 und 457854436 (nicht angefasst, bleiben Entwurf).
 - Offen wie bisher: Caption und Slide 5 nennen "48 Stunden Teigruhe", der Shop 48 bis 72 Stunden (unverändert gelassen, Auftrag ohne Textänderung).
 - Am Fr 11.12. laufen damit drei Posts (09:00, 11:30, 18:00).
+
+## Lauf Fr 11.12.2026 18:16, Modus AENDERUNG: neue Uploads von Damian, manueller Post, KW51 mit starkem Material
+
+- Auftrag über den Manager, Damian wörtlich (11.12.2026 abends): "Neue Inhalte hochgeladen." und "Ein Video bereits manuell gepostet".
+- Mediathek per Einzelabfrage geprüft: neu 6592 bis 6598 (Upload 11.12. gegen 18:08, Autor Damian), 6599 bis 6612 gab es zu Beginn nicht. Alle Videos 3840x2160 mit rotation -90, also hochkant, H.264, 30 fps, gefilmt 11.12. 16:57 bis 17:07. Kontaktbögen über die volle Länge angesehen, Detailbilder bei Bildschirmen und Personen.
+
+| ID | Datei | Inhalt | Format | Gäste, Schrift | Stufe | Verwendung |
+| --- | --- | --- | --- | --- | --- | --- |
+| 6592 | IMG_0551.mov, 10,8 s | Behälter mit Teiglingen, Pizzaiolo (rote Schürze) belegt, Schwenk zum Ofen, Ofen öffnet | hochkant | keine Gäste; nichts Heikles lesbar | mittel | von Damian manuell gepostet, TikTok-Nachzug So 13.12. 13:00 |
+| 6593 | IMG_0552.mov, 50,9 s | Pizza auf der Schaufel aus dem Ofen in den Karton, Nahaufnahme Margherita im Karton (14 bis 17 s), danach lange am Ofen, am Ende Pizzen in Kartons | hochkant | keine Gäste; eine Person im dunklen Mantel hantiert mit Schaufel und Karton (Team, Gesicht nur angeschnitten); Kartonaufdruck siprego.de | mittel (Einstieg unruhig, lange Ofen-Passage) | #38 Fr 18.12. 09:00 |
+| 6594 | IMG_0554.mov, 12,4 s | Pizza auf dem Drehteller im Ofen auf Augenhöhe, kommt nah an die Kamera (3 bis 5 s), Rand geht auf | hochkant | nichts | mittel (scharf, Pizza groß, aber kein Handgriff) | #35 Sa 12.12. 10:00 |
+| 6595 | IMG_0555.mov, 20,4 s | Hände streuen Rucola auf die Pizza im Karton, dann Käsehobel, Öl aus der Flasche, Nahaufnahme der fertigen Pizza (16 bis 18 s), am Ende schaut der Pizzaiolo in die Kamera | hochkant | keine Gäste; Kartonaufdruck siprego.de und @siprego.pizza | stark (Bewegung am Produkt ab Sekunde 0) | #36 Mi 16.12. 09:00 |
+| 6598 | IMG_0548.mov, 52,9 s | Pizzaiolo belegt mehrere Böden, Schaufel, Ofen, zurück zum Belegtisch | hochkant | keine Gäste; Bestellmonitor und Bon-Leiste im Hintergrund, in 1080 nicht lesbar | mittel (wie #33) | #37 Do 17.12. 09:00 |
+| 6596 | IMG_0550-scaled.jpeg | Teiglinge im Behälter, Pizzaiolo im Profil am Ofen | Foto 1920x2560 | nur Team | gut als Foto, kein klarer Gewinn als Feed-Post | frei |
+| 6597 | IMG_0549-scaled.jpeg | gleiche Szene, Pizzaiolo von hinten | Foto 1920x2560 | nur Team | etwas schwächer als 6596 | frei |
+
+- Manueller Post: Instagram-Reel https://www.instagram.com/reel/Dg0O7fztw_F/, veröffentlicht 11.12. 18:14, Caption beginnt "Wir lieben Pizza ❤️", keine Ungeschnitten-Nummer. Metricool Analytics zeigte um 18:20 weder dieses Reel noch #33 und #34 von heute (Verzug). Gefunden über den Meta-Connector (ads_get_ig_media, nur lesen). Abgleich: Länge 10,83 s wie IMG_0551, Instagram-Fassung geladen und Bild für Bild (1 Bild je Sekunde) mit IMG_0551 verglichen, alle 11 Bilder gleich. Damit eindeutig 6592. Kein Planer-Post dazu, also manuell. Nummern der Reihe nicht betroffen.
+- Posting-Versionen (ganzer Clip, kein Schnitt, kein Zoom, 1080x1920, H.264, 30 fps, crf 20, keine Schrift, keine Musik, Ton plus 11 dB mit Limiter, bei 6594 plus 14 dB wegen leiser Aufnahme; Upload jeweils Status 201 mit JSON):
+  - 6599 https://siprego.de/wp-content/uploads/2026/12/siprego-ungeschnitten-35-ofen-dreht-2026-12-12-reel.mp4 (12,4 s, 12 MB, mean -23,9 dB)
+  - 6600 https://siprego.de/wp-content/uploads/2026/12/siprego-ungeschnitten-36-rucola-karton-2026-12-16-reel.mp4 (20,4 s, 20 MB, mean -22,3 dB)
+  - 6601 https://siprego.de/wp-content/uploads/2026/12/siprego-tiktok-wir-lieben-pizza-2026-12-13.mp4 (10,8 s, 12 MB, mean -24,1 dB)
+  - 6602 https://siprego.de/wp-content/uploads/2026/12/siprego-ungeschnitten-37-belegen-ofen-2026-12-17-reel.mp4 (52,9 s, 68 MB, mean -22,5 dB)
+  - 6603 https://siprego.de/wp-content/uploads/2026/12/siprego-ungeschnitten-38-ofen-karton-2026-12-18-reel.mp4 (50,9 s, 58 MB, mean -23,0 dB)
+- Metricool, alles draft false, autoPublish true, PENDING, um 18:26 per getScheduledPosts zurückgelesen (Termin, Datei, Caption, Cover):
+  - NEU Sa 12.12. 10:00 Ungeschnitten #35 (6599): Instagram 464245748, TikTok 464245780, Cover 3500 ms, "Heute von 14 bis 23 Uhr offen."
+  - Wild West Sa 12.12. von 10:00 auf 17:00, sonst unverändert ("Noch elf Tage" stimmt, gleicher Tag): Instagram 464245310 (vorher 459826071), TikTok 464245335 (vorher 459826089). Shop 11.12. 18:20: Wild West aktiv, ab 15,90 €.
+  - NEU So 13.12. 13:00 TikTok-Nachzug "Wir lieben Pizza" (6601): TikTok 464245885, Titel "Wir lieben Pizza", Abstand 4 Stunden zu Santa Lucia 09:00.
+  - NEU Mi 16.12. 09:00 Ungeschnitten #36 (6600): Instagram 464245822, TikTok 464245855, Cover 17500 ms, "Mittwoch offen, 11 bis 22 Uhr."
+  - NEU Do 17.12. 09:00 Ungeschnitten #37 (6602): Instagram 464249625, TikTok 464249694, Cover 46000 ms, "Heute von 11 bis 22 Uhr offen."
+  - NEU Fr 18.12. 09:00 Ungeschnitten #38 (6603): Instagram 464249760, TikTok 464249827, Cover 16000 ms, "Heute von 11 bis 23 Uhr offen."
+  - Bisheriges #35 (6499, Pizza aufs Brett) von Mi 16.12. 09:00 auf Sa 19.12. 10:00, jetzt #39 mit "Heute von 14 bis 23 Uhr offen.": Instagram 464246108 (vorher 462917738), TikTok 464246130 (vorher 462917795).
+  - Unverändert: So 13.12. 09:00 Santa Lucia (459825063, 459825080). Wolt-Entwürfe 457854464 und 457854436 nicht angefasst.
+- Begründung Samstag: Wild West ist schwach (erstes Wild-West-Reel 305 Reichweite), Ungeschnitten-Reels liegen bei 1.324 bis 3.103. Deshalb bekommt #35 den Morgenplatz, Wild West läuft am Nachmittag während der Öffnung. Mittwoch bekommt den einzigen starken Clip, Do und Fr die zwei langen Clips mit Team und Ofen.
+- Fotos 6596 und 6597 nicht eingeplant, als freies Material im Playbook vermerkt.
+- Gesperrt: 6592 und 6601 bis 22.01.2027, 6594 und 6599 bis 23.01.2027, 6595 und 6600 bis 27.01.2027, 6598 und 6602 bis 28.01.2027, 6593 und 6603 bis 29.01.2027, 6447 und 6499 jetzt bis 30.01.2027. Nächste freie Ungeschnitten-Nummer: #40.
+- Lokal: Scratchpad d11/ (raw/ Originale, out/ Posting-Versionen, cb/ Kontaktbögen, stand/ Standbilder).
+
+### TikTok-Nachzug, Stand Fr 11.12.2026 18:26
+
+| Instagram | Datum | Datei | Status |
+| --- | --- | --- | --- |
+| https://www.instagram.com/reel/Dg0O7fztw_F/ ("Wir lieben Pizza ❤️") | Fr 11.12. 18:14 | 6592 / 6601 | nachgezogen, TikTok 464245885, So 13.12. 13:00 |
+
+- Ob Damian dasselbe Video selbst auf TikTok gestellt hat, ließ sich nicht prüfen: Metricool Analytics zeigt TikTok-Videos erst ab Vortag (letzter Eintrag 10.12.). Sollte es dort schon stehen, den Post 464245885 vor So 13.12. 13:00 löschen.
