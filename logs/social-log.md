@@ -363,3 +363,14 @@ Erster Lauf 09.11.2026 20:55, Zeitraum 26.10. bis 09.11. Quelle: Metricool Analy
 | https://www.instagram.com/reel/Dg0O7fztw_F/ ("Wir lieben Pizza ❤️") | Fr 11.12. 18:14 | 6592 / 6601 | nachgezogen, TikTok 464245885, So 13.12. 13:00 |
 
 - Ob Damian dasselbe Video selbst auf TikTok gestellt hat, ließ sich nicht prüfen: Metricool Analytics zeigt TikTok-Videos erst ab Vortag (letzter Eintrag 10.12.). Sollte es dort schon stehen, den Post 464245885 vor So 13.12. 13:00 löschen.
+
+## Lauf Sa 12.12.2026 12:20, Modus AENDERUNG (Damian: "Neues Bild.")
+
+- Rohmaterial: Mediathek 6604, https://siprego.de/wp-content/uploads/2026/12/IMG_0560-scaled.jpeg (1920x2560). Zwei Teigballen auf dem Edelstahltisch, helle Wand, keine Personen. Im Original: Ölkanister mit Handelsmarke oben rechts, Mehlsäcke mit Aufdruck unten rechts, Messer rechts.
+- Zuschnitt: Ausschnitt x 0 bis 1188, y 40 bis 2152 (9:16), verkleinert auf 1080x1920 (Faktor 0,91, nichts hochskaliert, nichts retuschiert). Draußen: Ölkanister, Mehlsäcke, Messer, Messbecher, rechte Hälfte des hinteren Teigballens, unterste Tischkante. Vorderer Teigballen trägt das Bild, hinterer angeschnitten am rechten Rand.
+- Text (Pillow): "So fängt jede Pizza an." Bricolage Grotesque 800, 128 px, und "Heute von 14 bis 23 Uhr offen." Figtree 700, 50 px, beide Dunkelbraun #2A1A10 auf der hellen Wand (Wand im Textbereich Helligkeit im Mittel 177 von 255), Logomark 96 px rechts daneben. Textblock y 330 bis 674, also in der sicheren Zone. Kein Rot im Text (schlecht lesbar auf Foto).
+- Mediathek: ID 6605 https://siprego.de/wp-content/uploads/2026/12/siprego-story-teig-2026-12-12.jpg (Status 201, JSON).
+- Metricool: Instagram-Story Sa 12.12. 13:30, 465077746 (uuid -342310511058991270), ohne Caption, Alt-Text gesetzt, draft false, autoPublish true. Zurückgelesen 12:20: PENDING, Bild bei Metricool gleich der Datei (Abweichung im Mittel unter 2 von 255, nur JPEG).
+- Nicht angefasst: #35 10:00 (veröffentlicht, Dg18X3vtAx6), Wild West 17:00 (464245310, 464245335), Wolt-Entwürfe 457854464 und 457854436.
+- Sperre: 6604 und 6605 bis 23.01.2027. Vorschlag für Montagslauf 14.12. im Playbook: Teig-Karussell oder Foto-Post für So 20.12. aus 6596, 6597, 6604.
+- Lokal: Scratchpad story-2026-12-12/ (roh/, out/), Skript story-code/build.py.
