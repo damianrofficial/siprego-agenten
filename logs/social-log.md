@@ -374,3 +374,15 @@ Erster Lauf 09.11.2026 20:55, Zeitraum 26.10. bis 09.11. Quelle: Metricool Analy
 - Nicht angefasst: #35 10:00 (veröffentlicht, Dg18X3vtAx6), Wild West 17:00 (464245310, 464245335), Wolt-Entwürfe 457854464 und 457854436.
 - Sperre: 6604 und 6605 bis 23.01.2027. Vorschlag für Montagslauf 14.12. im Playbook: Teig-Karussell oder Foto-Post für So 20.12. aus 6596, 6597, 6604.
 - Lokal: Scratchpad story-2026-12-12/ (roh/, out/), Skript story-code/build.py.
+
+## Lauf Sa 12.12.2026 12:30, Modus AENDERUNG (Damian: zweite Story mit fertiger Pizza, "Before und After")
+
+- Gesichtet: 6324 (IMG_0260, Inferno ganz auf der Schaufel vor der Fassade, frei), 6358 (IMG_0356, Schaufenster ohne Pizza, ungeeignet), 6302 (IMG_0261, Inferno angeschnitten mit Hand, gesperrt bis 27.12.). Gewählt 6324: einzige freie ganze Pizza, nah, Rand gut sichtbar, eigenes Leuchtschild im Hintergrund.
+- Shop 12.12. 12:28: Inferno aktiv. Sortenname trotzdem nicht im Bild (Text als Paar zur Teig-Story).
+- Zuschnitt 1080x1920 aus 1440x1920 (x 130 bis 1210), keine Skalierung. Pizza vollständig, unten links ein Stück Hand am Schaufelstiel (im unteren Randbereich).
+- Obere Bildhälfte mit Dunkelbraun #2A1A10 abgedunkelt (92 % bis y 800, ausgeblendet bis y 1050, Pizza ab y 1210 unberührt). Grund: Creme-Text auf unruhiger Fassade lesbar machen (Helligkeit im Textbereich danach im Mittel 40 von 255) und das rote Schild des Nachbarlokals links (y 665 bis 755) unlesbar machen; es bleibt als schwacher roter Streifen sichtbar. Sonst nichts retuschiert.
+- Text: "Und so hört sie auf." (Bricolage 800, 128 px) und "Bestellen über den Link in der Bio." (Figtree 700, 50 px), Creme #F3F1EB, gleiche Positionen wie die Teig-Story, Logomark 96 px gleich.
+- Mediathek: ID 6606 https://siprego.de/wp-content/uploads/2026/12/siprego-story-pizza-2026-12-12.jpg (Status 201, JSON).
+- Metricool: Instagram-Story Sa 12.12. 13:32, 465084508 (uuid 6567477422771618640), draft false, autoPublish true. Zurückgelesen 12:29: PENDING, Bild bei Metricool gleich der Datei. Teig-Story 465077746 um 13:30 unverändert PENDING.
+- Sperre: 6324 und 6606 bis 23.01.2027.
+- Lokal: Scratchpad story2/ (roh/, out/), Skript story-code/build2.py.
