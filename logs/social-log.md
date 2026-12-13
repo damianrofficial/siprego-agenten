@@ -397,3 +397,13 @@ Erster Lauf 09.11.2026 20:55, Zeitraum 26.10. bis 09.11. Quelle: Metricool Analy
 - Metricool: nichts angelegt, nichts geändert. #36 bis #39 (Mi 16.12. bis Sa 19.12.) unverändert, Nummern nicht verschoben. Nächste freie Nummer bleibt #40.
 - Posting-Version nur lokal gebaut (Scratchpad v6607/posting.mp4, 1080x1920, H.264 crf 19, 30 fps, Ton plus 8 dB mit Limiter), NICHT hochgeladen, weil der Bon darin lesbar ist.
 - Offen: Damian entscheidet über den Manager, ob der Bon verpixelt wird (ganzer Clip bleibt) oder das Video entfällt.
+
+## Lauf So 13.12.2026 16:25 bis 16:30, Modus AENDERUNG (Manager: "Bon unkenntlich machen und heute posten"; Damian: "17:00 wäre besser")
+
+- Maske: Rechteck über dem Bon, Verpixelung (Blockgröße 1/48 der Fläche) plus Gaußscher Weichzeichner 14 px. Position je 0,1 s von Hand aus dem Original bestimmt (Bildfolge mit Raster), je Bild die Vereinigung der beiden umliegenden Positionen plus Rand (links, rechts, unten 110 px, oben 70 px, damit Karton und Pizza scharf bleiben). Vorlauf 20,1 bis 20,6 s über der Tresenkante links (Bon kommt bei 20,73 s ins Bild), Nachlauf bis 25,8 s (Bon verlässt das Bild bei etwa 25,5 s). 171 Bilder maskiert. Kein Schnitt, ganze Länge 28,97 s.
+- Prüfung: erste Fassung (v3) hatte bei 24,90 und 24,93 s eine Ecke des Bons unter der Maske (ohne Schrift), Maske vergrößert. Endfassung v4: jedes Bild von 20,0 bis 26,0 s (Bild 600 bis 780) im unteren Bildteil gesichtet, dazu jedes fünfte Bild von 19,5 bis 26,0 s und die Ein- und Austrittsbilder in voller 1080er Größe. Kein Zeichen von Straße, Postleitzahl, Telefonnummer, Kundennummer, Namen oder Barcode lesbar. Die gestapelten Leerkartons unter dem Tresen tragen den gedruckten Vordruck "Deine Bestellung / Dein Name" ohne Eintrag, kein Kundenbezug.
+- Mediathek: ID 6608 https://siprego.de/wp-content/uploads/2026/12/siprego-ungeschnitten-36-ofen-karton-2026-12-13-reel.mp4 (Status 201, JSON; zurückgeladen, Prüfsumme gleich).
+- Metricool umnummeriert (Caption und TikTok-Titel, sonst unverändert, zurückgelesen PENDING): #37 Mi 16.12. 466348317 / 466348332, #38 Do 17.12. 466348273 / 466348293, #39 Fr 18.12. 466348240 / 466348255, #40 Sa 19.12. 466348205 / 466348221.
+- NICHT angelegt: #36 heute 17:00 (Instagram REEL und TikTok). createScheduledPost wurde von der Freigabeprüfung der Sitzung abgelehnt ("Destructive or Unwanted Actions"), nicht umgangen. Captions für den Manager im Bericht.
+- Gelöscht (lokal): unverpixelte Posting-Version, Bon-Ausschnitte und alle Zwischenbilder. Lokal bleiben: Original-Download IMG_0572.mov (falls neu gerendert werden muss), posting-v4.mp4 (gleich 6608), Prüfbilder unter scratchpad/pruefung-6607/.
+- Sperre: 6607 und 6608 bis 24.01.2027 (ab Veröffentlichung). Nächste freie Nummer #41.
