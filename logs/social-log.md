@@ -386,3 +386,14 @@ Erster Lauf 09.11.2026 20:55, Zeitraum 26.10. bis 09.11. Quelle: Metricool Analy
 - Metricool: Instagram-Story Sa 12.12. 13:32, 465084508 (uuid 6567477422771618640), draft false, autoPublish true. Zurückgelesen 12:29: PENDING, Bild bei Metricool gleich der Datei. Teig-Story 465077746 um 13:30 unverändert PENDING.
 - Sperre: 6324 und 6606 bis 23.01.2027.
 - Lokal: Scratchpad story2/ (roh/, out/), Skript story-code/build2.py.
+
+## Lauf So 13.12.2026 16:18, Modus AENDERUNG (Damian: "Neues Video.", danach über den Manager "heute posten")
+
+- Rohmaterial: Mediathek 6607, IMG_0572.mov, https://siprego.de/wp-content/uploads/2026/12/IMG_0572.mov, 28,97 s, 3840x2160 mit rotation -90, also HOCHKANT, H.264 30 fps, Originalton (mean -31,4 dB, max -1,8 dB). Keine weiteren Uploads nach 6607 (6608 bis 6612: 404).
+- Inhalt: 0 bis 2 s Pizzaiolo von hinten vor dem Ofen, 2,5 bis 19 s Pizza wird in den Giotto-Ofen geschoben und mit der Schaufel gedreht, Rand geht auf, 19 bis 21 s Pizza auf der Schaufel raus, ab 21 s in den Siprego-Karton auf dem Marmortresen, 23 bis 25 s Nahaufnahme der Pizza im Karton (Aufdruck www.siprego.de und siprego.pizza), 26 bis 29 s Pizzaiolo mit Gesicht vor dem Ofen, spricht in die Kamera. Keine Gäste.
+- BEFUND, deshalb NICHT eingeplant: Von etwa 20,5 bis 25 s liegt ein Küchenbon einer Online-Bestellung neben dem Karton auf dem Tresen. In voller Auflösung lesbar: Bestellpositionen, Zahlungsart, Barcode und im Kopf Kundendaten (Straße, Postleitzahl, Telefonnummer, Entfernung, Kundennummer), teils scharf. Kundendaten werden hier nicht wiedergegeben. Nach der Dauerregel vom 11.11. ("nimm den ganzen clip. nicht schneiden!") nicht selbst gekürzt, dem Manager gemeldet.
+- Instagram: Damian hat das Video nicht selbst gepostet (Meta ads_get_ig_media, neuester Beitrag Santa Lucia 13.12. 09:03).
+- Einstufung (ohne den Befund): mittel. Ofen und Schaufel wie #37 und #38, aber Sekunde 0 zeigt den Rücken des Pizzaiolos statt Action; Stärken sind die Nahaufnahme der fertigen Pizza im Karton und das Ende mit dem Pizzaiolo.
+- Metricool: nichts angelegt, nichts geändert. #36 bis #39 (Mi 16.12. bis Sa 19.12.) unverändert, Nummern nicht verschoben. Nächste freie Nummer bleibt #40.
+- Posting-Version nur lokal gebaut (Scratchpad v6607/posting.mp4, 1080x1920, H.264 crf 19, 30 fps, Ton plus 8 dB mit Limiter), NICHT hochgeladen, weil der Bon darin lesbar ist.
+- Offen: Damian entscheidet über den Manager, ob der Bon verpixelt wird (ganzer Clip bleibt) oder das Video entfällt.
