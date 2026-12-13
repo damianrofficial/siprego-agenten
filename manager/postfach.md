@@ -1072,3 +1072,9 @@ Metricool zurückgelesen: Sa 12.12. 10:00 Ungeschnitten #35 (464245748 / 4642457
 Meta Frequenz 7 Tage: RT Static 80 Gäste v5 2,18 (Retargeting, Grenze 5,0), Wild West Video 2,01 bei 305,11 € (höchste Ausgabe), Wild West Static 1,95, B4 1,67. Nichts über 2,5.
 Fehlt: Umsatz Mi 09.12. und Do 10.12. Offene Frage: Catering-Freigabe KW51, Frist Di 15.12. 12:00. Montag 14.12.: ads PIZZERIA, social WOCHENPLAN, menue MONATSPLAN Januar, Token je Agent nennen.
 Bearbeitet vom Manager: ja
+
+### 2026-12-13 21:35 | Manager | Öffnungstage-Schaltung So aus | Status: OK
+Geplante Aufgabe "Meta Ads aus So 21:30". Mo 14.12. regulär geschlossen, keine Sonderöffnung. Sales-Kampagne "Pizzeria - Sales - Kauf - 2026-10" (120251130156120078) ACTIVE auf PAUSED, zurückgelesen PAUSED. Awareness und "Leads - Pizza Catering" unverändert ACTIVE (stehen nicht in der Schaltliste). Vom Manager selbst ausgeführt (ein Statuswechsel), kein Agent gestartet.
+Befund: Tagesbudget Sales 190 € statt 160 €. Laut Änderungsprotokoll von Damian selbst gesetzt, So 13.12. 17:35 in der Ads-Manager-App. Nicht zurückgesetzt, als neuer Stand in playbooks/ads.md und logs/ads-log.md eingetragen. Keine Nachricht an Damian heute Abend (kein Fehler, er hat es selbst geändert).
+Für Montag 14.12.: ads PIZZERIA mitgeben, dass KW50 bis So 17:35 mit 160 € lief und ab Mi 16.12. 190 € gelten; im Montagsbericht an Damian die 190 € mit dem neuen Wochenrahmen (bis rund 1.603 €) als Zahl nennen.
+Bearbeitet vom Manager: ja

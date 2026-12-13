@@ -209,3 +209,13 @@ Alle Läufe vom 04.11.2026 bis So 29.11.2026 (auch der Strategie-Check vom 09.11
 - Maßnahme 2 (Manager, Web-Agent, Damian): Klären, ob seit 08.12. Anfragen in Fluent Forms und Pipedrive angekommen sind, und die Übergabe ans Sheet reparieren. Warum: 3 gezählte Conversions, 0 Zeilen. Risiko: Ohne Sheet fehlen Quelle und echte Kosten je Anfrage; im schlechteren Fall gehen Anfragen verloren. Prüfen: heute.
 - Maßnahme 3 (Vorschlag, nicht umgesetzt): Meta-Budget halten (50 €/Tag). Am Do 17.12. TikTok v2 pausieren, wenn weiter kein zweiter Lead, und die Hauptgruppe auf 20 €/Tag senken, wenn 14 Tage über 200 € je Lead. Google (Damian): "italienisches catering" und "pizzaofen catering" pausieren.
 - Warteschlange: gebuchte Events und Auftragswert je Quelle (ohne Antwort, Annahme B gilt); Tagesbudget der Hochzeitskampagne; Zeitstempel im Sheet eine Stunde vor; Januar-Budget Mo 04.01.2027; TikTok Ads verbinden.
+
+## So 13.12.2026 21:35, Öffnungstage-Schaltung (geplante Aufgabe "Meta Ads aus So 21:30", ausgeführt vom Manager)
+
+- Sperrtermine geprüft (playbooks/newsletter.md, playbooks/social.md): Mo 14.12. regulär geschlossen, keine Sonderöffnung.
+- Vorher gelesen (21:34): Sales, Awareness und "Leads - Pizza Catering" alle ACTIVE.
+- Kampagne "Pizzeria - Sales - Kauf - 2026-10" (120251130156120078): ACTIVE auf PAUSED (nur Status, live, is_draft false, kein ads_activate_entity). Zurückgelesen 21:35: status PAUSED, effective_status PAUSED.
+- Unverändert und zurückgelesen ACTIVE: "Pizzeria - Awareness - Lokal - 2026-09" (120249692022920078) und "Leads - Pizza Catering" (120209268286870078). Beide stehen nicht in der Schaltliste.
+- BEFUND BUDGET: Tagesbudget der Sales-Kampagne ist 190 € statt 160 €. Quelle Änderungsprotokoll des Kontos (Kategorie Budget, seit 09.12., genau ein Eintrag): So 13.12.2026 17:35, Damian Rogaczewski, Ads Manager App for iOS, 160 auf 190 € je Tag. Vom Manager und den Agenten nicht geändert und nicht zurückgesetzt. Von Mi 09.12. bis So 13.12. 17:35 lag das Budget also bei 160 €; die KW50 ist mit 160 € zu rechnen, der Sonntagabend mit 190 €.
+- Ausgaben KW50 je Tag nicht in diesem Lauf gelesen, kommen im Montagslauf (ads PIZZERIA, 14.12.).
+- Wiedereinschalten Mi 16.12. 08:00 über die geplante Aufgabe, nur mit entity_id; die Kampagne startet dann mit 190 €/Tag.
