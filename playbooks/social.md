@@ -140,6 +140,8 @@ Daraus die Regeln:
 
 Gekürzt am 10.12.2026 (Damian: "Playbook kürzen"). Alle früheren STAND-Zeilen stehen wörtlich in `playbooks/archiv/social-posts-bis-2026-12-10.md`. Das Archiv nur öffnen, wenn eine alte Metricool-ID, ein alter Stand oder die Herkunft einer Datei gebraucht wird. Neue STAND-Zeilen kommen wie bisher direkt unter diesen Absatz. Aufräumen (alte Zeilen ins Archiv, Sperren in die Sperrliste) macht der Manager, nicht der Agent.
 
+STAND So 13.12.2026 17:22 (Manager): Ungeschnitten #36 aus der verpixelten Datei 6608 FEST für heute 17:35, Instagram Reel 466406956 (uuid -1066065578064000097) und TikTok 466406996 (uuid -5406328064736604871), beide draft false, PENDING, Titelbild bei 19500 ms. Angelegt vom Manager selbst, nicht vom Agenten: Dem Agenten war das Anlegen um 16:29 von der Freigabeprüfung der Sitzung abgelehnt worden, der Manager hat Damian deshalb ausdrücklich gefragt, Damian: "Ja". Gefragt war 17:00; die Antwort kam erst nach 17:20 an, deshalb 17:35. In der Einstufung KW51 weiter unten stehen noch die Nummern vor der Umnummerierung vom 13.12. (dort "#36 Rucola" ist jetzt #37, "#37" ist #38, "#38" ist #39, "#39" ist #40).
+
 STAND So 13.12.2026 16:30 (Social-Agent, Modus AENDERUNG, Manager 16:25: "Bon unkenntlich machen und heute posten", Damian 16:24: "17:00 wäre besser"): Posting-Version von 6607 mit unkenntlich gemachtem Bon gebaut (Verpixelung 1/48 plus Weichzeichner, Rechteck folgt dem Bon von 20,1 bis 25,8 s, 171 Bilder; jedes Bild von 20,0 bis 26,0 s geprüft, kein Zeichen lesbar). Mediathek ID 6608 https://siprego.de/wp-content/uploads/2026/12/siprego-ungeschnitten-36-ofen-karton-2026-12-13-reel.mp4 (1080x1920, H.264, 30 fps, 28,97 s, Ton angehoben mit Limiter, mean -23,6 dB). Umnummeriert und zurückgelesen (PENDING, Termine und Dateien unverändert): Mi 16.12. #37 (466348317, 466348332; vorher 464245822, 464245855), Do 17.12. #38 (466348273, 466348293; vorher 464249625, 464249694), Fr 18.12. #39 (466348240, 466348255; vorher 464249760, 464249827), Sa 19.12. #40 (466348205, 466348221; vorher 464246108, 464246130). Ungeschnitten #36 heute 17:00 NICHT angelegt: Das Anlegen in Metricool wurde von der Freigabeprüfung der Sitzung abgelehnt, Manager informiert. Bis #36 veröffentlicht ist, fehlt die Nummer #36 in der Reihe.
 
 STAND So 13.12.2026 16:18 (Social-Agent, Modus AENDERUNG, Damian: "Neues Video.", über den Manager "heute posten"): Clip 6607 (IMG_0572.mov, 29 s, hochkant, Ofen, Schaufel, Pizza in den Karton, Pizzaiolo am Ende, keine Gäste) NICHT eingeplant: Von etwa 20,5 bis 25 s ist ein Küchenbon mit Kundendaten (Adresse, Telefonnummer, Kundennummer) lesbar. Nicht gekürzt (Regel 11.11.), Manager gemeldet. Ohne Verpixelung oder Damians Entscheidung nicht verwenden. Metricool unverändert, #36 bis #39 wie geplant, nächste freie Nummer weiter #40. Einstufung ohne Befund: mittel.
@@ -166,7 +168,7 @@ STAND Fr 11.12.2026 08:45 (Social-Agent, Modus AENDERUNG, Freigabe Damian über 
 | Sa 12.12. 17:00 | Wild West, zweites Reel ("Noch elf Tage", "Ab 15,90 €", "Heute von 14 bis 23 Uhr offen."; am 11.12. nur die Uhrzeit von 10:00 verschoben, gleicher Tag, Text unverändert) | 6482 / 6500 | 464245310 | 464245335 | FEST |
 | So 13.12. 09:00 | Arancini zu Santa Lucia (gespiegelter Repost von Ungeschnitten #9) | 6073 / 6497 | 459825063 | 459825080 | FEST |
 | So 13.12. 13:00 | TikTok-Nachzug von Damians manuellem Reel "Wir lieben Pizza" | 6592 / 6601 | keins | 464245885 | FEST |
-| So 13.12. 17:00 (Ziel) | Ungeschnitten #36 (Ofen, Schaufel, Pizza in den Karton, Pizzaiolo; Bon verpixelt), Öffnungszeile "Heute noch bis 22:00 offen." | 6607 / 6608 | noch nicht angelegt | noch nicht angelegt | OFFEN: Anlegen am 13.12. 16:29 abgelehnt (Freigabeprüfung der Sitzung), Manager entscheidet |
+| So 13.12. 17:35 | Ungeschnitten #36 (Ofen, Schaufel, Pizza in den Karton, Pizzaiolo; Bon verpixelt), Öffnungszeile "Heute noch bis 22:00 offen." | 6607 / 6608 | 466406956 | 466406996 | FEST seit 13.12. 17:22, vom Manager angelegt nach Damians "Ja" |
 | Mi 16.12. 09:00 | Ungeschnitten #37 (Rucola, Käse, Öl auf die Pizza im Karton, 20 s; bis 13.12. #36) | 6595 / 6600 | 466348317 | 466348332 | FEST seit 11.12. 18:22, umnummeriert 13.12. 16:26 |
 | Do 17.12. 09:00 | Ungeschnitten #38 (Belegen, Schaufel, Ofen, 53 s; bis 13.12. #37) | 6598 / 6602 | 466348273 | 466348293 | FEST seit 11.12. 18:25, umnummeriert 13.12. 16:26 |
 | Fr 18.12. 09:00 | Ungeschnitten #39 (Pizza aus dem Ofen in den Karton, Ofen, 51 s; bis 13.12. #38) | 6593 / 6603 | 466348240 | 466348255 | FEST seit 11.12. 18:25, umnummeriert 13.12. 16:26 |
@@ -212,7 +214,7 @@ STAND Fr 11.12.2026 08:45 (Social-Agent, Modus AENDERUNG, Freigabe Damian über 
 | 30.01.2027 | 6447, 6499 | seit 11.12. auf Sa 19.12. verschoben (vorher bis 27.01.2027) |
 | 22.01.2027 | 6592, 6601 (IMG_0551, manuelles Reel "Wir lieben Pizza" vom 11.12.) | TikTok-Nachzug So 13.12. |
 | 23.01.2027 | 6594, 6599 (IMG_0554, #35) | |
-| 27.01.2027 | 6595, 6600 (IMG_0555, #36) | |
+| 27.01.2027 | 6595, 6600 (IMG_0555, seit 13.12. #37) | |
 | 28.01.2027 | 6598, 6602 (IMG_0548, #37) | |
 | 29.01.2027 | 6593, 6603 (IMG_0552, #38) | |
 | 23.01.2027 | 6604 (IMG_0560, Teigballen), 6605 (Story-Datei) | Story Sa 12.12. 13:30 (465077746); 6604 nur als bewusste Wiederverwendung im Teig-Thema, Entscheidung im Montagslauf 14.12. |
