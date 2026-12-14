@@ -407,3 +407,68 @@ Erster Lauf 09.11.2026 20:55, Zeitraum 26.10. bis 09.11. Quelle: Metricool Analy
 - NICHT angelegt: #36 heute 17:00 (Instagram REEL und TikTok). createScheduledPost wurde von der Freigabeprüfung der Sitzung abgelehnt ("Destructive or Unwanted Actions"), nicht umgangen. Captions für den Manager im Bericht.
 - Gelöscht (lokal): unverpixelte Posting-Version, Bon-Ausschnitte und alle Zwischenbilder. Lokal bleiben: Original-Download IMG_0572.mov (falls neu gerendert werden muss), posting-v4.mp4 (gleich 6608), Prüfbilder unter scratchpad/pruefung-6607/.
 - Sperre: 6607 und 6608 bis 24.01.2027 (ab Veröffentlichung). Nächste freie Nummer #41.
+
+## Lauf Mo 14.12.2026 08:34 bis 08:45 (Wochenplan KW51, Mi 16.12. bis So 20.12., Modus WOCHENPLAN über den Siprego Manager, Autopilot)
+
+### Geprüft
+
+- Playbooks social, social-design, newsletter (Öffnungszeiten, Produkte, Codes: keiner gültig), Social-Log ab 07.12., Postfach (Entscheidungen bis 14.12. morgens).
+- Mediathek 08:35: nach 6608 nichts Neues (6609 bis 6615: 404). Kein neues Rohmaterial von Damian seit 6607.
+- Shop 14.12. 08:38 (scripts/shop_karte.py, 59 Produkte): Wild West aktiv, Piccola 15,90 €, Grande 17,90 €, Familia 28,90 €.
+- Planer 14.12. bis 28.12.: nur die acht KW51-Reels, keine anderen Posts. Wolt-Entwürfe nicht im Zeitraum, nicht angefasst.
+
+### Auswertung KW50 (Metricool Analytics, Abruf Mo 14.12. 08:37, organisch; Zeiten Europe/Berlin)
+
+| Post | IG Reichweite | IG Interaktionen | IG Wegwischen 3 s | IG mittl. Wiedergabe | TikTok Aufrufe / Likes |
+| --- | --- | --- | --- | --- | --- |
+| Mi 09:06 #30 Ofen, Belegen | 1.474 | 10 | 45,3 % | 6,8 s | 915 / 13 |
+| Mi 12:05 Karussell 1-Sterne-Bewertungen | 366 | 7 | | | nur IG |
+| Mi 17:33 #31 Teig fliegt | 1.637 | 20 | 41,7 % | 10,3 s | 808 / 8 |
+| Do 09:03 #32 Ofen und Schere | 1.426 | 19 | 46,0 % | 6,9 s | 812 / 9 |
+| Fr 09:05 #33 Belegen und Ofen | 1.510 | 28 | 37,8 % | 15,3 s | 594 / 13 |
+| Fr 11:31 #34 32 Pizzen | 1.177 | 23 | 49,9 % | 5,9 s | 1.429 / 13 |
+| Fr 18:14 Karussell Contemporanea | 232 | 4 | | | nur IG |
+| Fr 18:14 Damian manuell "Wir lieben Pizza" | 1.977 | 17 | 51,0 % | 6,0 s | 1.285 / 24 (So 13:02) |
+| Sa 10:08 #35 Ofen dreht | 1.351 | 12 | 40,5 % | 5,4 s | 1.059 / 8 |
+| Sa 13:30 und 13:32 Storys Teig und Pizza | fehlt | fehlt | | | nur IG |
+| Sa 17:02 Wild West | 1.227 | 14 | 66,5 % | 3,3 s | 902 / 14 |
+| So 09:03 Santa Lucia (Repost) | 1.269 | 11 | 43,2 % | 8,0 s | 520 / 4 |
+| So 17:35 #36 Ofen, Karton (rund 15 h alt) | 1.839 | 24 | 30,0 % | 11,4 s | 462 / 9 |
+
+- Storys: Metricool liefert für 09.12. bis 14.12. keine Story-Zeile (IGST leer, IGEV16 leer). Nicht geschätzt. Nur über Insights-Screenshot von Damian.
+- Konto Instagram: Follower 3.898 (07.12.) auf 3.917 (13.12.), plus 19. Kontoreichweite Summe Mo 07. bis So 13.12. 98.187 (Vorwoche 86.037). Interaktionen Feed plus Reels Mi bis So 188 (Vorwoche Mo bis So 226).
+- TikTok: Follower 3.363 (07.12.) auf 3.400 (13.12.), plus 37 (seit 06.12. plus 66). Nachtrag KW49: Der Arancini-Repost "Original Rezept aus Sizilien" (Sa 05.12.) steht auf TikTok bei 134.226 Aufrufen, 1.040 Likes, 193 Teilungen, mit Abstand das stärkste Video des Kontos.
+- Einstufung KW50 im Rückblick: trifft nur teilweise. Alle Reels lagen eng beieinander (1.177 bis 1.977). Santa Lucia (eingestuft stark) war das schwächste Reel (1.269, TikTok 520), #33 (mittel) holte die meisten Interaktionen (28), Wild West (schwach) lag mit 1.227 nur knapp unter dem Rest, aber mit der höchsten Wegwisch-Quote (66,5 %). #31 (stark) bestätigt (1.637). Die beiden Karussells blieben bei 232 und 366.
+- Schluss für KW51: Entscheidend ist die erste Sekunde, #36 mit Händen und Pizza ab Sekunde 0 hatte die niedrigste Wegwisch-Quote und die höchste Reichweite der Agent-Reels. Feed-Karussells tragen keinen ersten Slot. Arancini funktionieren auf TikTok weit über allem anderen, neues Arancini-Material hat Vorrang.
+
+### Einstufung KW51
+
+| Tag | Zeit | Post | Stufe | Warum |
+| --- | --- | --- | --- | --- |
+| Mi 16.12. | 09:00 | #37 Rucola im Karton (6600) | stark | Hände am Produkt ab Sekunde 0, Pizza im Karton nah, wie #36 (1.839, 30 % Wegwischen) |
+| Do 17.12. | 09:00 | #38 Belegen und Ofen (6602) | mittel | gleiches Format wie #33 (1.510, 28 Interaktionen, 15,3 s Wiedergabe) |
+| Fr 18.12. | 09:00 | #39 Ofen und Kartons (6603) | mittel | Karton-Motiv wie #36, aber unruhiger Einstieg, lange Ofen-Passage |
+| Sa 19.12. | 10:00 | #40 Pizza aufs Brett (6499) | mittel (schwächster der vier) | Pizza erst nach 4 s im Bild, ähnlich #35 (1.351) |
+| So 20.12. | 09:00 | Wild West, letzter Post (6483) | schwach | Produkt-Reel, gleicher Clip 04.12. 305, Wild West 12.12. 1.227 bei 66,5 % Wegwischen |
+
+- Kein Tausch: Reihenfolge entspricht der STÄRKE-REGEL. Keine zweiten Slots Mi bis Fr (kein starkes Material frei).
+
+### Neu angelegt (Metricool 7383922, um 08:36 angelegt, per getScheduledPosts zurückgelesen, draft false, autoPublish true, PENDING)
+
+- So 20.12.2026 09:00 Wild West: Instagram Reel 467214959 (uuid -3313417663087819634), TikTok 467214983 (uuid -7175562081120402565), Titel "Letzter Sonntag mit Wild West", Cover 2000 ms. Datei 6483 https://siprego.de/wp-content/uploads/2026/12/siprego-wild-west-2026-12-04-reel.mp4 (Original 6481 IMG_0491.mov, 14,2 s, 1080x1920; Kontaktbogen 14.12. angesehen: Pizza auf weißem Teller, Finger drückt den Rand, goldene Schere, keine Gäste, kein Bon).
+- Tageszahl bewusst weggelassen: "Letzter Sonntag mit Wild West." und "Am Mittwoch, 23.12., ist Schluss. Montag und Dienstag haben wir zu." stimmen am Posttag ohne Zählfrage. Keine Feiertagszeiten, kein Code, kein Wolt.
+- Teig-Post aus 6596, 6597, 6604 NICHT gebaut: Feed-Karussells KW50 232 und 366 Reichweite gegen 1.227 für das letzte Wild-West-Reel; Regel "keine Lückenfüller". Fotos bleiben frei.
+- Musik: keine. Text-Hook: keiner. Kein Upload, keine Zwischendateien in der Mediathek.
+- Bestätigt unverändert (Termin, PENDING, Caption, Datei): #37 466348317 / 466348332, #38 466348273 / 466348293, #39 466348240 / 466348255, #40 466348205 / 466348221.
+- Sperre: 6481 und 6483 bis 31.01.2027 (Wild West endet 23.12. ohnehin).
+- Lokal: Scratchpad kw51/ (media.json, ww/kb.jpg Kontaktbogen).
+
+### TikTok-Nachzug, Stand Mo 14.12.2026 08:40 (Zeitraum 30.11. bis 14.12.)
+
+- Meta-Connector ads_get_ig_media (nur lesen): 25 neueste Beiträge bis 28.11. Einziges manuelles Reel im Zeitraum: "Wir lieben Pizza" (11.12. 18:14), auf TikTok seit So 13.12. 13:02 (464245885, 1.285 Aufrufe). Alle anderen Reels stammen vom Agenten oder Manager und stehen auf TikTok (außer Trial Reels A3 und B4, bleiben nur IG). Nichts nachzuziehen.
+
+### Offene Punkte (an den Manager)
+
+- Materialwunsch bis Di 15.12. 18:00 (im Bericht): Arancino aufbrechen mit Käsefaden, Teig formen oder werfen, Pizza aus dem Ofen auf die Kamera zu mit Schnitt.
+- Story-Zahlen vom 12.12. fehlen in Metricool.
+- KW52: Wild West endet Mi 23.12., Feiertagszeiten 24.12. bis 01.01. offen, nichts eingeplant.
