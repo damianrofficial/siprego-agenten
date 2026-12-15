@@ -1121,3 +1121,8 @@ Social Mi 16.12. bis So 20.12.: alle zehn Posts fest, Termine, Öffnungszeiten u
 Fehlt in 14 Tagen: Feiertagszeiten 24.12. bis 01.01. (ohne sie keine Mails am 23.12. und 30.12.); Material für KW52 (nach So 20.12. nichts geplant, frei nur Fotos 6597 und 6604); Wild West ab 24.12. nirgends mehr, Anzeigen am 23.12. abends pausieren.
 Geprüft vom Manager: Sperrliste für 6596 war schon nachgezogen. Nach dem Entfernen des Party Menüs liest der Manager beide Kampagnen selbst zurück (kein zweiter Kontrolllauf).
 Bearbeitet vom Manager: ja (15.12.)
+
+### 2026-12-15 08:55 | Newsletter-Agent | Hauptmail KW51 v2 (Party Menü raus) | Status: OK
+Absatz zum Party Menü aus 130 und 131 entfernt, kein Ersatz. Vom Manager in Brevo zurückgelesen (08:5x): beide queued für 2026-12-16 10:30 +01:00, Segment 1 (1.049) und Segment 2 (809), HTML identisch bis auf die Messparameter, kein "Party", kein Preis, Abmeldelink und Bild 6596 vorhanden. Die Mail hat damit keinen eigenen Bestellanlass außer Wild West im PS (auf Damians Anweisung). Merker des Agenten "Party Menü bis auf Widerruf nicht mehr in Mails" vom Manager abgeschwächt: keine Dauerregel, nur Vorsicht, bis Damian es sagt. Neue Vorschau an Damian geschickt.
+Verbrauch: Änderung 286.108 Token (fortgesetzter Agent), Kontrolllauf 194.184 (Di 08.12.: 198.074).
+Bearbeitet vom Manager: ja (15.12.)
