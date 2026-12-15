@@ -1106,3 +1106,10 @@ Geprüft vom Manager: alle Summen und Quoten nachgerechnet (stimmen), Status von
 Entscheidung Manager: (1) umgesetzt 08:44, zurückgelesen 08:45. (2) und (3) vorgemerkt. Budget nicht gesenkt, Empfehlung an Damian mit Stichwort "Budget 160". Kein Code für Mi 16.12. (KW50 ohne Code beste Woche).
 Verbrauch Montagslauf: ads 330.610 Token (Mo 07.12.: 478.121), social 342.721 (353.307), menue 176.392 (kein Vergleich).
 Bearbeitet vom Manager: ja (14.12.)
+
+### 2026-12-15 08:38 | Newsletter-Agent | Hauptmail KW51 | Status: OK
+Kampagnen 130 (Aktiv, 1.049) und 131 (Schläfer, 809), beide queued für Mi 16.12. 10:30, ohne Code. Betreff "der tag fing mit 32 pizzen an", Vorschautext "Kurz vor Weihnachten wird es bei uns richtig voll.". Thema: Damians Szene mit den 32 Pizzen, Bestellanlass Party Menü für 4 bis 6 Personen (79,90 €, Shop geprüft 08:33), Wild West bis 23.12. nur im PS. Bild Mediathek 6596, zeigt den Pizzaiolo am Ofen (Team, kein Gast). Kein Wolt, keine Feiertagszeiten.
+Bedarf: Ohne Öffnungszeiten 24.12. bis 01.01. von Damian (bis Mo 21.12.) entfallen die Mails am 23.12. und 30.12.
+Geprüft vom Manager: Vorschau angesehen, Text stimmt mit dem Bericht überein, Damian die Vorschau geschickt (08:45). Betreff in die Betreff-Liste, 6596 in die Social-Sperrliste. Kontrolllauf gestartet.
+Verbrauch: 266.241 Token (Di 08.12.: 392.002).
+Bearbeitet vom Manager: ja (15.12.)

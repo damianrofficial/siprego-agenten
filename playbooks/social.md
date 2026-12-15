@@ -190,6 +190,7 @@ STAND Fr 11.12.2026 08:45 (Social-Agent, Modus AENDERUNG, Freigabe Damian über 
 
 | Gesperrt bis | Medien | Hinweis |
 | --- | --- | --- |
+| 27.01.2027 | Mediathek 6596 (IMG_0550, Teiglinge in der Kiste, Pizzaiolo am Ofen) | Bild der Mittwochsmail 130/131 vom 16.12.2026; für Mails die nächsten 4 Mails gesperrt |
 | 20.12.2026 | Medien der Woche 04. bis 08.11.: siprego-upload-1, -4, -5, -9, -16, -17, -19, -21, -22, -25; Dateien 6043, 6071, 6072, 6076, 6078, 6081, 6091, 6092; pizza-buffet-2026-s.jpg | vorsichtig zusammengefasst (einzeln 14.12. bis 20.12.); 6073 siehe 24.01.2027 |
 | 21.12.2026 | 6176 (Flyer-Foto); siprego-upload-26 (6149), siprego-upload-36 (6150); arancini-holzbrett.jpg (6151 bis 6153); pizza-mortabella-burrata-pistazie-hero.jpg und die Freisteller sauce, mortadella, burrata, pesto, pistachio, basil (Karussell Mortabella 6154 bis 6157, 6160 bis 6162) | Woche 10. bis 15.11. |
 | 26.12.2026 | 6145 (Ofen v2 aus siprego-upload-1) | lief Sa 14.11. als Ungeschnitten #14 |
