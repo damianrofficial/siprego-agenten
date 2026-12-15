@@ -43,7 +43,8 @@ Sonderzeiten und Sperrtermine (Urlaub, Feiertage):
 - Sa 31.10.2026 (Halloween): Sonderöffnung 14:00 bis 23:00, nur an diesem Samstag (Damian, 31.10.2026). Gilt nicht für andere Samstage.
 - Sa 12.12.2026: geöffnet 14:00 bis 23:00 (Damian, 08.12.2026: "samstag haben wir bereits um 14:00 uhr geöffnet."). Auch Sa 28.11. und Sa 05.12. war ab 14 Uhr offen (jeweils am Tag selbst gesagt). Seit 08.12.2026 bestätigt: Samstag gilt ab jetzt IMMER 14:00 bis 23:00 (Damian, 08.12.2026: "Samstag immer 14").
 - So 01.11.2026 (Allerheiligen): normale Sonntagszeiten 11:00 bis 22:00 (über den Code HALLOWEEN bis So 22:00 bestätigt).
-- Feiertage 24.12. bis 01.01.: noch offen, Damian legt sie bis 01.12.2026 fest. Bis dahin keine Aussage dazu in Mails.
+- FEIERTAGE 2026/27 (Damian, 15.12.2026, wörtlich als Liste): Mi 23.12.2026 11:00 bis 22:00; Do 24.12. geschlossen; Fr 25.12. geschlossen; Sa 26.12. 11:00 bis 22:00 (nicht 14 bis 23); So 27.12. 11:00 bis 22:00; Mo 28.12. bis Do 31.12. geschlossen (also auch Mi 30.12. und Silvester); Fr 01.01.2027 11:00 bis 22:00. Darf ab sofort in Mails, Posts und Anzeigen genannt werden.
+- REGULÄRE ZEITEN IM NEUEN JAHR (Damian, 15.12.2026: "Montag und Dienstag: Ruhetag. Mittwoch bis Sonntag: 11:00 bis 22:00. Diese Öffnungszeiten bleiben während der Wintermonate bestehen. Im Sommer kann es gegebenenfalls noch zu Änderungen kommen."): ab Fr 01.01.2027 Mi bis So einheitlich 11:00 bis 22:00. Freitag also nicht mehr bis 23:00, Samstag nicht mehr 14:00 bis 23:00. Bis So 20.12.2026 gelten die Zeiten oben (Fr bis 23, Sa 14 bis 23). Mi 06.01.2027 (Feiertag in Bayern): nichts Abweichendes gesagt, gilt als regulär 11 bis 22.
 
 ## Stammdaten
 

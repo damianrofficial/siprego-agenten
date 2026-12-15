@@ -124,6 +124,7 @@ Stand: 05.11.2026 08:50 (Google Ads liefert in Metricool seit 05.11. Daten; erst
 ## Öffnungstage-Schaltung (Damian, 08.11.2026)
 
 Diese Einträge laufen nur an Öffnungstagen (Mi bis So). Geplante Aufgaben in der Manager-Sitzung: "Meta Ads aus So 21:30" (trig_016Y3jfrS4Zb1oexEiUzWvQ6, ACTIVE auf PAUSED) und "Meta Ads an Mi 08:00" (trig_01HoGCXfc2gjctWNEitVmExb, PAUSED auf ACTIVE). Ausführung über den ads-Agenten, Modus UMSETZEN. Sperrtermine und Sonderöffnungen aus playbooks/newsletter.md gehen vor. Die Schaltung zählt nicht als Änderung im Sinne der 7-Tage-Regel.
+SPERRTERMINE FEIERTAGE 2026/27 (Damian, 15.12.2026; Quelle playbooks/newsletter.md): offen Mi 23.12., Sa 26.12., So 27.12., Fr 01.01. (je 11 bis 22); geschlossen Do 24.12., Fr 25.12., Mo 28.12. bis Do 31.12. Schaltung der Sales-Kampagne 120251130156120078: Mi 23.12. 08:00 an (reguläre Aufgabe), Mi 23.12. nach 22:00 AUS (Erinnerung, zugleich beide Wild-West-Anzeigen pausieren); Sa 26.12. 08:00 AN (Erinnerung); So 27.12. 21:30 aus (reguläre Aufgabe); Mi 30.12. 08:00 NICHT einschalten (geschlossen, reguläre Aufgabe trifft auf Sperrtermin); Fr 01.01. 08:00 AN (Erinnerung); So 03.01. 21:30 aus (regulär). Ab 2027 Öffnungstage Mi bis So je 11 bis 22.
 
 | Ebene | Name | ID |
 | --- | --- | --- |
