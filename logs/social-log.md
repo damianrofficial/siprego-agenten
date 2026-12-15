@@ -472,3 +472,21 @@ Erster Lauf 09.11.2026 20:55, Zeitraum 26.10. bis 09.11. Quelle: Metricool Analy
 - Materialwunsch bis Di 15.12. 18:00 (im Bericht): Arancino aufbrechen mit Käsefaden, Teig formen oder werfen, Pizza aus dem Ofen auf die Kamera zu mit Schnitt.
 - Story-Zahlen vom 12.12. fehlen in Metricool.
 - KW52: Wild West endet Mi 23.12., Feiertagszeiten 24.12. bis 01.01. offen, nichts eingeplant.
+
+## Lauf Di 15.12.2026 14:50 bis 14:57, Modus AENDERUNG (Damian: "Neues Video", Clip 6609)
+
+- Quelle: Mediathek 6609 ba67c21c-8dcc-4ebb-b2c8-efbce9373be6.mov, Upload 15.12. 15:49 (WP-Zeit), Erstellung laut Datei 15.12. 14:43. 478x850 hochkant ohne Rotation, H.264 30 fps 1,5 Mbit/s, AAC 128 kbit/s, 47,85 s.
+- Sichtung: Kontaktbogen alle 2 s (gerade und ungerade Sekunden, 48 Bilder), Einzelbilder 0,5 / 3 / 8,5 / 13 / 22 / 30 / 36 / 38 / 44 / 47 s, Ausschnitte 41,5 bis 46 s (Blech in der Hand) und Ofenhaube 36 s.
+- Sicherheitsprüfung: kein Küchenbon, kein Bestellbildschirm, kein Lieferzettel, keine Gäste. Zu sehen sind nur der Pizzaiolo (derselbe wie in #36, Vergleich mit 6608) und ein Kollege mit grüner Kappe und Team-Shirt; Bar und Stühle ab 30 s leer. 41,5 bis 46 s trägt der Kollege einen Edelstahldeckel, kein Gerät mit Anzeige.
+- Inhalt: 0 bis 6 s beide über den Tisch gebeugt, Gesicht nah; Teig wird gedreht und geworfen etwa 8 bis 14 s und 22 bis 26 s; 30 bis 40 s leerer Raum mit Ofen, Kollege öffnet die Ofenklappe bei 38 s; 42 bis 48 s beide wieder vorn.
+- Befund: Story-Export mit Instagram-Liedtext-Einblendung (italienischer Rap) im oberen Fünftel (etwa y 60 bis 190 von 850), durchgehend. Kraftausdrücke lesbar: "Infami e finti vanno affanculo" (0 bis 3 s, hervorgehobene Zeile), "Buco l'aria come f****** razzi" (44 bis 48 s). Ton ist der Song: keine Stille unter -40 dB, LRA 0,9 LU, integriert -12,5 LUFS; Originalton nicht herauszuhören. Bild seitenverkehrt (Frontkamera, Schrift an der Ofenhaube spiegelverkehrt). Nicht zurückgespiegelt, weil dann der Liedtext spiegelverkehrt stünde.
+- Auflösung: 478x850 auf 1080x1920 (Faktor 2,26, Lanczos, Pflichtformat laut Playbook, nicht mehr). Auf dem Handy im Vollbild sichtbar weicher als #37 bis #40 (4K-Quellen): Haare, Teigkanten und Liedtext verwaschen, dunkle Flächen mit Kompressionsflecken; nicht grob pixelig.
+- Einstufung: mittel. Teig fliegt ist ein starkes Motiv (#31: 1.637 Reichweite), aber kein Hook in Sekunde 0 (erster Wurf bei etwa 8 s), 10 s leerer Raum in der Mitte, niedrige Auflösung, Liedtext über dem Bild.
+- Posting-Version: Mediathek 6610 https://siprego.de/wp-content/uploads/2026/12/siprego-ungeschnitten-41-team-teig-2026-12-23-reel.mp4 (1080x1920, H.264 crf 19, 30 fps, 47,85 s, volle Länge, Ton unverändert als AAC 192k). Keine Musik, kein Hook. Keine Zwischendateien in der Mediathek.
+- Metricool (7383922), angelegt 14:55, als ENTWURF (draft true, autoPublish true), zurückgelesen: Mi 23.12.2026 09:00 Ungeschnitten #41, Instagram Reel 469495997 (uuid 8019519084642714076), TikTok 469496118 (uuid 5442867361192692927), Titel "Ungeschnitten #41", Cover 8500 ms. Grund Entwurf statt fest: Kraftausdruck im eingebrannten Text und fremder Song als Ton auf einem Firmenkonto.
+- Instagram-Caption: "Ungeschnitten #41 🍕 / Wir posten so lange ungeschnittene Clips, bis wir viral gehen. 👏🏼 / Mittwoch offen, 11 bis 22 Uhr. Abholen, liefern lassen oder vorbeikommen: Bestellen über den Link in der Bio, im Siprego Shop 10 % günstiger als bei Lieferando. / 📍 Hessenbachstr. 1, Augsburg-Pfersee / ☎️ 0821 20817218 / #siprego #augsburg #augsburgcity #pizzacontemporanea #pizzaaugsburg #handwerk"
+- TikTok-Caption: "Ungeschnitten #41. Wir posten so lange ungeschnittene Clips, bis wir viral gehen. Mittwoch 11 bis 22 Uhr offen. #siprego #augsburg #pizza #pizzeria"
+- Keine Feiertagszeiten, kein Wolt, keine Wild West (nicht im Clip), kein "Napoletana". Nichts verschoben; #37 bis #40 und Wild West So 20.12. unverändert (Planer 15.12. bis 28.12. zurückgelesen, alle PENDING, draft false).
+- Nächste freie Ungeschnitten-Nummer: #42.
+- Lokal: Scratchpad v6609/ (orig.mov, kontakt.jpg, kontakt_ungerade.jpg, full/, crit/, standbild-41-teig-8_5s.jpg).
+- Offen an den Manager: Entscheidung von Damian zu 6609 (so posten mit Song und Liedtext, oder nicht posten, oder Originaldatei ohne Song und Text nachliefern).

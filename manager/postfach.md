@@ -1128,3 +1128,10 @@ Bearbeitet vom Manager: ja (15.12.)
 Absatz zum Party Menü aus 130 und 131 entfernt, kein Ersatz. Vom Manager in Brevo zurückgelesen (08:5x): beide queued für 2026-12-16 10:30 +01:00, Segment 1 (1.049) und Segment 2 (809), HTML identisch bis auf die Messparameter, kein "Party", kein Preis, Abmeldelink und Bild 6596 vorhanden. Die Mail hat damit keinen eigenen Bestellanlass außer Wild West im PS (auf Damians Anweisung). Merker des Agenten "Party Menü bis auf Widerruf nicht mehr in Mails" vom Manager abgeschwächt: keine Dauerregel, nur Vorsicht, bis Damian es sagt. Neue Vorschau an Damian geschickt.
 Verbrauch: Änderung 286.108 Token (fortgesetzter Agent), Kontrolllauf 194.184 (Di 08.12.: 198.074).
 Bearbeitet vom Manager: ja (15.12.)
+
+### 2026-12-15 14:57 | Social-Media-Agent | AENDERUNG Clip 6609 | Status: TEILWEISE
+Sicherheitsprüfung ohne Befund (kein Bon, kein Bildschirm, keine Gäste; zu sehen sind der Pizzaiolo und ein Kollege). Befund anderer Art: 6609 ist ein Instagram-Story-Export mit fremdem Song als Ton und durchlaufendem Liedtext im Bild (italienischer Rap, Kraftausdrücke lesbar bei 0 bis 3 s und 44 bis 48 s), seitenverkehrt, 478 x 850. Deshalb nur ENTWURF: Ungeschnitten #41, Mi 23.12. 09:00, Instagram 469495997, TikTok 469496118, Posting-Datei 6610. Einstufung mittel. #37 bis #40 und So 20.12. unverändert. Nächste freie Nummer #42.
+Geprüft vom Manager: Standbild angesehen (Liedtext im oberen Bilddrittel gut lesbar). Keine zweite formatierte Frage (Januar-Special ist offen); Damian im Bericht informiert mit Empfehlung Originalaufnahme ohne Song hochladen, Stichworte "so posten" und "nicht posten". Ohne Wort bleibt es Entwurf.
+Feiertagszeiten in playbooks/social.md unter den festen Hinweisen nachgezogen.
+Verbrauch: 209.379 Token.
+Bearbeitet vom Manager: ja (15.12.)
