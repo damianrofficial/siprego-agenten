@@ -1114,3 +1114,10 @@ Bedarf: Ohne Öffnungszeiten 24.12. bis 01.01. von Damian (bis Mo 21.12.) entfal
 Geprüft vom Manager: Vorschau angesehen, Text stimmt mit dem Bericht überein, Damian die Vorschau geschickt (08:45). Betreff in die Betreff-Liste, 6596 in die Social-Sperrliste. Kontrolllauf gestartet.
 Verbrauch: 266.241 Token (Di 08.12.: 392.002).
 Bearbeitet vom Manager: ja (15.12.)
+
+### 2026-12-15 08:45 | Kontroll-Agent | Dienstag KW51 | Status: OK
+Mail 130/131 (Fassung MIT Party Menü, vor Damians Änderung von 08:50): beide queued für Mi 16.12. 10:30, Segmente 1 und 2, Inhalt identischer Stand, Preise und Bestandteile wörtlich im Shop, Link und Bild erreichbar, Abmeldelink vorhanden, nichts Verbotenes. Kleinigkeit: utm_campaign trägt noch "ENTWURF" (nur Auswertung, nicht anfassen).
+Social Mi 16.12. bis So 20.12.: alle zehn Posts fest, Termine, Öffnungszeiten und Preise stimmen, keine Wolt-Erwähnung. Wolt-Entwürfe 457854464 und 457854436 sind Entwürfe.
+Fehlt in 14 Tagen: Feiertagszeiten 24.12. bis 01.01. (ohne sie keine Mails am 23.12. und 30.12.); Material für KW52 (nach So 20.12. nichts geplant, frei nur Fotos 6597 und 6604); Wild West ab 24.12. nirgends mehr, Anzeigen am 23.12. abends pausieren.
+Geprüft vom Manager: Sperrliste für 6596 war schon nachgezogen. Nach dem Entfernen des Party Menüs liest der Manager beide Kampagnen selbst zurück (kein zweiter Kontrolllauf).
+Bearbeitet vom Manager: ja (15.12.)
