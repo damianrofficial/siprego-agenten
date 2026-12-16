@@ -253,3 +253,8 @@ Alle Läufe vom 04.11.2026 bis So 29.11.2026 (auch der Strategie-Check vom 09.11
 - Zeitpunkt: einen Tag früher als vom Agenten vorgeschlagen (Mo statt Di); die Sales-Kampagne ruht an beiden Tagen, in der Auslieferung kein Unterschied.
 - Aktiv in der kalten Gruppe ab Mi 16.12.: Wild West Video (120251928075240078), A3 (120251873820480078), Wild West Static (120251735064650078), Arancini Käsefaden 11-18 (120251631442250078), Bewertungen Karussell (120251974597830078). Retargeting unverändert (4 Anzeigen).
 - Nicht geändert: Tagesbudget 190 € (von Damian am 13.12. selbst gesetzt, Manager senkt nicht eigenmächtig; Empfehlung an Damian im Montagsbericht: zurück auf 160 €, bis die Ersatzanzeigen am 23.12. laufen, Stichwort "Budget 160"). B4 und Inga Reel nicht wieder einschalten ohne Auftrag. Nächste Änderung an der Gruppe frühestens Di 22.12. (Maßnahmen 2 und 3). Prüfen Mo 21.12.
+
+## Mi 16.12.2026 08:07, Öffnungstage-Schaltung (geplante Aufgabe "Meta Ads an Mi 08:00", ausgeführt vom Manager, kein Agent)
+- Sperrtermine geprüft: heute keiner (Feiertagsliste vom 15.12. beginnt am 24.12.). web_check OK, Shop: Wild West und Inferno active.
+- Sales-Kampagne "Pizzeria - Sales - Kauf - 2026-10" (120251130156120078) von PAUSED auf ACTIVE (ads_activate_entity nur mit entity_id und entity_type). Zurückgelesen: status und effective_status ACTIVE, Tagesbudget 190 €. Awareness und "Leads - Pizza Catering" ACTIVE, unverändert.
+- Kalt aktiv: Wild West Video, A3, Wild West Static, Arancini Käsefaden 11-18, Bewertungen Karussell (B4 und Inga Reel seit 14.12. pausiert). Nächste Schaltung So 20.12. 21:30 aus.

@@ -1136,3 +1136,7 @@ Geprüft vom Manager: Standbild angesehen (Liedtext im oberen Bilddrittel gut le
 Feiertagszeiten in playbooks/social.md unter den festen Hinweisen nachgezogen.
 Verbrauch: 209.379 Token.
 Bearbeitet vom Manager: ja (15.12.)
+
+### 2026-12-16 08:07 | Manager | Öffnungstage-Schaltung Mi an | Status: OK
+Kein Sperrtermin, web_check OK, Wild West und Inferno im Shop aktiv. Sales-Kampagne 120251130156120078 PAUSED auf ACTIVE, zurückgelesen ACTIVE mit 190 €/Tag; Awareness und Catering unverändert ACTIVE. Keine Nachricht an Damian nötig (kein Fehler).
+Bearbeitet vom Manager: ja
