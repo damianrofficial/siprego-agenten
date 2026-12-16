@@ -1140,3 +1140,8 @@ Bearbeitet vom Manager: ja (15.12.)
 ### 2026-12-16 08:07 | Manager | Öffnungstage-Schaltung Mi an | Status: OK
 Kein Sperrtermin, web_check OK, Wild West und Inferno im Shop aktiv. Sales-Kampagne 120251130156120078 PAUSED auf ACTIVE, zurückgelesen ACTIVE mit 190 €/Tag; Awareness und Catering unverändert ACTIVE. Keine Nachricht an Damian nötig (kein Fehler).
 Bearbeitet vom Manager: ja
+
+### 2026-12-16 08:31 | Manager | Tageslauf Mittwoch, Stichproben | Status: OK
+Kein Agent (Mittwoch). web_check OK (08:07). Brevo: 130 (Segment 1, 1.049) und 131 (Segment 2, 809) queued für 10:30, Betreff unverändert; Mailbild 200, Shop-Link 200. Metricool: Ungeschnitten #37 für 09:00 fest (Instagram 466348317, TikTok 466348332), Caption "Mittwoch offen, 11 bis 22 Uhr". Meta: Sales seit 08:08 ACTIVE, 190 €.
+Offen bei Damian: Frage Januar-Special (Frist Mo 21.12. 18:00). Fehlt: Material für Sa 26.12. und So 27.12. Morgen Do 17.12.: ads CATERING, social-catering WOCHENPLAN.
+Bearbeitet vom Manager: ja
