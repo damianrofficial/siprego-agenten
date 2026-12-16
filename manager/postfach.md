@@ -1146,3 +1146,10 @@ Bearbeitet vom Manager: ja
 Kein Agent (Mittwoch). web_check OK (08:07). Brevo: 130 (Segment 1, 1.049) und 131 (Segment 2, 809) queued für 10:30, Betreff unverändert; Mailbild 200, Shop-Link 200. Metricool: Ungeschnitten #37 für 09:00 fest (Instagram 466348317, TikTok 466348332), Caption "Mittwoch offen, 11 bis 22 Uhr". Meta: Sales seit 08:08 ACTIVE, 190 €.
 Offen bei Damian: Frage Januar-Special (Frist Mo 21.12. 18:00). Fehlt: Material für Sa 26.12. und So 27.12. Morgen Do 17.12.: ads CATERING, social-catering WOCHENPLAN.
 Bearbeitet vom Manager: ja
+
+### 2026-12-16 10:07 | Newsletter-Agent | Zweitmail KW51 (Feiertagszeiten) | Status: OK
+Kampagnen 132 (Aktiv, 1.049) und 133 (Schläfer, 809), beide queued für So 20.12. 10:30. Betreff "wir machen ein paar tage zu", Vorschautext "Damit du an Weihnachten nicht vor verschlossener Tür stehst.". Inhalt: Feiertagszeiten 23.12. bis 01.01. als Box (wörtlich nach Damians Liste), Hinweis Screenshot, Weihnachtsgruß "Inga und ich wünschen dir frohe Weihnachten und einen guten Rutsch. Danke für dieses Jahr mit dir.", Button Speisekarte, PS Sonntag 11 bis 22 Uhr und Wild West bis Mittwoch. Kein Bild, kein Code, kein Party Menü.
+Geprüft vom Manager: Vorschau angesehen, Zeiten Zeile für Zeile gegen Damians Liste gleich. Der Weihnachtsgruß in Damians und Ingas Namen ist vom Agenten formuliert; Damian in der Nachricht ausdrücklich darauf hingewiesen. Vorschau geschickt.
+Offen: Mail am Mi 23.12. entscheidet der Manager am Di 22.12. (Empfehlung: keine dritte Mail in acht Tagen).
+Verbrauch: 212.849 Token.
+Bearbeitet vom Manager: ja (16.12.)
