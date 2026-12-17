@@ -504,3 +504,12 @@ Erster Lauf 09.11.2026 20:55, Zeitraum 26.10. bis 09.11. Quelle: Metricool Analy
 - Nächste freie Ungeschnitten-Nummer: weiter #42.
 - Lokal: Scratchpad v6611/ (IMG_0597.mov, sheet1.jpg, sheet2.jpg, standbild-6s-ofen.jpg, befund-14-9s-bon-bildschirm.jpg, befund-15-0s-gaeste-bildschirm.jpg, hi/, scan/).
 - Offen an den Manager: Entscheidung von Damian zu 6611 (Bons, Bildschirm und Personen verpixeln und dann posten, oder nicht posten).
+
+### Nachtrag Do 17.12.2026 08:30: 6611 doch eingeplant (Damian über den Manager: "man sieht keine details. normal posten", dazu "Heute posten")
+
+- Posting-Version ohne Verpixelung: Mediathek 6612 https://siprego.de/wp-content/uploads/2026/12/siprego-ungeschnitten-42-ofen-teig-2026-12-17-reel.mp4 (1080x1920 aus 2160x3840, Lanczos, kein Zuschnitt, H.264 crf 19, 30 fps, 30,80 s volle Länge, kein Schnitt, Originalton AAC 192k, keine Musik, kein Hook, 47,3 MB). Upload-Antwort JSON 201, öffentliche Datei byte-gleich geprüft.
+- Metricool (7383922), angelegt 08:30, FEST (draft false, autoPublish true), zurückgelesen PENDING: Do 17.12.2026 11:30 Ungeschnitten #42, Instagram Reel 472384299 (uuid -1846473729972091422), TikTok 472384341 (uuid 2183660476300281057), Titel "Ungeschnitten #42", Titelbild 6000 ms (Ofen mit Pizzen, nicht aus 14 bis 16 s). Metricool-Kopien je 47.274.612 Byte, gleich 6612.
+- Instagram-Caption: "Ungeschnitten #42 🔥 / Wir posten so lange ungeschnittene Clips, bis wir viral gehen. 👏🏼 / Heute von 11 bis 22 Uhr offen. Abholen, liefern lassen oder vorbeikommen: Bestellen über den Link in der Bio, im Siprego Shop 10 % günstiger als bei Lieferando. / 📍 Hessenbachstr. 1, Augsburg-Pfersee / ☎️ 0821 20817218 / #siprego #augsburg #augsburgcity #pizzacontemporanea #pizzaaugsburg #handwerk"
+- TikTok-Caption: "Ungeschnitten #42. Wir posten so lange ungeschnittene Clips, bis wir viral gehen. Heute von 11 bis 22 Uhr offen. #siprego #augsburg #pizza #pizzeria"
+- Kein Wolt, kein "Napoletana", keine Feiertagsliste, keine Wild West (nicht im Clip). #38 (Do 09:00, 466348273 / 466348293) und #39 (Fr 09:00, 466348240 / 466348255) unverändert, zurückgelesen.
+- Nächste freie Ungeschnitten-Nummer: #43. Titelbild lokal: Scratchpad v6611/titelbild-42-6000ms.jpg.

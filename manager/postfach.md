@@ -1162,3 +1162,7 @@ Clip 6611 (IMG_0597.mov, 30,8 s, Hochformat 2160x3840, gefilmt Mi 16.12. abends)
 Geprüft vom Manager (08:13): Standbild bei 14,9 s angesehen, Bons, Tablet und Personen bestätigt. Damian gefragt (A verpixeln 14,0 bis 15,5 s und heute posten, B nicht posten). Ohne Antwort geht nichts raus.
 Verbrauch: 218.972 Token.
 Bearbeitet vom Manager: ja (17.12.)
+
+### 2026-12-17 08:30 | Social-Media-Agent | AENDERUNG Clip 6611 eingeplant | Status: OK
+Ungeschnitten #42 aus 6611 ohne Verpixelung (Damian: "normal posten"), Posting-Datei 6612 (1080x1920, 30,8 s, Originalton), FEST Do 17.12. 11:30, Instagram 472384299, TikTok 472384341, Titelbild bei 6 s (Ofen). Caption mit "Heute von 11 bis 22 Uhr offen". #38 und #39 unverändert. Einstufung mittel. Sperrliste: 6611 und 6612 bis 28.01.2027. Nächste freie Nummer #43.
+Bearbeitet vom Manager: ja (17.12.)
