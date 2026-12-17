@@ -441,8 +441,51 @@ const p15 = [
   ctaStd,
 ];
 
-const posts = { 'pakete': p1, 'gaestezahl': p2, 'verkostung': p3, 'firmen': p4, 'bewertung': p6, 'vorort': p7, 'sparen': p8, 'eventtag': p9, 'pizzen': p10, 'pasta': p11, 'veganglutenfrei': p12, 'cannoli': p13, 'mindest': p14, 'schritte': p15 };
-const monat = { firmen: '2026-12', pizzen: '2026-12', pasta: '2026-12', veganglutenfrei: '2026-12', cannoli: '2026-12', mindest: '2026-12', schritte: '2026-12' };
+// ---------- Lauf 17.12.2026 (KW52): Was steckt im Festpreis? (Thema 10, Wortlaut /pizza-catering/ vom 17.12.2026) ----------
+const tickList = (eyebrow, h, rows) => `
+<div class="pad">
+  <div class="eyebrow">${eyebrow}</div>
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding-bottom:40px">
+  <div class="h" style="font-size:96px">${h}</div>
+  <div class="list" style="margin-top:64px">${rows.map(r => `<div class="row" style="font-size:44px;padding:38px 0;align-items:center">${check.replace('class="ck"', 'class="ck" style="width:38px;height:38px;margin-top:0"')}<div>${r}</div></div>`).join('')}</div>
+  </div>
+</div>`;
+const preisRow = (name, val, last) => `<div style="display:flex;align-items:baseline;justify-content:space-between;gap:30px;padding:46px 0;${last ? '' : 'border-bottom:1px solid #DCD8CF;'}"><div style="font-size:35px;line-height:1.3;color:#4D3823">${name}</div><div class="price" style="font-size:92px;color:#B0241F;white-space:nowrap">${val}&nbsp;€</div></div>`;
+const p16 = [
+  { light: true, cls: 'onphoto', html: coverFull({ img: 'img/5022.jpg', pos: '58% 50%', at: 'top', size: 92, shade: 700, eyebrow: 'Hochzeits-Catering', h: 'Was steckt in eurem <em>Festpreis</em>?', lead: 'Alles, was in jedem unserer drei Pakete inklusive ist.' }) },
+  { html: `
+<div class="pad">
+  <div class="eyebrow">Drei Pakete</div>
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding-bottom:40px">
+  <div class="h" style="font-size:96px">Ein Festpreis <em>pro&nbsp;Person</em></div>
+  <div class="card" style="margin-top:64px;padding:10px 52px">
+    ${preisRow('Antipasti &amp; Pizza', '75')}
+    ${preisRow('Antipasti, Pizza &amp; Pasta', '95')}
+    ${preisRow('Antipasti, Pizza, Pasta &amp; Dessert', '115', true)}
+  </div>
+  <div class="muted" style="font-size:28px;line-height:1.45;margin-top:40px">Pro Person, inkl. MwSt.</div>
+  </div>
+</div>` },
+  { html: figure({ eyebrow: 'In jedem Paket', fig: '2', figSize: 330, h: 'Pizzen à 26&nbsp;cm pro&nbsp;Person', lead: 'So großzügig kalkulieren wir. Was am Ende übrig bleibt, lassen wir euch frisch verpackt da.' }) },
+  { html: tickList('In jedem Paket', 'Frisch aus dem <em>Steinofen</em>', ['Steinofen mit Live-Cooking', '5 Kreationen eurer Wahl aus 22', 'Pizzabrot aus dem Steinofen', 'Mitternachtssnack']) },
+  { html: tickList('In jedem Paket', 'Rund um euer<br><em>Buffet</em>', ['Betreutes Buffet mit Service-Team', 'Pavillon und Beleuchtung', 'Auf- und Abbau', 'Anfahrt bis 25&nbsp;km ab Augsburg']) },
+  { html: `
+<div class="pad">
+  <div class="eyebrow">Gut zu wissen</div>
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding-bottom:40px">
+  <div class="h" style="font-size:96px">Und was ist <em>nicht</em>&nbsp;drin?</div>
+  <div style="margin-top:64px;border-bottom:1px solid #DCD8CF">
+    ${fact('Geschirr', 'Teller und Besteck auf Anfrage, über unseren Verleihpartner')}
+    ${fact('Anfahrt', 'Über 25&nbsp;km berechnen wir die Anfahrt zusätzlich')}
+  </div>
+  <div class="muted" style="font-size:30px;line-height:1.45;margin-top:40px">Beides steht transparent in eurem Angebot. Bambus-Pastateller und die Gläser fürs Dessert im Glas bringen wir ohnehin mit.</div>
+  </div>
+</div>` },
+  ctaStd,
+];
+
+const posts = { 'pakete': p1, 'gaestezahl': p2, 'verkostung': p3, 'firmen': p4, 'bewertung': p6, 'vorort': p7, 'sparen': p8, 'eventtag': p9, 'pizzen': p10, 'pasta': p11, 'veganglutenfrei': p12, 'cannoli': p13, 'mindest': p14, 'schritte': p15, 'festpreis': p16 };
+const monat = { firmen: '2026-12', pizzen: '2026-12', pasta: '2026-12', veganglutenfrei: '2026-12', cannoli: '2026-12', mindest: '2026-12', schritte: '2026-12', festpreis: '2026-12' };
 (async () => {
   const only = process.argv[2];
   const b = await chromium.launch();

@@ -146,3 +146,18 @@ Offene Punkte für den Manager:
 - Reel 16.12.: erkennbar Brautpaar, Gäste in Weiß, eine Mitarbeiterin (Video 6313); am Pavillon hängt eine Efeugirlande (Damian mag keine Kunstpflanzen im Bild). Originalton, Rechte weiter nicht belegt.
 - Widersprüche auf der Website für den Agenten web: veganer Käse 4 € gegen "Preis auf Nachfrage"; Firmen-Konfigurator zeigt die Hochzeits-Pakete statt der Firmen-Pakete und "Bitte wählt zuerst ein Paket."; "Du sparst" im Konfigurator; "in 3 Minuten" gegen "in 2 Minuten"; Strom an drei Stellen unterschiedlich.
 - Neues Thema möglich: Montag bis Mittwoch 10 % günstiger (Preisthema), erst nach Damians Bestätigung.
+
+### 2026-12-17 08:40 | WOCHENPLAN (KW52, Mo 21.12. bis So 27.12., Weihnachtswoche) | Status: OK
+
+- Stand in Metricool (03.12. bis 31.12.2026, Marke 7408163): letzter veröffentlichter Beitrag Firmen 07.12. Die drei KW51-Entwürfe (Reel 16.12., Mindestauftragswert 18.12., Sechs Schritte 20.12.) ohne Freigabe, nichts rausgegangen. 21.12. bis 31.12. war leer.
+- Empfehlung drei Beiträge, keiner am 24. bis 26.12.: Mo 21.12. (Entscheider noch im Büro, Preisthema), Mi 23.12. (neu), So 27.12. (zwischen den Jahren, Planung für 2027). Grund: Das Konto ist seit 07.12. still, Preis- und Rechenthemen laufen am besten (Sparen 424, Eventtag 411 Reichweite), die Feiertage selbst bringen wenig.
+- Verschoben (draft true, uuid gleich, neue IDs): Mindestauftragswert 472391388 (Mo 21.12. 19:00, Caption unverändert), Sechs Schritte 472391834 (So 27.12. 19:00, erste Zeile der Caption jetzt "Frisch verlobt oder schon mitten in der Planung für 2027?"). Reel 461994400 nicht verschoben (erkennbar Brautpaar, Gäste, Mitarbeiterin; braucht Damians ausdrückliche Freigabe).
+- Neu gebaut: Thema 10 "Was steckt in eurem Festpreis?", 7 Slides, Mediathek 6613 bis 6619 (alle Uploads 201 mit JSON), Entwurf 472391855 (Mi 23.12. 19:00, uuid -2367135758128231370). Titelfoto 5022 über die ganze Slide. Jede Slide angesehen; Slides 2, 4, 5, 6 einmal neu gesetzt (Inhalt senkrecht zentriert, Umbrüche "pro Person" und "nicht drin" mit festem Leerzeichen, Slide 6 klarer formuliert). In Metricool gespeicherte Medien heruntergeladen und mit den lokalen Slides verglichen: Reihenfolge und Inhalt stimmen.
+- Landingpage frisch gelesen (curl, 200): Paketpreise, "In jedem Paket", Anfahrt 25 km, Geschirr-FAQ, Mindestauftragswert, sechs Schritte unverändert zum Playbook. Gemiedene Themen: Firmen-Pakete und veganer Käse (Widersprüche auf der Website), Montag bis Mittwoch 10 % (unbestätigt), Erreichbarkeit über die Feiertage (nicht im Playbook).
+- Beste Zeit laut Metricool (Instagram, 21.12. bis 27.12.): an allen Tagen 19 bis 20 Uhr vorn, deshalb 19:00.
+- Zahlen Instagram 10.12. bis 16.12. (Konto): 23.659 Aufrufe, Reichweite je Tag 1.770 bis 2.369, 85 interagierende Konten, Follower 3.364 auf 3.361. Facebook: 155 Follower, 12.994 Aufrufe von Seiteninhalten. Kein eigener Beitrag in dem Zeitraum.
+- Schriftdateien Fraunces und Karla neu nach fonts/ geladen (Ordner nicht im Git). Vorlage scripts/catering_karussell.js erweitert: tickList, preisRow, Beitrag festpreis. In 7383922 nichts angelegt.
+
+Offene Punkte für den Manager:
+- Freigabe der drei Entwürfe bis spätestens So 20.12. abends, sonst geht in KW52 nichts raus.
+- Reel 461994400 steht weiter als Entwurf am 16.12. (abgelaufen), zeigt erkennbar Brautpaar, Gäste und eine Mitarbeiterin.

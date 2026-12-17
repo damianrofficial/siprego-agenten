@@ -1166,3 +1166,10 @@ Bearbeitet vom Manager: ja (17.12.)
 ### 2026-12-17 08:30 | Social-Media-Agent | AENDERUNG Clip 6611 eingeplant | Status: OK
 Ungeschnitten #42 aus 6611 ohne Verpixelung (Damian: "normal posten"), Posting-Datei 6612 (1080x1920, 30,8 s, Originalton), FEST Do 17.12. 11:30, Instagram 472384299, TikTok 472384341, Titelbild bei 6 s (Ofen). Caption mit "Heute von 11 bis 22 Uhr offen". #38 und #39 unverändert. Einstufung mittel. Sperrliste: 6611 und 6612 bis 28.01.2027. Nächste freie Nummer #43.
 Bearbeitet vom Manager: ja (17.12.)
+
+### 2026-12-17 08:40 | Social-Catering-Agent | WOCHENPLAN KW52 | Status: OK
+Drei Entwürfe (Marke 7408163, Instagram und Facebook, je 19:00): Mo 21.12. Karussell Mindestauftragswert (472391388, verschobener KW51-Entwurf), Mi 23.12. NEU Karussell "Was steckt in eurem Festpreis?" (472391855, Mediathek 6613 bis 6619, Angaben laut Agent wörtlich von /pizza-catering/), So 27.12. Karussell Sechs Schritte (472391834, verschoben, Titelbild 5841 zeigt Brautpaar und zwei Teammitglieder, Erlaubnis laut Playbook vom 14.11.). Nichts am 24. bis 26.12. Reel 461994400 bleibt Entwurf mit altem Termin (erkennbare Personen, Tonrechte unklar). Alte IDs 461994426 und 461994457 gelten nicht mehr.
+Zahlen 10. bis 16.12. (kein eigener Beitrag): Instagram 23.659 Aufrufe, Reichweite je Tag 1.770 bis 2.369 (vermutlich Anzeigen), Follower 3.361 (minus 3). Facebook 155 Follower.
+Geprüft vom Manager: Kontaktbogen Festpreis angesehen (Preise 75/95/115 wie Hochzeitsseite; Firmen-Pakete und veganer Käse bewusst weggelassen). Keine formatierte Frage, weil die Januar-Special-Frage bis Mo 21.12. offen ist; Damian bekommt die Übersicht mit Stichwort "Catering KW52 frei" (alle drei) bzw. "Catering ohne Mittwoch". Ohne Wort bleiben alle Entwürfe.
+Verbrauch: 285.939 Token.
+Bearbeitet vom Manager: ja (17.12.)
