@@ -1194,3 +1194,9 @@ Bearbeitet vom Manager: ja (17.12.)
 ### 2026-12-17 10:00 | Social-Catering-Agent | AENDERUNG Freigabe KW52 | Status: OK
 Alle fünf KW52-Beiträge fest (draft false), zurückgelesen, je 19:00 Instagram und Facebook: Mo 21.12. 472469347, Di 22.12. Reel Parmesan 472470035, Mi 23.12. 472470050, Sa 26.12. Reel Buffet 472470067, So 27.12. 472470080. Reel 461994400 bleibt Entwurf. Am Di 22.12. nach 19:00 prüfen, ob das Parmesan-Reel mit Ton online ist.
 Bearbeitet vom Manager: ja (17.12.)
+
+### 2026-12-17 16:58 | Social-Media-Agent | AENDERUNG Clip 6621 | Status: OK
+Ungeschnitten #43 aus 6621 (80,5 s, Belegtisch durch die Scheibe, Ofen, zwei Pizzaioli), Posting-Datei 6622, FEST Sa 26.12. 10:00, Instagram 473076908, TikTok 473076986, Titelbild 7 s, Caption "Heute von 11 bis 22 Uhr offen". Einstufung mittel (zäh ab etwa 26 s), nichts verschoben. Sicherheit: Bon-Abschnitt 1,5 bis 4 s nur gespiegelt in 4K ansatzweise lesbar, ohne Name, Adresse, Nummer; im Post nicht lesbar. Bereich nie für Anzeigen oder Standbilder. Keine Gäste. Nächste Nummer #44.
+Offen: Damian hat um 16:5x gefragt, ob heute noch ein Post läuft; Angebot "heute posten" (18:30) steht. Ohne Wort bleibt Sa 26.12.
+Verbrauch: Agent rund 200.000 Token.
+Bearbeitet vom Manager: ja (17.12.)
