@@ -530,3 +530,19 @@ Erster Lauf 09.11.2026 20:55, Zeitraum 26.10. bis 09.11. Quelle: Metricool Analy
 - Sperre: 6621 und 6622 bis 06.02.2027.
 - Nächste freie Ungeschnitten-Nummer: #44.
 - Lokal: Scratchpad v6621/ (IMG_0599.mov, sheet1.jpg, sheet2.jpg, befund-1-5-bis-4s-bonabschnitt-gespiegelt-zoom.jpg, standbild-43-2s-zettel.jpg, titelbild-43-7000ms.jpg, slip/, scan/, crop/, hi/, spec.jpg).
+
+### Nachtrag Do 17.12.2026 19:20 bis 19:35: 6621 in zwei Clips geteilt (Damian über den Manager: "Mach aus dem langen Clip vllt 2 Clips die kürzer sind. Poste eins morgen")
+
+- Schnittstellen nach Feinsichtung (Bilder alle 0,5 s bei 21 bis 27, 44 bis 50, 58 bis 64 und 74 bis 80,5 s): Teil 1 = 0,0 bis 24,0 s (24,0 s), endet vor dem Deko-Wischer bei 24,5 s. Teil 2 = 61,5 bis 80,53 s (19,0 s, Ende des Clips), beginnt nach dem Deko-Wischer 59,5 bis 61 s mit dem Einschieben am Ofen. 24,0 bis 61,5 s fallen weg (wiederholtes Belegen, Deko-Wischer 25, 45, 52, 60 s). Jeder Teil ein durchgehendes Stück: kein Umstellen, kein Tempo, kein Zuschnitt, Originalton mit 0,1 s Einblendung und 0,2 s Ausblendung gegen Knacken.
+- Teil 1 Inhalt: Schaufel unter der belegten Pizza ab Sekunde 0, Pizza wird über die Glasscheibe gereicht, Belegtisch, Schwenk zum Ofen mit backenden Pizzen, wieder Belegtisch, zweiter Pizzaiolo (Dutt) schiebt ein und tippt am Ofen-Bedienfeld. Enthält den Bon-Abschnitt 1,5 bis 4 s (nicht lesbar, siehe oben), Titelbild deshalb 7000 ms (Belegtisch, Pizza wird gereicht).
+- Teil 2 Inhalt: Einschieben am Ofen, Ofen nah mit vielen Pizzen, zweiter Pizzaiolo belegt an der anderen Station (Deko im Vordergrund), Einschieben, Pizzaiolo lächelt am Ende in die Kamera. Titelbild 2000 ms (Ofen mit Pizzen, entspricht 63,5 s im Original).
+- Posting-Dateien (1080x1920, H.264 crf 19, 30 fps, AAC 192k): Mediathek 6623 https://siprego.de/wp-content/uploads/2026/12/siprego-ungeschnitten-43-belegen-schaufel-2026-12-18-reel.mp4 (24,0 s, 37,3 MB) und 6624 https://siprego.de/wp-content/uploads/2026/12/siprego-ungeschnitten-44-ofen-laecheln-2026-12-26-reel.mp4 (19,03 s, 30,2 MB). Lange Datei 6622 gelöscht (eigene Datei, nicht mehr genutzt), Original 6621 bleibt.
+- Metricool (7383922), alle FEST (draft false, autoPublish true), zurückgelesen PENDING, Kopien bei Metricool gleich groß wie 6623 bzw. 6624:
+  - Fr 18.12.2026 11:30 Ungeschnitten #43: Instagram Reel 473312918 (uuid -1456836640350646392), TikTok 473312973 (uuid -6982876387511482499), Titel "Ungeschnitten #43", Cover 7000 ms. Neu angelegt.
+  - Sa 26.12.2026 10:00 Ungeschnitten #44: per Update umgestellt (nicht doppelt angelegt), Instagram 473313224 (vorher 473076908, uuid 1140072822876750340), TikTok 473313260 (vorher 473076986, uuid -2447210252361380488), Titel "Ungeschnitten #44", Cover 2000 ms.
+- Caption #43 Instagram: "Ungeschnitten #43 🍕 / Wir posten so lange ungeschnittene Clips, bis wir viral gehen. 👏🏼 / Heute von 11 bis 23 Uhr offen. Abholen, liefern lassen oder vorbeikommen: Bestellen über den Link in der Bio, im Siprego Shop 10 % günstiger als bei Lieferando. / 📍 Hessenbachstr. 1, Augsburg-Pfersee / ☎️ 0821 20817218 / #siprego #augsburg #augsburgcity #pizzacontemporanea #pizzaaugsburg #handwerk". TikTok: "Ungeschnitten #43. Wir posten so lange ungeschnittene Clips, bis wir viral gehen. Heute von 11 bis 23 Uhr offen. #siprego #augsburg #pizza #pizzeria"
+- Caption #44 Instagram: wie oben die Fassung vom 16:56 mit "#44" und "Heute von 11 bis 22 Uhr offen", Hashtags mit #pfersee. TikTok: "Ungeschnitten #44. Wir posten so lange ungeschnittene Clips, bis wir viral gehen. Heute von 11 bis 22 Uhr offen. #siprego #augsburg #pizza #pizzeria"
+- Unverändert und zurückgelesen: #39 Fr 18.12. 09:00 (466348240 / 466348255), #40 Sa 19.12., Wild West So 20.12., #41 Mi 23.12.
+- Sperre: 6621, 6623, 6624 bis 06.02.2027.
+- Nächste freie Ungeschnitten-Nummer: #45.
+- Lokal: Scratchpad v6621/ (fine/ Feinsichtung, titelbild-43-teil1-7000ms.jpg, titelbild-44-teil2-2000ms.jpg).

@@ -1201,3 +1201,7 @@ Ungeschnitten #43 aus 6621 (80,5 s, Belegtisch durch die Scheibe, Ofen, zwei Piz
 Offen: Damian hat um 16:5x gefragt, ob heute noch ein Post läuft; Angebot "heute posten" (18:30) steht. Ohne Wort bleibt Sa 26.12.
 Verbrauch: Agent rund 200.000 Token.
 Bearbeitet vom Manager: ja (17.12.)
+
+### 2026-12-17 19:35 | Social-Media-Agent | AENDERUNG 6621 in zwei Clips | Status: OK
+Teil 1 (0,0 bis 24,0 s, Mediathek 6623) = Ungeschnitten #43, FEST Fr 18.12. 11:30, Instagram 473312918, TikTok 473312973, "Heute von 11 bis 23 Uhr offen". Teil 2 (61,5 bis 80,5 s, 19 s, Mediathek 6624) = #44, FEST Sa 26.12. 10:00 per Update der bisherigen Posts, Instagram 473313224, TikTok 473313260. Mitte (24 bis 61,5 s) fällt weg. #39 und übrige Posts unverändert. Die eigene lange Posting-Datei 6622 hat der Agent gelöscht (kein Original von Damian; Original 6621 bleibt). Nächste Nummer #45.
+Bearbeitet vom Manager: ja (17.12.)
