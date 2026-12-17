@@ -273,6 +273,7 @@ Erste Zahlen Instagram (Metricool, Abruf 26.11.2026 morgens, organisch): Pakete 
 Hinweis: Nach jedem updateScheduledPost ändert sich die Metricool-ID, die uuid bleibt.
 
 ## Notizen von Damian
+- 17.12.2026 (über Manager, wörtlich): "bei catering insta bitte auch videos posten. gerne auch ältere reposten". Ab sofort enthält jeder Wochenplan neben Karussells auch Reels; bereits veröffentlichte Catering-Reels (z. B. Nr. 5 vom 16.11., Nr. 8 vom 25.11.) dürfen erneut gepostet werden, mit neuer Caption und frühestens 3 Wochen nach dem letzten Erscheinen. Ein Reel, das schon veröffentlicht war, gilt für die darin gezeigten Personen als freigegeben; ein noch nie veröffentlichtes Video mit erkennbaren Gästen braucht weiter Damians ausdrückliche Freigabe. Freigabe-Phase bleibt: alles als Entwurf.
 
 - 14.11.2026 (über Manager): Auftrag wie oben. Fehlende Bilder liefert Damian über ChatGPT nach Prompt.
 - 14.11.2026 spät (über Manager, zu den Musterkarussells): Titel-Slide als Frage, "Was kostet Italienisches Catering für eure Hochzeit?", ein paar Wochen später Variante "Was kostet Italienisches Catering für euer Firmenevent?". Lehre: Titel-Slides als Frage der Zielgruppe formulieren, je Zielgruppe (Hochzeit, Firma) eine eigene Variante.
