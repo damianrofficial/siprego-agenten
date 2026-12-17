@@ -175,3 +175,9 @@ Offene Punkte für den Manager:
 - Musik im Parmesan-Reel: Herkunft unbekannt. Wenn es Musik aus der Instagram-Bibliothek war, kann Instagram den Ton beim Upload über die API stummschalten.
 - Parmesan-Reel nur 720x1280 (mehr liefert Instagram nicht). Original in voller Auflösung hätte Damian.
 - Erkennbar: Parmesan-Reel ab 9 s Gäste in Weiß und eine Mitarbeiterin; Buffet-Reel eine Mitarbeiterin. Beide schon veröffentlicht, gelten laut Damian 17.12. als freigegeben.
+
+### 2026-12-17 10:00 | AENDERUNG (Freigabe KW52, Damian: "Catering KW52 frei") | Status: OK
+
+- Alle fünf KW52-Beiträge in Marke 7408163 fest eingeplant: nur draft true auf false gesetzt, autoPublish true. Text, Medien, Alt-Texte, Cover (1,0 s und 7,4 s), Termin 19:00 und Kanäle (Instagram und Facebook) unverändert aus getScheduledPosts übernommen.
+- Neue IDs (uuid gleich), mit getScheduledPosts zurückgelesen, alle draft false, beide Kanäle PENDING: Mo 21.12. Mindestauftragswert 472391388 auf 472469347; Di 22.12. Reel Parmesan 472466464 auf 472470035; Mi 23.12. Festpreis 472391855 auf 472470050; Sa 26.12. Reel Buffet 472466484 auf 472470067; So 27.12. Sechs Schritte 472391834 auf 472470080.
+- Reel 461994400 (16.12.) nicht angefasst, weiter draft true. In 7383922 nichts angelegt. Kein Update verweigert. Nichts committet.

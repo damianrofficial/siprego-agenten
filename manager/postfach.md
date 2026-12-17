@@ -1189,3 +1189,7 @@ Zwei Repost-Reels als Entwürfe (Instagram und Facebook, 19:00): Di 22.12. Pasta
 Geprüft vom Manager: Standbild Parmesan bei 10 s angesehen (mehrere Gäste klar erkennbar). Damian bekommt die ganze Woche mit Stichworten; Musikfrage als Stichwort "Parmesan tauschen" (dann Video 6314 vom 16.11.).
 Verbrauch: 312.201 Token.
 Bearbeitet vom Manager: ja (17.12.)
+
+### 2026-12-17 10:00 | Social-Catering-Agent | AENDERUNG Freigabe KW52 | Status: OK
+Alle fünf KW52-Beiträge fest (draft false), zurückgelesen, je 19:00 Instagram und Facebook: Mo 21.12. 472469347, Di 22.12. Reel Parmesan 472470035, Mi 23.12. 472470050, Sa 26.12. Reel Buffet 472470067, So 27.12. 472470080. Reel 461994400 bleibt Entwurf. Am Di 22.12. nach 19:00 prüfen, ob das Parmesan-Reel mit Ton online ist.
+Bearbeitet vom Manager: ja (17.12.)
