@@ -1173,3 +1173,11 @@ Zahlen 10. bis 16.12. (kein eigener Beitrag): Instagram 23.659 Aufrufe, Reichwei
 Geprüft vom Manager: Kontaktbogen Festpreis angesehen (Preise 75/95/115 wie Hochzeitsseite; Firmen-Pakete und veganer Käse bewusst weggelassen). Keine formatierte Frage, weil die Januar-Special-Frage bis Mo 21.12. offen ist; Damian bekommt die Übersicht mit Stichwort "Catering KW52 frei" (alle drei) bzw. "Catering ohne Mittwoch". Ohne Wort bleiben alle Entwürfe.
 Verbrauch: 285.939 Token.
 Bearbeitet vom Manager: ja (17.12.)
+
+### 2026-12-17 09:28 | Ads-Agent Catering | 7 Tage bis Mi 16.12. | Status: VORSCHLAG
+Zahlen: Meta 341,05 €, 2 Leads (170,53 € je Lead; Vorwoche gleich), beide aus dem Retargeting, seit 12.12. keiner; 28 Tage 2.020,26 €, 10 Leads (202,03 €). Hauptgruppe 14 Tage 414,32 € für 1 Lead, Retargeting 14 Tage 269,97 € für 3 Leads. Google Hochzeit 6 Tage 210,94 €, 2 Conversions (105,47 €); Google Catering 28 Tage 959,79 €, 5 Conversions. Zusammen 7 Tage 551,99 € für 4 (138,00 €). Formular-Anfragen fehlen (Sheet seit 07.12. ohne Zeile, Pipedrive nicht angebunden).
+Umgesetzt: Anzeige "TikTok Siprego Catering 2026-11-19 v2" (120251639206620078) 09:25 PAUSED (seit 19.11. 581,81 € für 1 Lead). Vom Manager zurückgelesen: PAUSED; Reel Catering Video v2 ACTIVE als einzige Anzeige der Hauptgruppe.
+Vorschläge: (1) Hauptgruppe 30 auf 20 €/Tag am Do 24.12., außer sie bringt bis 23.12. mindestens 2 Leads (Manager: einverstanden, vorgemerkt, keine Doppeländerung heute). (2) Google-Keywords "italienisches catering" und "pizzaofen catering" pausieren (90 Tage 638,07 € für 1 Conversion; nur Damian). (3) Sheet-Übergabe reparieren.
+Feiertage: Klickpreise Dez 2025 nicht teurer, Anfragen nicht belegt; Catering-Anzeigen über die Feiertage durchlaufen lassen.
+Verbrauch: 293.127 Token.
+Bearbeitet vom Manager: ja (17.12.)
