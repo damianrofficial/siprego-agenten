@@ -1155,3 +1155,9 @@ Geprüft vom Manager: Vorschau angesehen, Zeiten Zeile für Zeile gegen Damians 
 Offen: Mail am Mi 23.12. entscheidet der Manager am Di 22.12. (Empfehlung: keine dritte Mail in acht Tagen).
 Verbrauch: 212.849 Token.
 Bearbeitet vom Manager: ja (16.12.)
+
+### 2026-12-17 08:35 | Social-Media-Agent | AENDERUNG Clip 6611 | Status: STOPP
+Clip 6611 (IMG_0597.mov, 30,8 s, Hochformat 2160x3840, gefilmt Mi 16.12. abends) NICHT eingeplant. Sicherheitsbefund im Schwenk über die Theke 14,0 bis 15,3 s: drei Küchenbons an der Leiste teils lesbar (Lieferando-Bestellung, Positionen, Kopfzeile mit möglichem Kundennamen), Bestell-Tablet mit offenen Bestellungen, mindestens zwei wahrscheinliche Gäste vor der Theke (einer im Profil teils erkennbar). Sonst Ofen mit vielen Pizzen (2 bis 10 s, 25 bis 30 s), Teiglinge; kein eingeblendeter Text, keine erkennbare fremde Musik. Einstufung mittel. #38 und #39 unverändert. Nächste freie Nummer bleibt #42. Fester Hinweis im Playbook: 6611 nie unbearbeitet verwenden.
+Geprüft vom Manager (08:13): Standbild bei 14,9 s angesehen, Bons, Tablet und Personen bestätigt. Damian gefragt (A verpixeln 14,0 bis 15,5 s und heute posten, B nicht posten). Ohne Antwort geht nichts raus.
+Verbrauch: 218.972 Token.
+Bearbeitet vom Manager: ja (17.12.)
