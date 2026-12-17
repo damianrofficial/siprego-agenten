@@ -147,6 +147,7 @@ Gemeinsames Postfach der Siprego-Agenten (Social Wochenplan, Newsletter Hauptmai
 - [offen, niedrig] Social | upload-33 (ID 6136) ist privat und öffentlich in der Mediathek, löschen? Dazu alte Entwürfe 406322950, 406323120, 406323232, 406323322 löschen? | Frist So 15.11. | Antworten: A beides löschen (Agent löscht die Entwürfe, Damian upload-33) ... B lassen | Quelle: Eintrag 2026-11-09 08:45
 
 ## Entscheidungen von Damian
+- 17.12.2026 08:15 Social: "Heute posten" = Ungeschnitten #42 (6611) heute Do 17.12., 11:30 wenn bis 11:00 fertig, sonst 17:00. #38 (09:00) und #39 (Fr 09:00) bleiben. Social-Agent umgesteuert.
 - 17.12.2026 08:09 Social: "Neues Video" = Mediathek 6611 (IMG_0597.mov, 4K, 0:31). Social-Agent AENDERUNG beauftragt: Ungeschnitten #42, stark auf Fr 18.12. 09:00 (dann #39 auf Sa 26.12. 10:00), sonst Sa 26.12. 10:00; Sicherheitsprüfung zuerst.
 - 16.12.2026 Newsletter: "du kannst noch diese woche eine mail rausschicken mit den öffnungszeiten weihnachten - neujahr" = zweite Mail in KW51 mit den Feiertagszeiten, ohne Code. Manager legt sie auf So 20.12. 10:30 (Platz der Zweitmail), an alle. Newsletter-Agent beauftragt. Ob die Mail am Mi 23.12. dann noch kommt, entscheidet der Manager am Di 22.12.
 - 15.12.2026 21:35 Social: "so posten" = Ungeschnitten #41 (Clip mit Song und Liedtext) fest einplanen. Vom Manager selbst umgestellt (draft false), Termin unverändert Mi 23.12. 09:00, Instagram 470130548, TikTok 470130677, beide PENDING. Kein Agent gestartet.
