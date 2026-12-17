@@ -1182,3 +1182,9 @@ Vorschläge: (1) Hauptgruppe 30 auf 20 €/Tag am Do 24.12., außer sie bringt b
 Feiertage: Klickpreise Dez 2025 nicht teurer, Anfragen nicht belegt; Catering-Anzeigen über die Feiertage durchlaufen lassen.
 Verbrauch: 293.127 Token.
 Bearbeitet vom Manager: ja (17.12.)
+
+### 2026-12-17 09:55 | Social-Catering-Agent | AENDERUNG Reels KW52 | Status: OK
+Zwei Repost-Reels als Entwürfe (Instagram und Facebook, 19:00): Di 22.12. Pasta im Parmesanlaib (472466464, Mediathek 6620, 11,9 s, 720p, aus dem Reel vom 12.08. und 02.10., Reichweite damals 3.063 und 2.025; ab 9 s Gäste in Weiß erkennbar, war veröffentlicht, gilt als freigegeben; Musik der ersten Veröffentlichung, Herkunft unbekannt) und Sa 26.12. Buffet (472466484, Mediathek 6336, 8,8 s, Originalton, Reichweite damals 557). Karussells unverändert Mo, Mi, So. Ältere Reels mit besseren Zahlen verworfen, weil die Texte im Video nicht mehr stimmen (Napoletana, alte Preise).
+Geprüft vom Manager: Standbild Parmesan bei 10 s angesehen (mehrere Gäste klar erkennbar). Damian bekommt die ganze Woche mit Stichworten; Musikfrage als Stichwort "Parmesan tauschen" (dann Video 6314 vom 16.11.).
+Verbrauch: 312.201 Token.
+Bearbeitet vom Manager: ja (17.12.)

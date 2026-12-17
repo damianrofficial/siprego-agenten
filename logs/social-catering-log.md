@@ -161,3 +161,17 @@ Offene Punkte für den Manager:
 Offene Punkte für den Manager:
 - Freigabe der drei Entwürfe bis spätestens So 20.12. abends, sonst geht in KW52 nichts raus.
 - Reel 461994400 steht weiter als Entwurf am 16.12. (abgelaufen), zeigt erkennbar Brautpaar, Gäste und eine Mitarbeiterin.
+
+### 2026-12-17 09:55 | AENDERUNG (Reels für KW52, Damian: "bei catering insta bitte auch videos posten. gerne auch ältere reposten") | Status: OK
+
+- Zwei Reels als Entwurf ergänzt (draft true, autoPublish true, Marke 7408163, Instagram Reel und Facebook Reel, je 19:00; beste Zeit laut Metricool Di und Sa 19 bis 20 Uhr): 472466464 (Di 22.12., Repost "Pasta im Parmesanlaib", Mediathek 6620 neu, Cover 1,0 s) und 472466484 (Sa 26.12., Repost Reel vom 25.11., Mediathek 6336, Cover 7,4 s). Mit getScheduledPosts zurückgelesen: beide draft true, beide Kanäle PENDING, Typ REEL. Die bei Metricool gespeicherten Videos heruntergeladen: Prüfsumme gleich der Quelle.
+- KW52 jetzt: Mo 21.12. Karussell Mindestauftragswert (472391388), Di 22.12. Reel Parmesan (472466464), Mi 23.12. Karussell Festpreis (472391855), Sa 26.12. Reel Buffet (472466484), So 27.12. Karussell Sechs Schritte (472391834). Nichts am 24. und 25.12., je Tag höchstens ein Beitrag, Karussells nicht verschoben.
+- Auswahl nach Zahlen (Metricool, Reels des Catering-Kontos, organisch): Parmesan-Reel 12.08. Reichweite 3.063 und 02.10. 2.025, weitergewischt 54 %; Reel 25.11. 557, 75 %; Reel 16.11. 654, 72 %. Sechs ältere Reels mit höheren Zahlen angesehen und verworfen, weil Texte im Video veraltet sind (Pizza Napoletana, Cannoli-Paket 95 €, ab 50 Gästen, "fast ausgebucht"). Reel 16.11. nicht genommen (läuft als Anzeige, beginnt mit derselben Pasta-Szene). Reel 461994400 nicht verwendet.
+- Ton: Parmesan-Reel unverändert mit der Musik der Erstveröffentlichung (Herkunft unbekannt, laut Spektrum Musik), Buffet-Reel Originalton. Keine neue Musik.
+- Captions neu, Fakten am 17.12. per curl auf /pizza-catering/ bestätigt (Parmesanlaib, Fettuccine al Tartufo, Pasta al Limone, Bambus-Pastateller, 95 €, 7 Variationen, 485 °C, 5 aus 22, 2 Minuten). Keine Firmen-Pakete, kein veganer Käse, kein Montag bis Mittwoch.
+- Alte Reels über den Meta-Connector (ads_get_ig_media) geladen, die Berechtigung für das Catering-Instagram fehlt nicht mehr. In 7383922 nichts angelegt. Nichts committet.
+
+Offene Punkte für den Manager:
+- Musik im Parmesan-Reel: Herkunft unbekannt. Wenn es Musik aus der Instagram-Bibliothek war, kann Instagram den Ton beim Upload über die API stummschalten.
+- Parmesan-Reel nur 720x1280 (mehr liefert Instagram nicht). Original in voller Auflösung hätte Damian.
+- Erkennbar: Parmesan-Reel ab 9 s Gäste in Weiß und eine Mitarbeiterin; Buffet-Reel eine Mitarbeiterin. Beide schon veröffentlicht, gelten laut Damian 17.12. als freigegeben.
