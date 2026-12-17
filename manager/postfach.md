@@ -147,6 +147,7 @@ Gemeinsames Postfach der Siprego-Agenten (Social Wochenplan, Newsletter Hauptmai
 - [offen, niedrig] Social | upload-33 (ID 6136) ist privat und öffentlich in der Mediathek, löschen? Dazu alte Entwürfe 406322950, 406323120, 406323232, 406323322 löschen? | Frist So 15.11. | Antworten: A beides löschen (Agent löscht die Entwürfe, Damian upload-33) ... B lassen | Quelle: Eintrag 2026-11-09 08:45
 
 ## Entscheidungen von Damian
+- 17.12.2026 abends Social: "Mach aus dem langen Clip vllt 2 Clips die kürzer sind. Poste eins morgen" = 6621 in zwei durchgehende Teile trennen. Teil 1 als Ungeschnitten #43 Fr 18.12. 11:30 (zusätzlich zu #39 um 09:00), Teil 2 als #44 Sa 26.12. 10:00 statt der langen Fassung. Social-Agent beauftragt.
 - 17.12.2026 16:45 Social: "Neues Video" = Mediathek 6621 (IMG_0599.mov, 4K, 1:21). Social-Agent AENDERUNG: Ungeschnitten #43, stark auf Fr 18.12. 09:00 (dann #39 auf Sa 26.12. 10:00), sonst Sa 26.12. 10:00; Sicherheitsprüfung zuerst.
 - 17.12.2026 Social Catering: "Catering KW52 frei" = alle fünf Entwürfe KW52 fest (Mo 21.12. Mindestauftragswert, Di 22.12. Reel Parmesan mit Musik von damals, Mi 23.12. Festpreis, Sa 26.12. Reel Buffet, So 27.12. Sechs Schritte, je 19:00, Instagram und Facebook). Social-Catering-Agent AENDERUNG: nur draft auf false. Reel 461994400 bleibt Entwurf.
 - 17.12.2026 Social Catering: "bei catering insta bitte auch videos posten. gerne auch ältere reposten" = Dauerregel in playbooks/social-catering.md (Notizen von Damian). Social-Catering-Agent AENDERUNG: KW52 um Reels ergänzen, als Entwürfe.
