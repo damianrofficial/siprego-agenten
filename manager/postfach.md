@@ -1205,3 +1205,9 @@ Bearbeitet vom Manager: ja (17.12.)
 ### 2026-12-17 19:35 | Social-Media-Agent | AENDERUNG 6621 in zwei Clips | Status: OK
 Teil 1 (0,0 bis 24,0 s, Mediathek 6623) = Ungeschnitten #43, FEST Fr 18.12. 11:30, Instagram 473312918, TikTok 473312973, "Heute von 11 bis 23 Uhr offen". Teil 2 (61,5 bis 80,5 s, 19 s, Mediathek 6624) = #44, FEST Sa 26.12. 10:00 per Update der bisherigen Posts, Instagram 473313224, TikTok 473313260. Mitte (24 bis 61,5 s) fällt weg. #39 und übrige Posts unverändert. Die eigene lange Posting-Datei 6622 hat der Agent gelöscht (kein Original von Damian; Original 6621 bleibt). Nächste Nummer #45.
 Bearbeitet vom Manager: ja (17.12.)
+
+### 2026-12-18 08:31 | Manager | Tageslauf Freitag, Stichproben | Status: OK
+Kein Agent (Freitag). web_check OK, Shop: Wild West und Inferno active. Metricool heute fest: 09:00 #39 und 11:30 #43, Instagram und TikTok, Captions "Heute von 11 bis 23 Uhr offen".
+Mail 130/131 nach zwei Tagen: Aktiv 1.042 zugestellt, 161 Öffnungen (19,2 %), 7 Klicks, 10 Abmeldungen; Schläfer 797 zugestellt, 9 Öffnungen, 4 Klicks, 7 Abmeldungen; 0 Beschwerden. Zusammen 11 Klicks (Mail 128/129 der Vorwoche: 3 plus 1), 17 Abmeldungen (Vorwoche 12).
+Fehlt: Umsatz Do 17.12. Offen bei Damian: Januar-Special (Frist Mo 21.12. 18:00). Morgen Sa: newsletter ZWEITMAIL entfällt (Feiertags-Mail 132/133 für So 20.12. 10:30 steht schon).
+Bearbeitet vom Manager: ja
