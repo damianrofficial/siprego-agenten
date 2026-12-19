@@ -147,6 +147,7 @@ Gemeinsames Postfach der Siprego-Agenten (Social Wochenplan, Newsletter Hauptmai
 - [offen, niedrig] Social | upload-33 (ID 6136) ist privat und öffentlich in der Mediathek, löschen? Dazu alte Entwürfe 406322950, 406323120, 406323232, 406323322 löschen? | Frist So 15.11. | Antworten: A beides löschen (Agent löscht die Entwürfe, Damian upload-33) ... B lassen | Quelle: Eintrag 2026-11-09 08:45
 
 ## Entscheidungen von Damian
+- 19.12.2026 Ads: "aktualisiere die creatives bei der reach kampagne. nimm neue ungeschnitten beiträge rein etc." = Ads-Agent UMSETZEN: 3 bis 4 neuere Ungeschnitten-Reels als neue Anzeigen in "Lokal 10km Always-On" (ohne #41, #42, #43, #44, Wild West, 6607), schwache alte pausieren, Budget 30 € unverändert.
 - 19.12.2026 Ads: "Bei 190 lassen" = Sales-Tagesbudget bleibt 190 € (Empfehlung 160 € abgelehnt, nach Hinweis auf rund 1.600 € Pizzeria-Werbung je Woche, etwa 13 % bei 12.500 € Umsatz). Nicht erneut vorschlagen, solange sich die Lage nicht deutlich ändert; Quote weiter im Montagsbericht nennen.
 - 17.12.2026 abends Social: "Mach aus dem langen Clip vllt 2 Clips die kürzer sind. Poste eins morgen" = 6621 in zwei durchgehende Teile trennen. Teil 1 als Ungeschnitten #43 Fr 18.12. 11:30 (zusätzlich zu #39 um 09:00), Teil 2 als #44 Sa 26.12. 10:00 statt der langen Fassung. Social-Agent beauftragt.
 - 17.12.2026 16:45 Social: "Neues Video" = Mediathek 6621 (IMG_0599.mov, 4K, 1:21). Social-Agent AENDERUNG: Ungeschnitten #43, stark auf Fr 18.12. 09:00 (dann #39 auf Sa 26.12. 10:00), sonst Sa 26.12. 10:00; Sicherheitsprüfung zuerst.
