@@ -1211,3 +1211,8 @@ Kein Agent (Freitag). web_check OK, Shop: Wild West und Inferno active. Metricoo
 Mail 130/131 nach zwei Tagen: Aktiv 1.042 zugestellt, 161 Öffnungen (19,2 %), 7 Klicks, 10 Abmeldungen; Schläfer 797 zugestellt, 9 Öffnungen, 4 Klicks, 7 Abmeldungen; 0 Beschwerden. Zusammen 11 Klicks (Mail 128/129 der Vorwoche: 3 plus 1), 17 Abmeldungen (Vorwoche 12).
 Fehlt: Umsatz Do 17.12. Offen bei Damian: Januar-Special (Frist Mo 21.12. 18:00). Morgen Sa: newsletter ZWEITMAIL entfällt (Feiertags-Mail 132/133 für So 20.12. 10:30 steht schon).
 Bearbeitet vom Manager: ja
+
+### 2026-12-19 08:31 | Manager | Tageslauf Samstag, Stichproben | Status: OK
+Kein Agent: ZWEITMAIL entfällt, weil die Feiertags-Mail 132 (Aktiv, 1.049) und 133 (Schläfer, 809) für So 20.12. 10:30 queued ist (zurückgelesen). web_check OK, Wild West im Shop active. Metricool fest: heute 10:00 #40 ("Heute von 14 bis 23 Uhr offen"), So 09:00 "Letzter Sonntag mit Wild West" (11 bis 22 Uhr), je Instagram und TikTok.
+Fehlt: Umsatz Do 17.12. und Fr 18.12. Montag 21.12.: ads PIZZERIA KW51, social WOCHENPLAN KW52 (Posts nur 23., 26., 27.12.; eigener Post oder Story mit den Feiertagszeiten; #41 Mi 09:00 und #44 Sa 10:00 stehen schon), Januar-Special-Frage läuft bis 18:00 ab.
+Bearbeitet vom Manager: ja
